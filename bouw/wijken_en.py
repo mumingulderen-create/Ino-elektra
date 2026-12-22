@@ -185,7 +185,7 @@ WIJKEN_EN = {
         "lokaal": "In Wittevrouwen and Tuinwijk parking can be challenging. We take this into account in our planning. No call-out charge anywhere in the Northeast.",
         "faq": [
             ["Can you add extra circuits without replacing the whole meter cupboard?", "If the current fuse box is from a solid premium brand and has enough free module space, we can add separate RCBOs. If the fuse box is outdated, a complete replacement is safer and often better value."],
-            ["Do you give a guarantee on the work?", "Yes, as standard we offer a full 12-month installation guarantee and a 2-year manufacturer's warranty on all premium-brand materials supplied."],
+            ["Do you give a guarantee on the work?", "Yes, as standard we offer a full {garantie_maanden}-month installation guarantee and a 2-year manufacturer's warranty on all premium-brand materials supplied."],
         ],
     },
     "nieuwegein": {
@@ -256,7 +256,7 @@ WIJKEN_EN = {
     },
     "ijsselstein": {
         "naam": "IJsselstein",
-        "intro": "Need a reliable electrician in IJsselstein? INO Elektra is ready for you in Zenderpark, Achterveld and the historic town centre. Fuse box replacement, connecting a cooking circuit or urgently fixing a fault. Always a fixed price upfront, premium-brand materials and a 12-month guarantee.",
+        "intro": "Need a reliable electrician in IJsselstein? INO Elektra is ready for you in Zenderpark, Achterveld and the historic town centre. Fuse box replacement, connecting a cooking circuit or urgently fixing a fault. Always a fixed price upfront, premium-brand materials and a {garantie_maanden}-month guarantee.",
         "woningen": "IJsselstein has an attractive historic centre and spacious residential areas such as Achterveld and Zenderpark. Many households are switching to electric cooking or buying an electric car. We take care of safe meter cupboard extensions, running Perilex cables and installing EV chargers.",
         "klussen": [
             ["Fuse box replacement", "Fitting complete single-phase or three-phase units with a 2-year manufacturer's warranty."],
@@ -266,7 +266,7 @@ WIJKEN_EN = {
         ],
         "lokaal": "Via the A2 and the N210 we are in IJsselstein within {aanrijtijd_regio} minutes in an emergency. A transparent mileage rate of € {km_tarief}/km outside Utrecht.",
         "faq": [
-            ["Can I get a quote via WhatsApp for IJsselstein?", "Certainly! Send a photo of your meter cupboard via WhatsApp to 06 28 76 37 75 and you will quickly receive a fixed all-in price."],
+            ["Can I get a quote via WhatsApp for IJsselstein?", "Certainly! Send a photo of your meter cupboard via WhatsApp to {tel} and you will quickly receive a fixed all-in price."],
             ["Are you also available in the evening for urgent jobs?", "Yes, our emergency electrician is on call 24/7 for urgent incidents."],
         ],
     },
