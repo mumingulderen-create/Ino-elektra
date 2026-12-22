@@ -97,7 +97,7 @@ WIJKEN = [
         "faq": [
             [
                 "Is een 3-fase verzwaring noodzakelijk voor een kookplaat in Utrecht Oost?",
-                "Voor de meeste moderne inductieplaten boven 7,4 kW of een combinatie met een oven en quooker is een 3-fase aansluiting sterk aan te raden om overbelasting te voorkomen."
+                "Voor de meeste moderne inductieplaten boven 7,4 kW of een combinatie met een oven en quooker is 3-fase vaak prettiger. Let op: nieuwe aanvragen voor een zwaardere aansluiting komen in de regio Utrecht sinds 1 juli 2026 op een wachtlijst. Vaak kan de kookplaat ook op je huidige aansluiting, met een lager vermogen."
             ],
             [
                 "Kunnen leidingen stofarm gefreesd worden in een bewoonde woning?",
@@ -372,7 +372,7 @@ WIJKEN = [
             ],
             [
                 "Aardlekschakelaars toevoegen",
-                "Voldoen aan de norm: maximaal 4 groepen per aardlekschakelaar voor optimale veiligheid."
+                "We houden maximaal 4 groepen per aardlekschakelaar aan, zodat er minder tegelijk uitvalt."
             ],
             [
                 "Opsporen van aardlekstoringen",
@@ -383,7 +383,7 @@ WIJKEN = [
         "faq": [
             [
                 "Hoeveel groepen mogen er achter één aardlekschakelaar?",
-                "Volgens de NEN 1010 norm mogen er maximaal 4 groepen achter één aardlekschakelaar worden aangesloten, om onnodige uitval door minimale lekstromen te voorkomen."
+                "Wij houden maximaal 4 groepen achter één aardlekschakelaar aan. Zo voorkom je onnodige uitval door kleine lekstromen bij elkaar."
             ],
             [
                 "Kunnen jullie ook helpen bij het verplaatsen van stopcontacten in Lunetten?",
@@ -698,7 +698,7 @@ WIJKEN = [
         ],
         "aanrijtijd": "{aanrijtijd_regio} min",
         "intro": "Elektricien in Zeist nodig? INO Elektra helpt particulieren en bedrijven in Zeist, Kerckebosch en Zeist-West. Van groepenkasten en krachtstroom tot tuinverlichting en storingsdienst. Gediplomeerd vakman, duidelijke tarieven en betrouwbare service volgens NEN 1010.",
-        "woningen": "Zeist kenmerkt zich door prachtige bosrijke villawijken, karakteristieke jaren '30 panden en naoorlogse woonwijken. In veel woningen met grote percelen installeren wij uitgebreide buitenverlichting met grondkabels en schemerschakelaars. Daarnaast voeren we regelmatig 3-fase verzwaringen uit voor inductiekoken, sauna's en warmtepompen.",
+        "woningen": "Zeist kenmerkt zich door prachtige bosrijke villawijken, karakteristieke jaren '30 panden en naoorlogse woonwijken. In veel woningen met grote percelen installeren wij uitgebreide buitenverlichting met grondkabels en schemerschakelaars. Daarnaast passen we groepenkasten aan voor inductiekoken, sauna's en warmtepompen.",
         "klussen": [
             [
                 "Tuinverlichting & grondkabels",

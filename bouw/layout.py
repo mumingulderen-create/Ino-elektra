@@ -48,7 +48,7 @@ def business_node(wijken):
             areas.append({"@type": "City", "name": w["naam"]})
         else:
             areas.append({"@type": "Place", "name": f"{w['naam']}, Utrecht"})
-    for extra in ["Houten", "Zeist", "IJsselstein", "De Bilt", "Woerden"]:
+    for extra in ["De Bilt", "Woerden", "Amersfoort", "Veenendaal"]:   # plaatsen zonder eigen pagina
         areas.append({"@type": "City", "name": extra})
     adres = {"@type": "PostalAddress", "addressLocality": B["plaats"],
              "addressRegion": B["provincie"], "addressCountry": "NL"}
@@ -58,7 +58,7 @@ def business_node(wijken):
         adres["postalCode"] = B["postcode"]
     same = [u for u in [B["instagram"], B.get("linkedin"), B["google_maps"], B["werkspot"]] if u]
     node = {
-        "@type": ["Electrician", "EmergencyService"],
+        "@type": "Electrician",
         "@id": f"{SITE_URL}/#business",
         "name": B["naam"],
         "alternateName": B["alternatieve_naam"],
@@ -91,13 +91,11 @@ def business_node(wijken):
             {"@type": "EducationalOccupationalCredential", "credentialCategory": "certification", "name": "VCA VOL (Veiligheid voor Operationeel Leidinggevenden)"},
             {"@type": "EducationalOccupationalCredential", "credentialCategory": "certification", "name": "SBB Erkend Leerbedrijf (Relatienummer: 100850431)"},
         ],
-        "award": L("SBB Erkend Leerbedrijf – Wij leiden vakmensen op", "SBB Accredited Training Company – we train future electricians"),
         "knowsLanguage": ["nl", "en"],
         "sameAs": same,
     }
     if B["kvk"]:
         node["identifier"] = {"@type": "PropertyValue", "propertyID": "KvK", "value": B["kvk"]}
-        node["taxID"] = B["kvk"]
     if B["btw"]:
         node["vatID"] = B["btw"]
     return node

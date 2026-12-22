@@ -109,7 +109,7 @@ window.addEventListener('error', function (e) {
           return hulp.token(form);
         }, function (err) { throw { bericht: err.message, veld: "photos" }; })
         .then(function (t) {
-          if (!t) throw { bericht: "The security check is not ready yet. Please wait a moment and try again." };
+          if (!t) throw { bericht: "The security check is not ready yet. Please wait a moment and try again, or call or WhatsApp us on <a href=\"tel:+31628763775\">06 28 76 37 75</a>." };
           data.set("cf-turnstile-response", t);
           data.set("formulier", form.getAttribute("data-formulier")); data.set("taal", "en");
           return fetch("https://api.ino-elektra.nl/api/form", { method: "POST", body: data, mode: "cors", credentials: "omit", headers: { Accept: "application/json" } });
@@ -285,11 +285,11 @@ window.addEventListener('error', function (e) {
       if (advise3Fase) {
         elTitel.textContent = "Recommended: three-phase Hager or ABB fuse box";
         if (hasLaadpaal || hasWarmtepomp) {
-          elUitleg.textContent = "Heavy appliances (such as your EV charger or heat pump) need a three-phase connection to run safely at full power.";
+          elUitleg.textContent = "You chose heavy appliances. On three-phase they can run at full power. Single-phase often works too, with lower power or load balancing.";
         } else if (hasInductie) {
           elUitleg.textContent = "With induction cooking and several kitchen appliances, three-phase spreads the load across the phases without overloading the main fuse.";
         } else {
-          elUitleg.textContent = "With more than 8 circuits we recommend a three-phase board in line with NEN 1010, for an even load across the home.";
+          elUitleg.textContent = "With more than 8 circuits we recommend a three-phase board, for an even load across the home.";
         }
       } else {
         elTitel.textContent = "Recommended: single-phase Hager or ABB fuse box";
@@ -324,7 +324,7 @@ window.addEventListener('error', function (e) {
         var msg = "Hello INO, the online calculator suggests a " +
                   (advise3Fase ? "three-phase" : "single-phase") + " fuse box with " + groepen +
                   " circuits (calculated all-in estimate € " + totaalPrijs + "). " +
-                  (advise3Fase && currentAansluiting !== "3fase" ? "I would like advice on the Stedin upgrade and preparing the fuse box. " : "") +
+                  (advise3Fase && currentAansluiting !== "3fase" ? "I would like to know what is possible on my current single-phase connection. " : "") +
                   "I am sending a photo of my current meter cupboard for a binding quote.";
         elWa.href = "https://wa.me/31628763775?text=" + encodeURIComponent(msg);
       }
@@ -360,7 +360,8 @@ window.addEventListener('error', function (e) {
     var a = e.target.closest && e.target.closest("a");
     if (!a) return;
     var href = a.getAttribute("href") || "";
-    var isTel = href.indexOf("tel:") === 0 || a.getAttribute("data-track") === "bellen";
+    // Alleen ons eigen nummer telt: "Bel Stedin" is geen contact met INO
+    var isTel = href.indexOf("tel:+31628763775") === 0 || a.getAttribute("data-track") === "bellen";
     var isWa = href.indexOf("wa.me") !== -1 || a.getAttribute("data-track") === "whatsapp";
     if (!isTel && !isWa) return;
     var nu = Date.now();
@@ -387,7 +388,7 @@ window.addEventListener('error', function (e) {
       msg = "Hello INO, I would like advice or a quote for connecting a home battery. Here is a photo of my meter cupboard.";
     } else if (p.indexOf("three-phase") !== -1) {
       msg = "Hello INO, I need three-phase power in my home or business premises. I would like advice and a price estimate.";
-    } else if (p.indexOf("emergency") !== -1 || p.indexOf("outage") !== -1 || p.indexOf("short-circuit") !== -1 || p.indexOf("rcd") !== -1) {
+    } else if (p.indexOf("emergency") !== -1 || p.indexOf("outage") !== -1 || p.indexOf("short-circuit") !== -1 || p.indexOf("rcd") !== -1 || p.indexOf("not-working") !== -1) {
       msg = "Hello INO, I urgently need an electrician in Utrecht because of a power fault. Here is a photo of the meter cupboard.";
     } else if (p.indexOf("sockets") !== -1 || p.indexOf("socket") !== -1) {
       msg = "Hello INO, I would like sockets moved or recessed into the wall. Can I send photos for a price estimate?";

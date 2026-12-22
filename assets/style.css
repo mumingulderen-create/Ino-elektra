@@ -273,7 +273,7 @@
     .spoed-cta-box{display:flex;flex-direction:column;gap:12px;max-width:520px;margin:24px 0}
     .btn-spoed-primary{display:flex;align-items:center;justify-content:center;gap:12px;background:var(--green);color:#10220d;padding:18px 24px;border-radius:14px;font-weight:800;font-size:20px;text-align:center;box-shadow:0 12px 28px rgba(39,138,29,.25);transition:transform .15s, background .15s;min-height:60px}
     .btn-spoed-primary:hover{background:#58c63b;transform:translateY(-2px)}
-    .btn-spoed-whatsapp{display:flex;align-items:center;justify-content:center;gap:12px;background:#25d366;color:#ffffff;padding:16px 22px;border-radius:14px;font-weight:800;font-size:16px;text-align:center;box-shadow:0 8px 20px rgba(37,211,102,.25);transition:transform .15s, background .15s;min-height:54px}
+    .btn-spoed-whatsapp{display:flex;align-items:center;justify-content:center;gap:12px;background:#25d366;color:#0b2e17;padding:16px 22px;border-radius:14px;font-weight:800;font-size:16px;text-align:center;box-shadow:0 8px 20px rgba(37,211,102,.25);transition:transform .15s, background .15s;min-height:54px}
     .btn-spoed-whatsapp:hover{background:#20ba5a;transform:translateY(-2px)}
     .btn-spoed-whatsapp svg, .btn-spoed-primary svg{flex-shrink:0}
 

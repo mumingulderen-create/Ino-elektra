@@ -24,14 +24,16 @@ BEDRIJF = {
     # Google Bedrijfsprofiel
     "google_maps": "https://maps.google.com/?cid=15258938996024411928",
     "google_maps_short": "https://maps.app.goo.gl/w6tLaCDY26ydscbH8",
-    # Google-score zoals Google hem toont (gecontroleerd 24 sept 2026). Bijwerken als het aantal groeit. Alleen zichtbaar tonen met link naar Google,
+    # Google-score zoals Google hem toont (gecontroleerd 22 dec 2026: 5,0 uit 66). Bijwerken als het aantal groeit. Alleen zichtbaar tonen met link naar Google,
     # NIET als AggregateRating-schema (Google staat zelf-reviews voor LocalBusiness niet toe).
     # Directe "review schrijven"-link uit je Google Bedrijfsprofiel (knop "Vraag om reviews",
     # ziet eruit als https://g.page/r/XXXX/review). Leeg = /review/ stuurt naar je Maps-profiel.
     "google_review_url": "https://g.page/r/CRgHZOsrpMLTEBM/review",
     "google_score": "5,0",
-    "google_aantal": "46",
-    "werkspot": "https://www.werkspot.nl/profiel/ino-techniek-en-installatie",
+    "google_aantal": "66",
+    # Leeg = geen link. Profiel: https://www.werkspot.nl/profiel/ino-techniek-en-installatie
+    # Uit sinds 22 dec 2026: daar staat nog "Klusbedrijf Ino" (schilder, loodgieter). Eerst het profiel bijwerken.
+    "werkspot": "",
     "actief_sinds": "2021",
     # Officiële vakdiploma's en certificeringen van de ondernemer
     "diplomas": [
@@ -52,8 +54,8 @@ BEDRIJF = {
     "postcode": "3563 AS",
     "plaats": "Utrecht",
     "provincie": "Utrecht",
-    "lat": 52.1221,
-    "lng": 5.1054,
+    "lat": 52.1157,
+    "lng": 5.1077,
 }
 
 # Echte Google-reviews (letterlijk overnemen van je Google-profiel, nooit zelf verzinnen).
