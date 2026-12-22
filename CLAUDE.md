@@ -1,6 +1,6 @@
 # Regels voor AI-assistenten (Claude, Google AI Studio) — ino-elektra.nl
 
-Dit is het enige regelbestand. Geef het mee aan elke AI die aan de site werkt. Uitleg voor mensen (wat staat waar, hoe bouwen): `README.md`. Formulier-backend: `worker/README.md`.
+Dit is het enige regelbestand. Geef het mee aan elke AI die aan de site werkt. Uitleg voor mensen (wat staat waar, hoe bouwen): `README.md`. Formulier-backend: `worker/README.md`. Google Ads-teksten: skill `.claude/skills/ino-google-ads` (met controlescript).
 
 ## Taakverdeling
 - Alle werk gebeurt in deze repository (ino-elektra), altijd op een eigen branch met een pull request; nooit direct op `main`. Claude en Google AI Studio werken niet tegelijk aan dezelfde bestanden, anders overschrijven we elkaars werk. De oude werkkopie INOv2 wordt opgeheven (20 dec 2026).
