@@ -21,7 +21,7 @@ def fmt(s):
     if "{" not in s:
         return s
     waarden = {k: tv(k) for k in T}
-    return s.format(**waarden, **AANRIJTIJD)
+    return s.format(**waarden, **AANRIJTIJD, tel=B["telefoon_tonen"])
 
 
 def faq_html(faq, titel=None, intro=""):
@@ -456,7 +456,7 @@ def groepenkast_calculator():
             <div class="calc-price-box">
               <span class="calc-price-label">{L("Indicatieve all-in investering", "Indicative all-in price")}</span>
               <div class="calc-price-val" id="calcPrijs">€ {start},- <span>all-in</span></div>
-              <span class="calc-price-sub">{L("Inclusief A-merk kast, kamrails, klein montagemateriaal, montage, 21% btw en 12 mnd garantie", "Including a premium-brand unit, busbars, small installation materials, labour, 21% VAT and a 12-month guarantee")}</span>
+              <span class="calc-price-sub">{L(f"Inclusief A-merk kast, kamrails, klein montagemateriaal, montage, 21% btw en {T['garantie_maanden']} mnd garantie", f"Including a premium-brand unit, busbars, small installation materials, labour, 21% VAT and a {T['garantie_maanden']}-month guarantee")}</span>
             </div>
 
             <div class="calc-actions">

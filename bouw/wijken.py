@@ -528,7 +528,7 @@ WIJKEN = [
             ],
             [
                 "Geven jullie garantie op de werkzaamheden?",
-                "Ja, wij bieden standaard 12 maanden volledige installatiegarantie en 2 jaar fabrieksgarantie op alle geleverde A-merk materialen."
+                "Ja, wij bieden standaard {garantie_maanden} maanden volledige installatiegarantie en 2 jaar fabrieksgarantie op alle geleverde A-merk materialen."
             ]
         ]
     },
@@ -742,7 +742,7 @@ WIJKEN = [
             "Hazeneiland"
         ],
         "aanrijtijd": "{aanrijtijd_regio} min",
-        "intro": "Betrouwbare elektricien in IJsselstein nodig? INO Elektra staat voor je klaar in Zenderpark, Achterveld en de historische binnenstad. Groepenkast vervangen, kookgroep aansluiten of met spoed een storing oplossen. Altijd een vaste prijs vooraf, A-merk materialen en 12 maanden garantie.",
+        "intro": "Betrouwbare elektricien in IJsselstein nodig? INO Elektra staat voor je klaar in Zenderpark, Achterveld en de historische binnenstad. Groepenkast vervangen, kookgroep aansluiten of met spoed een storing oplossen. Altijd een vaste prijs vooraf, A-merk materialen en {garantie_maanden} maanden garantie.",
         "woningen": "IJsselstein heeft een sfeervol historisch centrum en ruime woonwijken zoals Achterveld en Zenderpark. Veel huishoudens stappen over op elektrisch koken of schaffen een elektrische auto aan. Wij zorgen voor veilige meterkastuitbreidingen, het trekken van Perilex-leidingen en de installatie van laadpalen.",
         "klussen": [
             [
@@ -766,7 +766,7 @@ WIJKEN = [
         "faq": [
             [
                 "Kan ik via WhatsApp een offerte krijgen voor IJsselstein?",
-                "Zeker! Stuur een foto van je meterkast via WhatsApp naar 06 28 76 37 75 en je ontvangt snel een vaste all-in prijs."
+                "Zeker! Stuur een foto van je meterkast via WhatsApp naar {tel} en je ontvangt snel een vaste all-in prijs."
             ],
             [
                 "Zijn jullie ook 's avonds beschikbaar voor spoedklussen?",
