@@ -41,7 +41,7 @@ Staat er "Geen fouten gevonden"? Dan committen en pushen.
 
 - Contact: `{{tel}}` `{{tel_e164}}` `{{whatsapp}}` `{{email}}` `{{instagram}}` `{{google_maps}}` `{{google_review_url}}` `{{google_score}}` `{{google_aantal}}`
 - Tarieven en aanrijtijden: elke sleutel uit `TARIEVEN` en `AANRIJTIJD`, bijvoorbeeld `{{uur_dag}}`, `{{groepenkast_1f}}` of `{{aanrijtijd_utrecht}}`
-- Zinnen: `{{tarief_zin}}` `{{voorrij_zin}}`
+- Zinnen: `{{tarief_zin}}` `{{voorrij_zin}}` `{{voorrij_kort}}`
 - Blokken: `{{STORING_KAARTEN}}` `{{WIJK_CHIPS}}` `{{WIJKEN_HUB}}` `{{TARIEF_KAARTEN}}` `{{CTA}}` `{{CALCULATOR}}` `{{STEDIN_CHECKER}}` `{{REVIEWS_CAROUSEL}}` `{{STORING_REKENHULP}}`
 
 Bovenaan elk content-bestand staat een JSON-blok met `slug`, `title`, `description` en eventueel `og_image`, `extra` en `"noindex": true`.

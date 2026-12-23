@@ -33,7 +33,7 @@ STORINGEN_EN = {
         ],
         "faq": [
             ["Who should I call if the whole street has no power?", "Call the free national outage number 0800-9009. They pass the report on to the grid operator, which in Utrecht is Stedin. An electrician cannot fix outages in the public grid."],
-            ["What does it cost if you come out for a power cut?", "During the day (08:00–18:00) you pay € {uur_dag} for the first hour, including VAT and diagnosis. In the evening (18:00–22:00) € {uur_avond}. At night (22:00–08:00) and all day on Saturdays, Sundays and public holidays € {uur_nacht}. Within the municipality of Utrecht there is no call-out charge."],
+            ["What does it cost if you come out for a power cut?", "During the day (08:00–18:00) you pay € {uur_dag} for the first hour, including VAT and diagnosis. In the evening (18:00–22:00) € {uur_avond}. At night (22:00–08:00) and all day on Saturdays, Sundays and public holidays € {uur_nacht}. Within the municipality of Utrecht there is no call-out charge on weekdays from 08:00 to 22:00."],
             ["Can I replace a fuse myself?", "You can switch a circuit breaker or RCD back up yourself. Unscrewing or replacing anything, no: leave that to an electrician. The main fuse before the meter belongs to the grid operator and may only be replaced by them."],
             ["How quickly can you be there?", "In the municipality of Utrecht usually within {aanrijtijd_utrecht} minutes, in the surrounding towns within {aanrijtijd_regio} minutes. Call us and you will hear a time straight away."],
         ],
@@ -62,7 +62,7 @@ STORINGEN_EN = {
         "faq": [
             ["Is it dangerous if my RCD trips often?", "The RCD is doing its job: it protects you. But it does mean current is leaking away somewhere. Don't keep switching it back on if it trips again straight away, and have the cause found."],
             ["Why does the RCD trip when it rains?", "Almost always because of moisture in an outdoor socket, outdoor light, garden lighting or a cable to the shed. We fix that with watertight connections and the right IP rating."],
-            ["What does it cost to have an RCD fault fixed?", "We work with a fixed hourly rate: € {uur_dag} for the first hour during the day, including VAT and diagnosis, with no call-out charge in Utrecht. In most cases the cause is found within that hour. If a part is needed, you hear the price first."],
+            ["What does it cost to have an RCD fault fixed?", "We work with a fixed hourly rate: € {uur_dag} for the first hour during the day, including VAT and diagnosis, with no daytime call-out charge in Utrecht on weekdays. In most cases the cause is found within that hour. If a part is needed, you hear the price first."],
             ["Why does the RCD trip at night?", "At night the appliances that switch on by themselves are running: fridge, freezer, water heater, or a dishwasher or washing machine with a delayed start. If one of those appliances has a leak, the RCD trips at the moment the appliance switches on. Moisture from dew or rain in an outdoor socket or garden lighting can also cause a fault at night. Does it happen more often? Call us and we will find the cause."],
             ["Can overloading make the RCD trip?", "Usually not. With too many appliances on one circuit, the circuit breaker of that circuit trips, not the RCD. Does the RCD trip when many appliances are on at the same time? Then together they are often leaking just a little too much current, or one of the appliances is faulty."],
             ["My RCD won't switch back on. What now?", "If it won't switch back on, or trips again immediately, there is a fault in an appliance or in the installation. Don't keep trying and never hold it up. Call us: we test to find where the leak is and replace the RCD if needed. You hear the price upfront."],
@@ -93,7 +93,7 @@ STORINGEN_EN = {
         "faq": [
             ["What is the difference between an RCD and a circuit breaker?", "A circuit breaker (MCB) protects against overloading and short circuits. An RCD protects against leaking current, such as in an electric shock. In modern fuse boxes they are often combined in one RCBO."],
             ["Can I have an extra circuit installed to prevent overloading?", "Yes. Adding an extra circuit costs from € {extra_groep}, depending on your fuse box. Send a photo of your meter cupboard and you will get a fixed price."],
-            ["Do you also come out at night for a short circuit?", "Yes, we are available 24/7. At night, on Sundays and on public holidays the rate is € {uur_nacht} for the first hour, including VAT and diagnosis."],
+            ["Do you also come out at night for a short circuit?", "Yes, we are available 24/7. At night, on Sundays and on public holidays the rate is € {uur_nacht} for the first hour, including VAT and diagnosis. A call-out charge is added; you hear the amount upfront."],
         ],
     },
     "stopcontact-werkt-niet": {

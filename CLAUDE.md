@@ -16,6 +16,7 @@ Dit is het enige regelbestand. Geef het mee aan elke AI die aan de site werkt. U
 - Perilex-stekker aansluiten € 120 (`perilex_aansluiten`), nieuwe kookgroep € 150 (`perilex_kookgroep`). Er bestaat geen € 275.
 - Zaterdag, zondag, feestdagen en 22:00–08:00: nachttarief.
 - Aanrijtijd vanuit Overvecht: gemeente Utrecht 5–30 min, daarbuiten 15–40 min (`AANRIJTIJD`). Geen andere tijden noemen.
+- Voorrijkosten gemeente Utrecht (23 dec 2026): € 0 alleen op werkdagen 08:00–22:00. 's Nachts, in het weekend en op feestdagen wel; bedrag nog op te geven (`VOORRIJ_NACHT` in `config.py`). Noem "geen voorrijkosten" nooit zonder die tijden; gebruik `{{voorrij_kort}}` of `{{voorrij_zin}}`.
 - **Niet** NEN 1010-gecertificeerd, wel werken **volgens** NEN 1010. **Wel** NEN 3140-gecertificeerd.
 - Ruim 85% van de storingen is binnen het eerste uur opgelost.
 - Engels spreken: bevestigd (6 nov 2026). Prijzen op de homepage volgen `config.py` (geen losse bedragen meer); thuisbatterij aansluiten richtprijs `thuisbatterij_min`/`thuisbatterij_max` (€ 350–750); fabrieksgarantie materialen 2 jaar.

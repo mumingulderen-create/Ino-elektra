@@ -35,7 +35,7 @@ STORINGEN = [
         ],
         "faq": [
             ["Wie moet ik bellen als de hele straat geen stroom heeft?", "Bel het gratis Nationaal Storingsnummer 0800-9009. Zij geven de melding door aan de netbeheerder, in Utrecht is dat Stedin. Een elektricien kan storingen in het openbare net niet oplossen."],
-            ["Wat kost het als jullie komen voor een stroomstoring?", "Overdag (08:00–18:00) betaal je € {uur_dag} voor het eerste uur, inclusief btw en diagnose. In de avond (18:00–22:00) € {uur_avond}. 's Nachts (22:00–08:00) en op complete zaterdagen, zondagen en feestdagen € {uur_nacht}. Binnen de gemeente Utrecht zijn er geen voorrijkosten."],
+            ["Wat kost het als jullie komen voor een stroomstoring?", "Overdag (08:00–18:00) betaal je € {uur_dag} voor het eerste uur, inclusief btw en diagnose. In de avond (18:00–22:00) € {uur_avond}. 's Nachts (22:00–08:00) en op complete zaterdagen, zondagen en feestdagen € {uur_nacht}. Binnen de gemeente Utrecht zijn er op werkdagen van 08:00 tot 22:00 geen voorrijkosten."],
             ["Mag ik zelf een zekering vervangen?", "Een automaat of aardlekschakelaar weer omhoog zetten mag je zelf. Iets openschroeven of vervangen niet: laat dat aan een elektricien over. De hoofdzekering vóór de meter is van de netbeheerder en mag alleen door hen worden vervangen."],
             ["Hoe snel zijn jullie er?", "In de gemeente Utrecht meestal binnen {aanrijtijd_utrecht} minuten, in de randgemeenten binnen {aanrijtijd_regio} minuten. Bel, dan hoor je direct een tijd."],
         ],
@@ -66,7 +66,7 @@ STORINGEN = [
         "faq": [
             ["Is het gevaarlijk als mijn aardlekschakelaar vaak uitvalt?", "De aardlek doet zijn werk: hij beschermt je. Maar het betekent wel dat er ergens stroom weglekt. Blijf niet opnieuw inschakelen als hij direct terugvalt, en laat de oorzaak vinden."],
             ["Waarom valt de aardlek uit als het regent?", "Bijna altijd door vocht in een buitenstopcontact, buitenlamp, tuinverlichting of een kabel naar de schuur. Dat lossen we op met waterdichte verbindingen en de juiste IP-klasse."],
-            ["Wat kost het om een aardlekstoring te laten oplossen?", "We werken met een vast uurtarief: overdag € {uur_dag} voor het eerste uur, inclusief btw en diagnose, zonder voorrijkosten in Utrecht. In de meeste gevallen is de oorzaak binnen dat uur gevonden. Is er een onderdeel nodig, dan hoor je eerst de prijs."],
+            ["Wat kost het om een aardlekstoring te laten oplossen?", "We werken met een vast uurtarief: overdag € {uur_dag} voor het eerste uur, inclusief btw en diagnose, dan zonder voorrijkosten in Utrecht. In de meeste gevallen is de oorzaak binnen dat uur gevonden. Is er een onderdeel nodig, dan hoor je eerst de prijs."],
             ["Waarom valt de aardlekschakelaar 's nachts uit?", "'s Nachts draaien vooral apparaten die vanzelf aanslaan: koelkast, vriezer, boiler, vaatwasser of wasmachine met uitgestelde start. Heeft een van die apparaten een lek, dan valt de aardlek uit op het moment dat het apparaat aanslaat. Ook vocht door dauw of regen in een buitenstopcontact of tuinverlichting kan 's nachts een storing geven. Gebeurt het vaker? Bel ons, dan zoeken we de oorzaak op."],
             ["Kan overbelasting de aardlekschakelaar laten uitvallen?", "Meestal niet. Bij te veel apparaten op één groep valt de automaat van die groep uit, niet de aardlekschakelaar. Valt de aardlek uit als veel apparaten tegelijk aan staan? Dan lekken die samen vaak net te veel stroom weg, of is één van de apparaten defect."],
             ["Mijn aardlekschakelaar gaat niet meer omhoog. Wat nu?", "Gaat hij niet meer omhoog, of springt hij er direct weer uit, dan zit er een fout in een apparaat of in de installatie. Blijf niet proberen en houd hem nooit omhoog. Bel ons: we meten door waar het lek zit en vervangen zo nodig de aardlekschakelaar. Je hoort vooraf de prijs."],
@@ -99,7 +99,7 @@ STORINGEN = [
         "faq": [
             ["Wat is het verschil tussen een aardlekschakelaar en een automaat?", "Een automaat (installatieautomaat) beschermt tegen overbelasting en kortsluiting. Een aardlekschakelaar beschermt tegen weglekkende stroom, zoals bij een schok. In moderne kasten zitten ze vaak gecombineerd in één aardlekautomaat."],
             ["Kan ik een extra groep laten aanleggen tegen overbelasting?", "Ja. Een extra groep bijplaatsen kan vanaf € {extra_groep}, afhankelijk van je groepenkast. Stuur een foto van je meterkast, dan krijg je een vaste prijs."],
-            ["Komen jullie ook 's nachts bij kortsluiting?", "Ja, we zijn 24/7 bereikbaar. 's Nachts, op zondag en feestdagen geldt € {uur_nacht} voor het eerste uur, inclusief btw en diagnose."],
+            ["Komen jullie ook 's nachts bij kortsluiting?", "Ja, we zijn 24/7 bereikbaar. 's Nachts, op zondag en feestdagen geldt € {uur_nacht} voor het eerste uur, inclusief btw en diagnose. Daar komen voorrijkosten bij; dat bedrag hoor je vooraf."],
         ],
         "gerelateerd": ["aardlekschakelaar-springt-eruit", "stopcontact-werkt-niet"],
     },

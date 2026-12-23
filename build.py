@@ -16,8 +16,8 @@ import sys, os, re, json, glob, hashlib, datetime, shutil
 ROOT = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(ROOT, "bouw"))
 
-from config import SITE_URL, BEDRIJF as B, TARIEVEN as T, TARIEF_ZIN, VOORRIJ_ZIN, AANRIJTIJD
-from config import TARIEF_ZIN_EN, VOORRIJ_ZIN_EN
+from config import SITE_URL, BEDRIJF as B, TARIEVEN as T, TARIEF_ZIN, VOORRIJ_ZIN, VOORRIJ_KORT, AANRIJTIJD
+from config import TARIEF_ZIN_EN, VOORRIJ_ZIN_EN, VOORRIJ_KORT_EN
 from wijken import WIJKEN, OVERIGE_UTRECHT, OVERIGE_REGIO
 from storingen import STORINGEN
 from wijken_en import WIJKEN_EN
@@ -51,6 +51,7 @@ PLACEHOLDERS = {
     "tarief_zin": TARIEF_ZIN,
     "tarief_zin_klein": TARIEF_ZIN[0].lower() + TARIEF_ZIN[1:],
     "voorrij_zin": VOORRIJ_ZIN,
+    "voorrij_kort": VOORRIJ_KORT,
     "actief_sinds": B["actief_sinds"],
     "kvk": B["kvk"],
     "jaar": str(datetime.date.today().year),
@@ -69,6 +70,7 @@ PLACEHOLDERS_EN.update({
     "tarief_zin": TARIEF_ZIN_EN,
     "tarief_zin_klein": TARIEF_ZIN_EN[0].lower() + TARIEF_ZIN_EN[1:],
     "voorrij_zin": VOORRIJ_ZIN_EN,
+    "voorrij_kort": VOORRIJ_KORT_EN,
     "google_score": taal.getal_en(B["google_score"]),
 })
 

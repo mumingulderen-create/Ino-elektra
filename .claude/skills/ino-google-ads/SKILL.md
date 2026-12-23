@@ -42,7 +42,7 @@ Antwoord kort en in het Nederlands. De advertenties staan in het Google Ads-acco
 
 ## INO-feiten in advertenties
 Mag (waarden altijd uit `config.py`):
-- 24/7 bereikbaar, vaste prijs vooraf, prijzen uit `TARIEVEN` ("vanaf" waar de site "vanaf" zegt), geen voorrijkosten binnen de gemeente Utrecht.
+- 24/7 bereikbaar, vaste prijs vooraf, prijzen uit `TARIEVEN` ("vanaf" waar de site "vanaf" zegt), geen voorrijkosten binnen de gemeente Utrecht **alleen op werkdagen van 08:00 tot 22:00** (bevestigd 23 dec 2026): zet die tijd er altijd bij, 's nachts en in het weekend zijn er wel voorrijkosten.
 - Aanrijtijd **5–30 min binnen de gemeente Utrecht** en **15–40 min daarbuiten** (niet voor Amersfoort en Veenendaal).
 - Ruim 85% van de storingen binnen het eerste uur opgelost: alleen met final URL `/spoed-elektricien-utrecht/` of `/en/emergency-electrician-utrecht/` (staat alleen op de spoedpagina).
 - NEN 3140-gecertificeerd, werkt volgens NEN 1010, Erkend leerbedrijf SBB, garantie op het werk (`garantie_maanden`, nu 12 maanden), 2 jaar fabrieksgarantie op materialen.

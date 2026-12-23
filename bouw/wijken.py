@@ -26,7 +26,7 @@ WIJKEN = [
             "Nobelstraat"
         ],
         "aanrijtijd": "{aanrijtijd_utrecht} min",
-        "intro": "Geen stroom in een monumentaal pand, stoppen doorgeslagen of je meterkast moderniseren in de Utrechtse binnenstad? INO Elektra is gevestigd in Utrecht en kent de unieke installaties rondom de Oudegracht, de Neude en het Museumkwartier door en door. Rechtstreeks contact met een gediplomeerde elektricien, heldere prijsafspraken vooraf en binnen de gemeente Utrecht rekenen wij nooit voorrijkosten.",
+        "intro": "Geen stroom in een monumentaal pand, stoppen doorgeslagen of je meterkast moderniseren in de Utrechtse binnenstad? INO Elektra is gevestigd in Utrecht en kent de unieke installaties rondom de Oudegracht, de Neude en het Museumkwartier door en door. Rechtstreeks contact met een gediplomeerde elektricien, heldere prijsafspraken vooraf en op werkdagen tot 22:00 geen voorrijkosten binnen de gemeente Utrecht.",
         "woningen": "In de historische binnenstad van Utrecht tref je veel eeuwenoude panden, grachtenpanden en monumentale herenhuizen aan. De elektra is hier vaak door de decennia heen stapsgewijs uitgebreid. In de praktijk komen we regelmatig nog stoffen bedrading tegen, oude stalen leidingen, ontbrekende aarding in woonvertrekken en overbelaste smeltzekeringen. Wie overstapt op een moderne inductiekookplaat, airconditioning of zwaardere apparatuur, heeft een vakkundige verzwaring en complete modernisering naar aardlekautomaten volgens NEN 1010 nodig.",
         "klussen": [
             [
@@ -54,7 +54,7 @@ WIJKEN = [
             ],
             [
                 "Hoe zit het met voorrijkosten in de binnenstad?",
-                "Binnen de gehele gemeente Utrecht, inclusief het centrum en Museumkwartier, rekenen wij € {voorrijkosten_utrecht} voorrijkosten."
+                "Binnen de gehele gemeente Utrecht, inclusief het centrum en Museumkwartier, rekenen wij op werkdagen van 08:00 tot 22:00 € {voorrijkosten_utrecht} voorrijkosten. 's Nachts, in het weekend en op feestdagen komen er wel voorrijkosten bij; dat bedrag hoor je vooraf."
             ]
         ]
     },
@@ -93,7 +93,7 @@ WIJKEN = [
                 "Snel doormeten van vertakkingen en vochtproblemen in oude souterrains en kelders."
             ]
         ],
-        "lokaal": "In Oudwijk en Abstede is straatparkeren vaak gereguleerd. Wij rekenen in heel Utrecht Oost geen voorrijkosten en hanteren altijd vaste tarieven vooraf.",
+        "lokaal": "In Oudwijk en Abstede is straatparkeren vaak gereguleerd. Wij rekenen in heel Utrecht Oost op werkdagen tot 22:00 geen voorrijkosten en hanteren altijd vaste tarieven vooraf.",
         "faq": [
             [
                 "Is een 3-fase verzwaring noodzakelijk voor een kookplaat in Utrecht Oost?",
@@ -119,7 +119,7 @@ WIJKEN = [
             "Vleuterweide"
         ],
         "aanrijtijd": "{aanrijtijd_utrecht} min",
-        "intro": "Laadpaal installeren, groepenkast uitbreiden of een storing in je nieuwbouwwoning in Leidsche Rijn? INO werkt in Parkwijk, Terwijde, Langerak, Het Zand en de rest van Leidsche Rijn. Vaste prijs vooraf, geen voorrijkosten binnen de gemeente Utrecht.",
+        "intro": "Laadpaal installeren, groepenkast uitbreiden of een storing in je nieuwbouwwoning in Leidsche Rijn? INO werkt in Parkwijk, Terwijde, Langerak, Het Zand en de rest van Leidsche Rijn. Vaste prijs vooraf en op werkdagen tot 22:00 geen voorrijkosten.",
         "woningen": "Leidsche Rijn is vanaf eind jaren '90 gebouwd, dus de installaties zijn relatief nieuw en veilig. De vragen hier gaan dan ook minder over veroudering en meer over uitbreiden: een laadpaal op de oprit, een warmtepomp, zonnepanelen, een elektrisch verwarmde uitbouw of een tuinhuis met stroom. Een groepenkast die bij oplevering precies groot genoeg was, zit dan snel vol. Vaak is uitbreiden met een extra aardlekautomaat genoeg; soms is een 3-fase aansluiting slimmer.",
         "klussen": [
             [
@@ -151,7 +151,7 @@ WIJKEN = [
             ],
             [
                 "Werken jullie ook in Vleuten en De Meern?",
-                "Ja. Vleuten, De Meern en Vleuterweide horen bij de gemeente Utrecht, dus ook daar zonder voorrijkosten."
+                "Ja. Vleuten, De Meern en Vleuterweide horen bij de gemeente Utrecht, dus ook daar op werkdagen van 08:00 tot 22:00 zonder voorrijkosten."
             ]
         ]
     },
@@ -170,7 +170,7 @@ WIJKEN = [
             "Máximapark"
         ],
         "aanrijtijd": "{aanrijtijd_utrecht} min",
-        "intro": "Betrouwbare elektricien gezocht in Vleuten, De Meern of Haarzuilens? INO Elektra staat klaar voor groepenkastvervanging, laadpalen, krachtstroom en 24/7 storingshulp. Geen voorrijkosten binnen Utrecht, vaste prijzen en al het werk volgens NEN 1010.",
+        "intro": "Betrouwbare elektricien gezocht in Vleuten, De Meern of Haarzuilens? INO Elektra staat klaar voor groepenkastvervanging, laadpalen, krachtstroom en 24/7 storingshulp. Vaste prijzen, op werkdagen tot 22:00 geen voorrijkosten en al het werk volgens NEN 1010.",
         "woningen": "In Vleuten-De Meern vind je een gevarieerde combinatie van authentieke dorpskernen, ruime eengezinswoningen en moderne nieuwbouw zoals in Haarzicht en Veldhuizen. Veel woningen beschikken over een eigen oprit en ruime tuin. Veelgevraagde klussen zijn dan ook het aanleggen van krachtstroom naar de garage of schuur, het installeren van een laadpaal, en het doortrekken van grondkabels voor tuinverlichting.",
         "klussen": [
             [
@@ -190,7 +190,7 @@ WIJKEN = [
                 "Aanleg van waterdichte schakelaars, grondspots en spatwaterdichte contactdozen."
             ]
         ],
-        "lokaal": "Vleuten en De Meern vallen volledig onder de gemeente Utrecht, waardoor je profiteert van € {voorrijkosten_utrecht} voorrijkosten. Bij acute uitval zijn we vlot ter plaatse via de A2/A12/ring.",
+        "lokaal": "Vleuten en De Meern vallen volledig onder de gemeente Utrecht, waardoor je op werkdagen tot 22:00 € {voorrijkosten_utrecht} voorrijkosten betaalt. Bij acute uitval zijn we vlot ter plaatse via de A2/A12/ring.",
         "faq": [
             [
                 "Kan er een kabel naar mijn vrijstaande garage getrokken worden?",
@@ -216,7 +216,7 @@ WIJKEN = [
             "Cartesius"
         ],
         "aanrijtijd": "{aanrijtijd_utrecht} min",
-        "intro": "Elektricien in Utrecht West, Lombok of Oog in Al nodig? INO Elektra helpt je snel en vakkundig. Of het nu gaat om het veilig aansluiten van een nieuwe keuken, groepenkast vernieuwen of acute storingsdienst: je spreekt rechtstreeks met de vakman. Geen voorrijkosten binnen Utrecht en altijd een vaste prijs vooraf.",
+        "intro": "Elektricien in Utrecht West, Lombok of Oog in Al nodig? INO Elektra helpt je snel en vakkundig. Of het nu gaat om het veilig aansluiten van een nieuwe keuken, groepenkast vernieuwen of acute storingsdienst: je spreekt rechtstreeks met de vakman. Altijd een vaste prijs vooraf en op werkdagen tot 22:00 geen voorrijkosten.",
         "woningen": "Utrecht West kent een karakteristieke mix van gezellige vooroorlogse arbeiderswoningen in Lombok en Nieuw Engeland, en statige jaren '30 villa's en herenhuizen in Oog in Al. Bij verbouwingen stuiten bewoners geregeld op verouderde meterkasten, leidingen met onvoldoende capaciteit of ontbrekende aarding. Wij brengen de installatie volledig op het niveau van de huidige NEN 1010 veiligheidsnormen.",
         "klussen": [
             [
@@ -236,7 +236,7 @@ WIJKEN = [
                 "Snel lokaliseren en verhelpen van uitval in oudere circuits."
             ]
         ],
-        "lokaal": "In Lombok en Nieuw Engeland is parkeren vaak krap. Wij plannen onze ritten strak in en zorgen dat we materiaal direct bij de hand hebben. Geen voorrijkosten in heel Utrecht West.",
+        "lokaal": "In Lombok en Nieuw Engeland is parkeren vaak krap. Wij plannen onze ritten strak in en zorgen dat we materiaal direct bij de hand hebben. Op werkdagen tot 22:00 geen voorrijkosten in heel Utrecht West.",
         "faq": [
             [
                 "Kan ik mijn oude stoppenkast in Lombok behouden als ik elektrisch ga koken?",
@@ -263,7 +263,7 @@ WIJKEN = [
             "Geuzenwijk"
         ],
         "aanrijtijd": "{aanrijtijd_utrecht} min",
-        "intro": "Woon je in Zuilen, Ondiep of Pijlsweerd en zoek je een betrouwbare elektricien? INO Elektra is jouw lokale installateur in Utrecht Noordwest. Voor groepenkasten, Perilex, elektra-uitbreidingen en spoedservice. Altijd een duidelijke prijs vooraf, 100% transparant en geen voorrijkosten.",
+        "intro": "Woon je in Zuilen, Ondiep of Pijlsweerd en zoek je een betrouwbare elektricien? INO Elektra is jouw lokale installateur in Utrecht Noordwest. Voor groepenkasten, Perilex, elektra-uitbreidingen en spoedservice. Altijd een duidelijke prijs vooraf, 100% transparant en op werkdagen tot 22:00 geen voorrijkosten.",
         "woningen": "In Zuilen en Ondiep staan veel sfeervolle arbeiders- en spoorwegwoningen uit het begin van de 20e eeuw (zoals in Elinkwijk) naast gerenoveerde portiekwoningen en eigentijdse nieuwbouw langs de Vecht. Veel bewoners renoveren hun woning en schakelen over van aardgas naar inductie. Daarbij is vaak een upgrade van de meterkast nodig, het trekken van nieuwe bedrading en het aarden van natte ruimtes.",
         "klussen": [
             [
@@ -283,7 +283,7 @@ WIJKEN = [
                 "Gerichte foutdiagnose met professionele isolatieweerstandsmeters."
             ]
         ],
-        "lokaal": "Zuilen en Ondiep zijn uitstekend bereikbaar vanaf de Amsterdamsestraatweg en de Vleutenseweg. Binnen de gemeente Utrecht betaal je € {voorrijkosten_utrecht} voorrijkosten.",
+        "lokaal": "Zuilen en Ondiep zijn uitstekend bereikbaar vanaf de Amsterdamsestraatweg en de Vleutenseweg. Binnen de gemeente Utrecht betaal je op werkdagen tot 22:00 € {voorrijkosten_utrecht} voorrijkosten.",
         "faq": [
             [
                 "Mijn aardlekschakelaar springt er steeds uit in Ondiep, wat moet ik doen?",
@@ -309,7 +309,7 @@ WIJKEN = [
             "Zambesidreef e.o."
         ],
         "aanrijtijd": "{aanrijtijd_utrecht} min",
-        "intro": "Stroom uitgevallen, een aardlekschakelaar die blijft uitspringen of toe aan een nieuwe groepenkast in Overvecht? INO is een elektricien uit Utrecht die dagelijks in Overvecht-Noord en -Zuid werkt. Je belt direct met de monteur, krijgt vooraf een vaste prijs en betaalt binnen de gemeente Utrecht geen voorrijkosten.",
+        "intro": "Stroom uitgevallen, een aardlekschakelaar die blijft uitspringen of toe aan een nieuwe groepenkast in Overvecht? INO is een elektricien uit Utrecht die dagelijks in Overvecht-Noord en -Zuid werkt. Je belt direct met de monteur, krijgt vooraf een vaste prijs en betaalt op werkdagen tot 22:00 geen voorrijkosten.",
         "woningen": "Overvecht is grotendeels in de jaren '60 en '70 gebouwd: veel portiek- en galerijflats langs de dreven, aangevuld met eengezinswoningen en nieuwere bouw na de renovaties van de afgelopen jaren. In woningen die nooit vernieuwd zijn zien we vaak een groepenkast met weinig groepen, niet alle groepen achter een aardlekschakelaar en in slaapkamers soms nog stopcontacten zonder randaarde. Omdat steeds meer bewoners overstappen op elektrisch koken, is een extra kookgroep of Perilex-aansluiting hier een van onze meest gevraagde klussen.",
         "klussen": [
             [
@@ -333,7 +333,7 @@ WIJKEN = [
         "faq": [
             [
                 "Rekenen jullie voorrijkosten in Overvecht?",
-                "Nee. Overvecht valt binnen de gemeente Utrecht, dus je betaalt geen voorrijkosten. Je betaalt alleen het vaste tarief dat we vooraf afspreken."
+                "Op werkdagen van 08:00 tot 22:00 niet: Overvecht valt binnen de gemeente Utrecht. 's Nachts, in het weekend en op feestdagen wel; dat bedrag hoor je vooraf."
             ],
             [
                 "Mag ik in mijn huurwoning de groepenkast laten vervangen?",
@@ -359,7 +359,7 @@ WIJKEN = [
             "Rotsoord"
         ],
         "aanrijtijd": "{aanrijtijd_utrecht} min",
-        "intro": "Elektricien in Hoograven, Lunetten of Tolsteeg gezocht? INO Elektra is gevestigd in Utrecht en staat voor vakmanschap, veiligheid en transparante prijzen. Van het vervangen van je meterkast tot keuken-elektra en storingshulp: wij helpen je snel en zonder voorrijkosten.",
+        "intro": "Elektricien in Hoograven, Lunetten of Tolsteeg gezocht? INO Elektra is gevestigd in Utrecht en staat voor vakmanschap, veiligheid en transparante prijzen. Van het vervangen van je meterkast tot keuken-elektra en storingshulp: wij helpen je snel en op werkdagen tot 22:00 zonder voorrijkosten.",
         "woningen": "In Hoograven en Tolsteeg vind je een rijke variatie van jaren '30 en '50 woningen tot de kenmerkende jaren '70 bloemkool-indeling in Lunetten en nieuwe lofts op Rotsoord. Veel keukens en badkamers worden verbouwd, waarbij extra geaarde groepen nodig zijn voor vaatwassers, inductiekookplaten en ovens. Wij zorgen voor een veilige verdeling over de verschillende fasen en aardlekschakelaars.",
         "klussen": [
             [
@@ -379,7 +379,7 @@ WIJKEN = [
                 "Lekstromen doormeten in vochtige kruipruimtes en buitenbekabeling."
             ]
         ],
-        "lokaal": "Dankzij de ligging nabij de Waterlinieweg en de ring Utrecht Zuid zijn wij zeer snel op locatie in Hoograven en Lunetten. Geen voorrijkosten.",
+        "lokaal": "Dankzij de ligging nabij de Waterlinieweg en de ring Utrecht Zuid zijn wij zeer snel op locatie in Hoograven en Lunetten. Op werkdagen tot 22:00 geen voorrijkosten.",
         "faq": [
             [
                 "Hoeveel groepen mogen er achter één aardlekschakelaar?",
@@ -402,7 +402,7 @@ WIJKEN = [
             "Kanaleneiland-Centrum"
         ],
         "aanrijtijd": "{aanrijtijd_utrecht} min",
-        "intro": "Een elektricien nodig in Kanaleneiland? INO helpt bewoners tussen het Merwedekanaal en het Amsterdam-Rijnkanaal met storingen, nieuwe groepen en complete groepenkasten. Vaste prijs vooraf, geen voorrijkosten binnen Utrecht en bij spoed 24/7 bereikbaar.",
+        "intro": "Een elektricien nodig in Kanaleneiland? INO helpt bewoners tussen het Merwedekanaal en het Amsterdam-Rijnkanaal met storingen, nieuwe groepen en complete groepenkasten. Vaste prijs vooraf, op werkdagen tot 22:00 geen voorrijkosten en bij spoed 24/7 bereikbaar.",
         "woningen": "Kanaleneiland is een typische wederopbouwwijk uit eind jaren '50 en begin jaren '60, met veel portiekflats en lange bouwblokken. De originele elektrische installatie is daar vaak aangelegd voor een paar lampen en een wasmachine, niet voor de apparaten die we nu gebruiken. Dat merk je aan groepen die uitvallen zodra de waterkoker, magnetron en airfryer tegelijk aan staan. Een extra groep of een nieuwe groepenkast lost dat structureel op.",
         "klussen": [
             [
@@ -434,7 +434,7 @@ WIJKEN = [
             ],
             [
                 "Zijn er voorrijkosten in Kanaleneiland?",
-                "Nee, Kanaleneiland valt binnen de gemeente Utrecht. Je betaalt geen voorrijkosten."
+                "Op werkdagen van 08:00 tot 22:00 niet: Kanaleneiland valt binnen de gemeente Utrecht. 's Nachts, in het weekend en op feestdagen wel; dat bedrag hoor je vooraf."
             ]
         ]
     },
@@ -450,7 +450,7 @@ WIJKEN = [
             "Dichterswijk (grenzend)"
         ],
         "aanrijtijd": "{aanrijtijd_utrecht} min",
-        "intro": "INO is je elektricien in Transwijk, van de flats rond Park Transwijk tot de eengezinswoningen richting het Merwedekanaal. Of het nu gaat om een storing, een nieuwe groepenkast of extra stopcontacten: je krijgt vooraf een vaste prijs en betaalt binnen Utrecht geen voorrijkosten.",
+        "intro": "INO is je elektricien in Transwijk, van de flats rond Park Transwijk tot de eengezinswoningen richting het Merwedekanaal. Of het nu gaat om een storing, een nieuwe groepenkast of extra stopcontacten: je krijgt vooraf een vaste prijs en betaalt op werkdagen tot 22:00 geen voorrijkosten.",
         "woningen": "Transwijk is net als het naastgelegen Kanaleneiland na de oorlog gebouwd, met een mix van flats en rijtjeshuizen. Veel woningen zijn inmiddels verbouwd: een open keuken, een uitbouw of een zolderkamer. Precies daar gaat het vaak mis, omdat de installatie niet is meegegroeid. We zien regelmatig verlengde leidingen, te veel stopcontacten op één groep en een groepenkast die vol zit. In de oudere, vooroorlogse huizen van de aangrenzende Dichterswijk komen we daarnaast nog weleens oude bedrading tegen.",
         "klussen": [
             [
@@ -478,7 +478,7 @@ WIJKEN = [
             ],
             [
                 "Werken jullie ook in de Dichterswijk en Rivierenwijk?",
-                "Ja, we werken in heel Utrecht-Zuidwest en Zuid. Overal geldt dezelfde vaste prijs zonder voorrijkosten."
+                "Ja, we werken in heel Utrecht-Zuidwest en Zuid. Overal gelden dezelfde vaste prijzen, op werkdagen van 08:00 tot 22:00 zonder voorrijkosten."
             ],
             [
                 "Hoe lang duurt het vervangen van een groepenkast?",
@@ -500,7 +500,7 @@ WIJKEN = [
             "Lauwerecht"
         ],
         "aanrijtijd": "{aanrijtijd_utrecht} min",
-        "intro": "Elektricien in Utrecht Noordoost, Wittevrouwen of Tuindorp gezocht? INO Elektra is gespecialiseerd in het vakkundig aanpassen en vernieuwen van elektrotechnische installaties in historische en vooroorlogse woningen. Betrouwbaar, volgens NEN 1010 en zonder voorrijkosten binnen Utrecht.",
+        "intro": "Elektricien in Utrecht Noordoost, Wittevrouwen of Tuindorp gezocht? INO Elektra is gespecialiseerd in het vakkundig aanpassen en vernieuwen van elektrotechnische installaties in historische en vooroorlogse woningen. Betrouwbaar, volgens NEN 1010 en op werkdagen tot 22:00 zonder voorrijkosten.",
         "woningen": "Wittevrouwen en Tuinwijk behoren tot de meest gewilde woonwijken van Utrecht met prachtige gevels uit de late 19e en vroege 20e eeuw. Tuindorp kenmerkt zich door hoogwaardige jaren '30 bouw. De elektrische installaties vragen hier om echt vakmanschap: oude stuc- en lijstwerkplafonds moeten behouden blijven terwijl de capaciteit verdubbeld wordt voor inductiekoken, zonnepanelen en quookers.",
         "klussen": [
             [
@@ -520,7 +520,7 @@ WIJKEN = [
                 "Sfeervolle verlichting in stadstuinen met veilige spatwaterdichte IP65 aansluitingen."
             ]
         ],
-        "lokaal": "In Wittevrouwen en Tuinwijk kan parkeren uitdagend zijn. Wij houden hier rekening mee in onze planning. Geen voorrijkosten in heel Noordoost.",
+        "lokaal": "In Wittevrouwen en Tuinwijk kan parkeren uitdagend zijn. Wij houden hier rekening mee in onze planning. Op werkdagen tot 22:00 geen voorrijkosten in heel Noordoost.",
         "faq": [
             [
                 "Kunnen jullie extra groepen toevoegen zonder dat de hele meterkast vervangen moet worden?",

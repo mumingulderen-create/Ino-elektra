@@ -28,7 +28,7 @@
           WhatsApp een foto van je situatie
         </a>
         <div class="hero-price-hint">
-          💶 <strong>Vast all-in tarief:</strong> € {{uur_dag}} (08–18u) · € {{uur_avond}} (18–22u) · € {{uur_nacht}} (nacht &amp; weekend) · geen voorrijkosten in Utrecht
+          💶 <strong>Vast uurtarief incl. btw:</strong> € {{uur_dag}} (08–18u) · € {{uur_avond}} (18–22u) · € {{uur_nacht}} (nacht &amp; weekend) · ma–vr 08–22u geen voorrijkosten in Utrecht
         </div>
       </div>
 
@@ -39,7 +39,7 @@
         </span>
         <span>
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>
-          Geen voorrijkosten binnen gemeente Utrecht
+          {{voorrij_kort}}
         </span>
         <span>
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>
@@ -71,7 +71,7 @@
       <div class="anti-malafide-pills">
         <span>Officieel KvK Geregistreerd</span>
         <span>Rechtstreeks contact</span>
-        <span>Transparante all-in tarieven</span>
+        <span>Transparante tarieven vooraf</span>
         <span>12 Mnd Garantie</span>
       </div>
     </div>
@@ -144,7 +144,7 @@
     <div class="section-heading">
       <span class="eyebrow">100% TRANSPARANTE TARIEVEN</span>
       <h2>Geen Verrassingen: Duidelijke Spoedtarieven Vooraf</h2>
-      <p class="lead">We werken met heldere all-in uurtarieven inclusief btw en diagnose binnen Utrecht. Geen torenhoge 'nachttoeslagen' achteraf op de rekening.</p>
+      <p class="lead">We werken met heldere uurtarieven, inclusief btw en diagnose. Ook 's nachts en in het weekend hoor je vooraf wat het kost, dus geen verrassingen achteraf op de rekening.</p>
     </div>
 
     <div class="spoed-pricing-grid">
@@ -155,7 +155,7 @@
         <div class="spoed-price-tag">€ {{uur_dag}},- <span>all-in (1e uur)</span></div>
         <p>Tussen 08:00 en 18:00 uur. Inclusief btw, diagnose en actieve hersteltijd.</p>
         <ul class="spoed-price-list">
-          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg> Geen voorrijkosten binnen gemeente Utrecht</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg> {{voorrij_kort}}</li>
           <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg> Inclusief professionele storingsmeting</li>
           <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg> Vervolgtijd: € {{kwartier_dag}} per kwartier</li>
           <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg> Betaling per betaalverzoek of factuur</li>
@@ -170,7 +170,7 @@
         <div class="spoed-price-tag">€ {{uur_avond}},- <span>all-in (1e uur)</span></div>
         <p>Buiten kantooruren. Snelle hulp bij storingen op doordeweekse avonden.</p>
         <ul class="spoed-price-list">
-          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg> Geen voorrijkosten binnen gemeente Utrecht</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg> {{voorrij_kort}}</li>
           <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg> Snelle aanrijtijd: {{aanrijtijd_utrecht}} minuten in Utrecht</li>
           <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg> Vervolgtijd: € {{kwartier_avond}} per kwartier</li>
           <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg> NEN 3140 veilige noodoplossing</li>
@@ -182,7 +182,7 @@
       <div class="spoed-price-card">
         <span class="spoed-price-badge">Nacht &amp; weekend</span>
         <h3>22:00 – 08:00 &amp; za/zo</h3>
-        <div class="spoed-price-tag">€ {{uur_nacht}},- <span>all-in (1e uur)</span></div>
+        <div class="spoed-price-tag">€ {{uur_nacht}},- <span>1e uur, plus voorrijkosten</span></div>
         <p>Nacht, zaterdag, zondag en feestdagen, voor acute gevaren en stroomuitval.</p>
         <ul class="spoed-price-list">
           <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg> 24/7 telefonisch bereikbaar en paraat</li>
@@ -258,7 +258,7 @@
         <span>+</span>
       </button>
       <div class="faq-a">
-        Nee, binnen de gemeente Utrecht betaal je geen voorrijkosten. Je betaalt enkel het duidelijke all-in uurtarief inclusief btw en diagnose.
+        Overdag en 's avonds niet: op werkdagen van 08:00 tot 22:00 betaal je enkel het duidelijke uurtarief, inclusief btw en diagnose. 's Nachts, in het weekend en op feestdagen komen er wel voorrijkosten bij; dat bedrag hoor je vooraf.
       </div>
 
       <button class="faq-q" type="button">
