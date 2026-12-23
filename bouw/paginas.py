@@ -4,8 +4,8 @@ voor blokken die in content-bestanden kunnen worden gezet met {{BLOK_NAAM}}.
 """
 import json
 from html import escape
-from config import SITE_URL, BEDRIJF as B, TARIEVEN as T, TARIEF_ZIN, VOORRIJ_ZIN, VOORRIJ_KORT, AANRIJTIJD
-from config import TARIEF_ZIN_EN, VOORRIJ_ZIN_EN, VOORRIJ_KORT_EN
+from config import SITE_URL, BEDRIJF as B, TARIEVEN as T, TARIEF_ZIN, VOORRIJ_ZIN, AANRIJTIJD
+from config import TARIEF_ZIN_EN, VOORRIJ_ZIN_EN
 from layout import wa_url, ICON_TEL, ICON_WA
 import taal
 from taal import L, pad
@@ -99,7 +99,7 @@ def blok_stedin_checker(toon_kop=True):
           <span class="stedin-col-badge badge-ino">⚡ {L("INO Elektrotechniek (24/7 Spoed)", "INO electricians (24/7 emergency)")}</span>
           <h3>{L("Wanneer bel je INO?", "When do you call INO?")}</h3>
           <p class="stedin-col-sub" style="font-weight:600;color:var(--ink);line-height:1.45">
-            {L("Vast uurtarief incl. btw", "Fixed hourly rate incl. VAT")}: <strong>€ {T['uur_dag']}</strong> ({L("08–18u", "08:00–18:00")}) · <strong>€ {T['uur_avond']}</strong> ({L("18–22u", "18:00–22:00")}) · <strong>€ {T['uur_nacht']}</strong> ({L("nacht &amp; weekend", "night &amp; weekend")})
+            {L("Vast all-in tarief", "Fixed all-in rate")}: <strong>€ {T['uur_dag']}</strong> ({L("08–18u", "08:00–18:00")}) · <strong>€ {T['uur_avond']}</strong> ({L("18–22u", "18:00–22:00")}) · <strong>€ {T['uur_nacht']}</strong> ({L("nacht &amp; weekend", "night &amp; weekend")})
           </p>
         </div>
 
@@ -468,7 +468,7 @@ def groepenkast_calculator():
 
             <div class="calc-guarantee-note">
               <span>{L("Bindende vaste all-in prijs vooraf", "Binding fixed all-in price upfront")}</span>
-              <span>{L(VOORRIJ_KORT, VOORRIJ_KORT_EN)}</span>
+              <span>{L("Geen voorrijkosten binnen de gemeente Utrecht", "No call-out charge within the municipality of Utrecht")}</span>
             </div>
           </div>
         </div>
@@ -510,7 +510,7 @@ def klus_link(titel, omschrijving=""):
 def wijk_pagina(w, alle):
     naam = w["naam"]
     in_utrecht = w["type"] == "wijk"
-    voorrij = L("Ma–vr 08–22 uur geen voorrijkosten", "No call-out charge Mon–Fri 08:00–22:00") if in_utrecht else L(f"€ {tv('km_tarief')}/km voorrijden", f"€ {tv('km_tarief')}/km travel")
+    voorrij = L("Geen voorrijkosten", "No call-out charge") if in_utrecht else L(f"€ {tv('km_tarief')}/km voorrijden", f"€ {tv('km_tarief')}/km travel")
     locatie = f"{naam}, Utrecht" if in_utrecht else naam
     buurten = "".join(f"<span>{escape(b)}</span>" for b in w["buurten"])
     klussen = "".join(
@@ -533,8 +533,8 @@ def wijk_pagina(w, alle):
 ''') if praktijk else ""
     andere_links = "".join(f'<a href="{pad("/elektricien-" + x["slug"] + "/")}">{L("Elektricien", "Electrician")} {x["naam"]}</a>' for x in andere)
     if in_utrecht:
-        tarief_voorrij = L(f"Binnen de gemeente Utrecht, en dus ook in {naam}, rekenen we op werkdagen van 08:00 tot 22:00 geen voorrijkosten. 's Nachts, in het weekend en op feestdagen wel; dat bedrag hoor je vooraf.",
-                           f"Within the municipality of Utrecht, including {naam}, there is no call-out charge on weekdays from 08:00 to 22:00. At night, at weekends and on public holidays there is one; you hear the amount upfront.")
+        tarief_voorrij = L(f"Binnen de gemeente Utrecht, en dus ook in {naam}, rekenen we geen voorrijkosten.",
+                           f"Within the municipality of Utrecht, including {naam}, there is no call-out charge.")
     else:
         tarief_voorrij = L(f"{naam} ligt buiten de gemeente Utrecht. Voorrijden kost € {T['km_tarief']} per km; dat bedrag hoor je altijd vooraf.",
                            f"{naam} is outside the municipality of Utrecht. Travel costs € {tv('km_tarief')} per km; you always hear the amount upfront.")
@@ -621,7 +621,7 @@ def wijk_pagina(w, alle):
               f"Elektricien {kort} | 24/7 storing | INO",
               f"Elektricien {kort} | INO"]
     title = next(t for t in titles if len(t) <= 60 or t is titles[-1])
-    voordeel = f"{T['garantie_maanden']} maanden garantie" if in_utrecht else "eerlijke km-vergoeding"
+    voordeel = "geen voorrijkosten" if in_utrecht else "eerlijke km-vergoeding"
     descs = [f"Elektricien in {naam} nodig? Storing, groepenkast of perilex. Vaste prijs vooraf, 24/7 bereikbaar, {voordeel}. Bel {B['telefoon_tonen']}.",
              f"Elektricien in {naam} nodig? Storing, groepenkast of perilex. Vaste prijs vooraf en {voordeel}. Bel {B['telefoon_tonen']}.",
              f"Elektricien in {kort} nodig? Storing, groepenkast of perilex. Vaste prijs vooraf en {voordeel}. Bel {B['telefoon_tonen']}.",
@@ -647,7 +647,7 @@ def _wijk_meta_en(w, naam, kort, in_utrecht, locatie, body):
               f"Electrician {kort} | 24/7 | INO",
               f"Electrician {kort} | INO"]
     title = next(t for t in titles if len(t) <= 60 or t is titles[-1])
-    voordeel = f"{T['garantie_maanden']}-month guarantee" if in_utrecht else "fair mileage rate"
+    voordeel = "no call-out charge" if in_utrecht else "fair mileage rate"
     descs = [f"Need an electrician in {naam}? Power faults, fuse boxes, Perilex. Fixed price upfront, available 24/7, {voordeel}. Call {B['telefoon_tonen']}.",
              f"Need an electrician in {naam}? Faults, fuse boxes, Perilex. Fixed price upfront and {voordeel}. Call {B['telefoon_tonen']}.",
              f"Need an electrician in {kort}? Faults, fuse boxes, Perilex. Fixed price upfront and {voordeel}. Call {B['telefoon_tonen']}.",
@@ -694,8 +694,8 @@ def storing_pagina(s, alle):
       <a class="btn btn-primary btn-lg" href="tel:{B['telefoon_e164']}" data-track="bellen">{ICON_TEL} {L("Direct een elektricien", "Electrician now")}: {B['telefoon_tonen']}</a>
       <a class="btn btn-whatsapp" href="{wa}" target="_blank" rel="noopener" data-track="whatsapp">{ICON_WA} {L("Stuur foto via WhatsApp", "Send a photo via WhatsApp")}</a>
     </div>"""
-        hero_meta_html = L(f"""<div class="meta-row"><span>Direct de monteur aan de lijn</span><span>Vaste prijs vóór we beginnen</span><span>{T['garantie_maanden']} maanden garantie</span></div>""",
-                           f"""<div class="meta-row"><span>Speak directly to the electrician</span><span>Fixed price before we start</span><span>{T['garantie_maanden']}-month guarantee</span><span>English spoken</span></div>""")
+        hero_meta_html = L("""<div class="meta-row"><span>Direct de monteur aan de lijn</span><span>Vaste prijs vóór we beginnen</span><span>Geen voorrijkosten in Utrecht</span></div>""",
+                           """<div class="meta-row"><span>Speak directly to the electrician</span><span>Fixed price before we start</span><span>No call-out charge in Utrecht</span><span>English spoken</span></div>""")
         stedin_blok = ""
 
     hero_pad = ' style="padding-bottom:12px"' if is_stroomstoring else ""
@@ -777,7 +777,7 @@ def blok_wijken_hub(wijken, overige_utrecht, overige_regio):
                 f'<p>{escape(sub)}</p></div></a>')
     u = [card(w["naam"], " · ".join(w["buurten"][:3]), f"/elektricien-{w['slug']}/") for w in wijken if w["type"] == "wijk"]
     r = [card(w["naam"], " · ".join(w["buurten"][:3]), f"/elektricien-{w['slug']}/") for w in wijken if w["type"] == "plaats"]
-    return (f'<h2 class="wijk-label">{L("Gemeente Utrecht · ma–vr 08–22 uur geen voorrijkosten", "Municipality of Utrecht · no call-out charge Mon–Fri 08:00–22:00")}</h2><div class="wijk-grid">{"".join(u)}</div>'
+    return (f'<h2 class="wijk-label">{L("Gemeente Utrecht · geen voorrijkosten", "Municipality of Utrecht · no call-out charge")}</h2><div class="wijk-grid">{"".join(u)}</div>'
             f'<h2 class="wijk-label">{L("Regio Utrecht", "Utrecht region")} · € {tv("km_tarief")} per km</h2><div class="wijk-grid">{"".join(r)}</div>')
 
 
@@ -879,7 +879,7 @@ def blok_storing_rekenhulp():
         <div><span class="rh-label">{L("Indicatie arbeidskosten", "Estimated labour cost")}</span><strong class="rh-bedrag">€ {T['uur_dag']}</strong><span class="rh-uitleg"></span></div>
         <ul>
           <li>{L("Eerste uur is inclusief diagnose en btw, daarna per kwartier.", "The first hour includes diagnosis and VAT, then per quarter hour.")}</li>
-          <li>{L("Gemeente Utrecht: ma–vr 08–22 uur geen voorrijkosten, nacht en weekend wel (niet meegerekend). Buiten de gemeente", "Municipality of Utrecht: no call-out charge Mon–Fri 08:00–22:00, but there is one at night and at weekends (not included here). Outside the municipality")} € {tv('km_tarief')} per km.</li>
+          <li>{L("Gemeente Utrecht: geen voorrijkosten. Daarbuiten", "Municipality of Utrecht: no call-out charge. Outside it")} € {tv('km_tarief')} per km.</li>
           <li>{L("Materiaal komt erbij en bespreken we altijd eerst met je.", "Materials are extra and we always discuss them with you first.")}</li>
         </ul>
         <div class="rh-knoppen">

@@ -6,7 +6,7 @@
 # Kop "Over 85% fixed in first hour" alleen in een advertentiegroep met final URL
 # /en/emergency-electrician-utrecht/ (daar staat het; op de homepage niet).
 # Buiten de gemeente Utrecht: "On site in 5–30 minutes" vervangen door 15–40 minutes
-# (niet voor Amersfoort en Veenendaal). "No call-out charge" geldt alleen op werkdagen tot 22:00: nooit zonder die tijd noemen.
+# (niet voor Amersfoort en Veenendaal) en "No call-out charge in Utrecht" weglaten.
 
 [koppen]
 English-speaking electrician
@@ -17,7 +17,7 @@ On site in 5–30 minutes
 Fixed price upfront
 Fuse box from € 695 all-in
 Perilex connection € 120
-Daytime € 90 per hour
+No call-out charge in Utrecht
 NEN 3140 certified
 Working in Utrecht since 2021
 Call us in English or Dutch

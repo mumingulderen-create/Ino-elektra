@@ -4,8 +4,7 @@
 # Kop "Ruim 85% binnen 1 uur opgelost" alleen in een advertentiegroep met final URL
 # /spoed-elektricien-utrecht/ (daar staat het; op de homepage niet).
 # Buiten de gemeente Utrecht: kop "Ter plaatse in 5–30 minuten" vervangen door 15–40 minuten
-# (niet voor Amersfoort en Veenendaal).
-# Geen voorrijkosten in Utrecht geldt alleen op werkdagen tot 22 uur: noem het nooit zonder die tijd.
+# (niet voor Amersfoort en Veenendaal) en "Geen voorrijkosten in Utrecht" weglaten.
 
 [koppen]
 Elektricien Utrecht
@@ -15,7 +14,7 @@ Ter plaatse in 5–30 minuten
 Vaste prijs vooraf
 Groepenkast vanaf € 695
 Perilex-stekker voor € 120
-Overdag € 90 per uur incl. btw
+Geen voorrijkosten in Utrecht
 NEN 3140-gecertificeerd
 Sinds 2021 actief in Utrecht
 Storingsdienst dag en nacht

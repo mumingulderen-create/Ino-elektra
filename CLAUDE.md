@@ -17,7 +17,7 @@ Dit is het enige regelbestand. Geef het mee aan elke AI die aan de site werkt. U
 - Zaterdag, zondag, feestdagen en 22:00–08:00: nachttarief.
 - Aanrijtijd vanuit Overvecht: gemeente Utrecht 5–30 min, daarbuiten 15–40 min (`AANRIJTIJD`). Geen andere tijden noemen.
 - **Niet** NEN 1010-gecertificeerd, wel werken **volgens** NEN 1010. **Wel** NEN 3140-gecertificeerd.
-- Voorrijkosten gemeente Utrecht (23 dec 2026): € 0 alleen op werkdagen 08:00–22:00. 's Nachts, in het weekend en op feestdagen wel; bedrag nog op te geven (`VOORRIJ_NACHT` in `config.py`). Noem "geen voorrijkosten" nooit zonder die tijden; gebruik `{{voorrij_kort}}` of `{{voorrij_zin}}`.
+- Voorrijkosten in de gemeente Utrecht: altijd € 0, ook 's nachts, in het weekend en op feestdagen (23 dec 2026).
 - Ruim 85% van de storingen is binnen het eerste uur opgelost.
 - Engels spreken: bevestigd (6 nov 2026). Prijzen op de homepage volgen `config.py` (geen losse bedragen meer); thuisbatterij aansluiten richtprijs `thuisbatterij_min`/`thuisbatterij_max` (€ 350–750); fabrieksgarantie materialen 2 jaar.
 - Vakmanschap (bevestigd 26 sept 2026): MBO Monteur Laagspanningsdistributie (Crebo 25769, Techniek College Rotterdam), STIPEL VP LS-netten (BEI BLS), 2,5 jaar monteur bij Stedin, VP bij Heijmans en Liander, 4 jaar zelfstandig. LinkedIn: `BEDRIJF["linkedin"]`.

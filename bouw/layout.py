@@ -220,8 +220,8 @@ def header(nav_key, wijken, variant="standaard", wissel=None):
     groep = NAV_GROEP.get(nav_key, nav_key)
     topbar = (
         f'<div class="topbar"><div class="container topbar-inner">'
-        + L('<span>Storing? <strong>24/7 bereikbaar</strong> · vaste prijs vooraf</span>',
-            '<span>Power fault? <strong>Available 24/7</strong> · English spoken · fixed price upfront</span>')
+        + L('<span>Storing? <strong>24/7 bereikbaar</strong> · geen voorrijkosten in Utrecht</span>',
+            '<span>Power fault? <strong>Available 24/7</strong> · English spoken · no call-out charge in Utrecht</span>')
         + f'<a href="tel:{B["telefoon_e164"]}" data-track="bellen">{ICON_TEL} {B["telefoon_tonen"]}</a>'
         f'</div></div>'
     )

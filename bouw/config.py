@@ -97,7 +97,7 @@ TARIEVEN = {
     "kwartier_dag": "22,50",
     "kwartier_avond": "30,00",
     "kwartier_nacht": "36,25",
-    "voorrijkosten_utrecht": 0,   # alleen ma-vr 08:00-22:00 (bevestigd eigenaar 23 dec 2026); nacht/weekend: VOORRIJ_NACHT
+    "voorrijkosten_utrecht": 0,   # altijd, ook nacht, weekend en feestdagen (bevestigd eigenaar 23 dec 2026)
     "km_tarief": "0,40",      # buiten gemeente Utrecht
     "schouw": 90,             # wordt verrekend bij opdracht
     "groepenkast_1f": 695,        # 1-fase tot 8 groepen, all-in (bevestigd eigenaar)
@@ -140,16 +140,9 @@ TARIEF_ZIN = (
     f"Ma–vr 08:00–18:00 € {T['uur_dag']}, ma–vr 18:00–22:00 € {T['uur_avond']}, "
     f"22:00–08:00 en zaterdag & zondag € {T['uur_nacht']} (eerste uur incl. diagnose en btw)"
 )
-# Voorrijkosten in de gemeente Utrecht: € 0 op werkdagen 08:00-22:00. 's Nachts, in het
-# weekend en op feestdagen wel. Bedrag nog op te geven door de eigenaar: vul hier het
-# getal in (bijv. 25) en alle zinnen noemen het vanzelf.
-VOORRIJ_NACHT = None
-VOORRIJ_KORT = "Geen voorrijkosten in Utrecht (ma–vr 08–22 uur)"
 VOORRIJ_ZIN = (
-    "Binnen de gemeente Utrecht rekenen we op werkdagen van 08:00 tot 22:00 geen voorrijkosten. "
-    + (f"'s Nachts, in het weekend en op feestdagen is dat € {VOORRIJ_NACHT}. " if VOORRIJ_NACHT
-       else "'s Nachts, in het weekend en op feestdagen wel; dat bedrag hoor je vooraf. ")
-    + f"Buiten de gemeente Utrecht geldt een vast kilometertarief van € {T['km_tarief']} per km."
+    f"Binnen de gemeente Utrecht rekenen we € {T['voorrijkosten_utrecht']},- voorrijkosten. "
+    f"Daarbuiten geldt een vast kilometertarief van € {T['km_tarief']} per km."
 )
 
 # Dezelfde zinnen in het Engels (voor /en/-pagina's)
@@ -157,12 +150,9 @@ TARIEF_ZIN_EN = (
     f"Mon–Fri 08:00–18:00 € {T['uur_dag']}, Mon–Fri 18:00–22:00 € {T['uur_avond']}, "
     f"22:00–08:00 and Saturday & Sunday € {T['uur_nacht']} (first hour incl. diagnosis and VAT)"
 )
-VOORRIJ_KORT_EN = "No call-out charge in Utrecht (Mon–Fri 08:00–22:00)"
 VOORRIJ_ZIN_EN = (
-    "Within the municipality of Utrecht there is no call-out charge on weekdays from 08:00 to 22:00. "
-    + (f"At night, at weekends and on public holidays it is € {VOORRIJ_NACHT}. " if VOORRIJ_NACHT
-       else "At night, at weekends and on public holidays there is one; you hear the amount upfront. ")
-    + f"Outside the municipality we charge a fixed € {T['km_tarief'].replace(',', '.')} per km."
+    f"Within the municipality of Utrecht the call-out charge is € {T['voorrijkosten_utrecht']}. "
+    f"Outside it we charge a fixed € {T['km_tarief'].replace(',', '.')} per km."
 )
 
 # ---------------------------------------------------------------------------
