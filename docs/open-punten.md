@@ -1,7 +1,7 @@
 # Open punten (eigenaar)
 
 ## Nog doen
-- **Google-aantal bijwerken?** De live teller werkt: `https://api.ino-elektra.nl/api/reviews` gaf op 22 dec 2026 5,0 uit 66. De vaste terugval in `config.py` staat nog op 46 (23 okt 2026). Die 46 staat in de HTML die Google leest en in de voorbeelden van de skill `ino-google-ads`. Score en aantal in de HTML: `data-g="score"`/`data-g="aantal"`.
+- **Google-aantal bijhouden.** De live teller werkt: `https://api.ino-elektra.nl/api/reviews` gaf op 22 dec 2026 5,0 uit 66. Pull request 9 zet ook de vaste terugval in `config.py` op 66 (was 46). Die vaste waarde staat in de HTML die Google leest en in de voorbeelden van de skill `ino-google-ads`; af en toe gelijktrekken met de live teller. Score en aantal in de HTML: `data-g="score"`/`data-g="aantal"`.
 - **Telegram-klussenbord** (gebouwd 2 dec 2026): bot en groep maken, de drie secrets zetten en deployen (`worker/README.md`, "Instellen"). De route `/api/telegram` staat live (22 dec 2026); of de secrets gezet zijn, is niet gecontroleerd. Zolang ze leeg zijn, werken de formulieren zoals eerst. De privacytekst over de groep staat al online.
 - **Worker deployen gaat niet vanzelf.** De GitHub-workflow test wel, maar slaat de deploy over zolang `CLOUDFLARE_API_TOKEN` niet als repository-secret is ingesteld (gezien bij de run van 21 dec 2026). Na een wijziging in `worker/` dus zelf `cd worker && npx wrangler deploy`.
 - Eventueel `BEDRIJF["btw"]` invullen.

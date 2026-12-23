@@ -30,7 +30,7 @@ Hier staan de regels en bevestigde feiten. Geef dit bestand en `docs/` mee aan e
 - Ruim 85% van de storingen is binnen het eerste uur opgelost.
 - Engels spreken: bevestigd (6 nov 2026).
 - Vakmanschap (26 sept 2026): MBO Monteur Laagspanningsdistributie (Crebo 25769, Techniek College Rotterdam), STIPEL VP LS-netten (BEI BLS), 2,5 jaar monteur bij Stedin, VP bij Heijmans en Liander, 4 jaar zelfstandig. LinkedIn: `BEDRIJF["linkedin"]`.
-- Google: 5,0 uit 46 reviews (23 okt 2026), `google_score`/`google_aantal`. KvK 86669346.
+- Google: 5,0 uit 66 reviews (22 dec 2026), `google_score`/`google_aantal`. KvK 86669346.
 - Werkgebied: Utrecht met alle wijken, Maarssen, Nieuwegein, Vianen, Breukelen, Houten, Zeist, IJsselstein, De Bilt, Woerden, Amersfoort, Veenendaal. Niets daarbuiten zonder akkoord.
 - Klussen verdelen (2 dec 2026): elke aanvraag gaat ook, met alle gegevens, naar een besloten Telegram-groep met INO en hooguit vijf betrouwbare vakmensen. Wie als eerste oppakt, heeft de klus; heropenen kan alleen wie de klus heeft of de eigenaar (maker van de groep). Zo weinig mogelijk tekst in de groep. Regels: `worker/README.md`, "Telegram-klussenbord".
 - INO IT (https://ino-it.nl/, 15 dec 2026) is onderdeel van hetzelfde bedrijf (KvK 86669346): wifi, netwerk, camera's, mail en AI. URL in `BEDRIJF["ino_it"]`. Link alleen als kaart op /contact/ en /en/contact/, niet in header of footer. Geen prijzen of claims van ino-it.nl overnemen.
