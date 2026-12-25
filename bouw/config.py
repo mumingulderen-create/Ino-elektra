@@ -171,6 +171,7 @@ NAV = [
         {"label": "Groepenkast vervangen", "label_en": "Fuse box replacement", "href": "/groepenkast/"},
         {"label": "Perilex & kookgroep", "label_en": "Perilex & cooking circuit", "href": "/perilex/"},
         {"label": "Laadpaal installeren", "label_en": "EV charger installation", "href": "/laadpaal-installeren/"},
+        {"label": "Elektra vernieuwen", "label_en": "House rewiring", "href": "/elektra-vernieuwen/"},
         {"label": "Thuisbatterij installeren", "label_en": "Home battery installation", "href": "/thuisbatterij-installeren/"},
         {"label": "Krachtstroom 400V", "label_en": "Three-phase power 400V", "href": "/krachtstroom-aanleggen/"},
         {"label": "Frezen & stopcontacten", "label_en": "Moving sockets & chasing", "href": "/frezen-stopcontacten-verleggen/"},
@@ -194,7 +195,7 @@ NAV = [
 # Welke pagina-sleutel hoort bij welk hoofdmenu-item (voor 'actief' markeren)
 NAV_GROEP = {
     "groepenkast": "diensten", "perilex": "diensten", "laadpaal-installeren": "diensten",
-    "thuisbatterij-installeren": "diensten",
+    "thuisbatterij-installeren": "diensten", "elektra-vernieuwen": "diensten",
     "krachtstroom-aanleggen": "diensten", "frezen-stopcontacten-verleggen": "diensten",
     "extra-groep-aanleggen": "diensten", "tuinverlichting-buitenelektra": "diensten", "diensten": "diensten",
     "buitengesloten-cilinder-vervangen": "diensten", "slim-deurslot-installeren": "diensten", "videodeurbel-installeren": "diensten", "inductiekookplaat-aansluiten": "diensten", "tv-ophangen": "diensten", "mv-box-vervangen": "diensten", "aardpen-slaan": "diensten",

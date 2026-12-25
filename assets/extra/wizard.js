@@ -135,7 +135,7 @@
 
     // Keuze uit de link overnemen: ?dienst=laadpaal, of de uitkomst van de calculator (?groepen=9&fase=3-fase&prijs=945).
     // Nummers = volgorde van de tegels op /offerte/ en /en/quote/.
-    var DIENST_TEGEL = { groepenkast: 0, "extra-groep": 1, perilex: 2, laadpaal: 3, frezen: 4, krachtstroom: 5, storing: 6, overig: 7 };
+    var DIENST_TEGEL = { groepenkast: 0, "extra-groep": 1, perilex: 2, laadpaal: 3, frezen: 4, krachtstroom: 5, storing: 6, renovatie: 7, overig: 8 };
     var q = new URLSearchParams(location.search);
     var dienst = q.get("dienst") || "", groepen = q.get("groepen") || "", fase = q.get("fase") || "", prijs = q.get("prijs") || "";
     var uitCalculator = /^\d{1,2}$/.test(groepen) && /^\d{2,5}$/.test(prijs);

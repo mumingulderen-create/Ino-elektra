@@ -761,6 +761,7 @@ a.alert-banner:hover{border-color:#e0334f}
 .eyebrow {
   color: #1e6b18 !important; /* Voldoet aan contrast 4.5:1+ op lichte achtergrond */
 }
+.contact-cta .eyebrow { color: #e7ffe0 !important; } /* leesbaar op het groene blok */
 .badge-ino {
   background: #eef7ee;
   color: #165612 !important;

@@ -344,6 +344,7 @@ def footer(wijken, storingen, variant="standaard", js="/script.js"):
         ("/groepenkast/", "Groepenkast vervangen", "Fuse box replacement"),
         ("/perilex/", "Perilex &amp; kookgroep", "Perilex &amp; cooking circuit"),
         ("/laadpaal-installeren/", "Laadpaal installeren", "EV charger installation"),
+        ("/elektra-vernieuwen/", "Elektra vernieuwen", "House rewiring"),
         ("/krachtstroom-aanleggen/", "Krachtstroom 400V", "Three-phase power 400V"),
         ("/extra-groep-aanleggen/", "Extra groep aanleggen", "Extra circuit"),
         ("/frezen-stopcontacten-verleggen/", "Frezen &amp; stopcontacten", "Moving sockets &amp; chasing"),
