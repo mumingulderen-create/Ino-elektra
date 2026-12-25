@@ -28,8 +28,12 @@
   "hash": "befa3ef93de150c7d10275b35abea94e"
  },
  "diensten": {
-  "date": "2026-12-23",
-  "hash": "28c6493fb697775870496ebb37c85881"
+  "date": "2026-12-26",
+  "hash": "2287b0ce7f44d81e84e6c29a1fa22a72"
+ },
+ "elektra-vernieuwen": {
+  "date": "2026-12-26",
+  "hash": "e156effbfccac516f4b4c23285ded065"
  },
  "elektricien-breukelen": {
   "date": "2026-11-11",
@@ -104,8 +108,8 @@
   "hash": "469198af307a63d72c1e2a62b34a96d8"
  },
  "en": {
-  "date": "2026-12-23",
-  "hash": "0d49926892c9bf243e28439d865289f0"
+  "date": "2026-12-26",
+  "hash": "1e66e2cb8d986cdc0cd2cb0d7db9299f"
  },
  "en/appointment": {
   "date": "2026-12-23",
@@ -196,8 +200,8 @@
   "hash": "4f70876da7908af241a1bfd096bd9a7c"
  },
  "en/ev-charger-installation": {
-  "date": "2026-12-23",
-  "hash": "780acf560810ae817d94f512befab270"
+  "date": "2026-12-25",
+  "hash": "5604cf7c40e47391563ccd780fff1742"
  },
  "en/extra-circuit": {
   "date": "2026-12-23",
@@ -208,8 +212,8 @@
   "hash": "b82288e045b721e6b65ac7992e6d994a"
  },
  "en/fuse-box-replacement": {
-  "date": "2026-12-23",
-  "hash": "bc1c99a0cb0dde727e2987ca6fa13620"
+  "date": "2026-12-26",
+  "hash": "6246e82952fc530acd31e952784c696d"
  },
  "en/garden-lighting-outdoor-electrics": {
   "date": "2026-12-23",
@@ -218,6 +222,10 @@
  "en/home-battery-installation": {
   "date": "2026-12-23",
   "hash": "f68f7c8375fb10ac2473f6977997908a"
+ },
+ "en/house-rewiring": {
+  "date": "2026-12-26",
+  "hash": "9e065686d0b837f32952f85bb4a92ca8"
  },
  "en/how-we-work": {
   "date": "2026-12-22",
@@ -232,8 +240,8 @@
   "hash": "e383ce1027b24251d208f362a782074a"
  },
  "en/moving-sockets-wall-chasing": {
-  "date": "2026-12-23",
-  "hash": "17ee310e1f6f411a72d245cd30da25c9"
+  "date": "2026-12-26",
+  "hash": "13b4e5f23767ec4092115df7fe74e024"
  },
  "en/neighbourhoods": {
   "date": "2026-11-11",
@@ -248,20 +256,20 @@
   "hash": "ba4fed535ccaa84c79e4e3884e9a8d99"
  },
  "en/prices": {
-  "date": "2026-11-06",
-  "hash": "11f3cd8df9c9a616c99a90a66b36cea1"
+  "date": "2026-12-26",
+  "hash": "402aed87f6176df24a3c118107f8c0e3"
  },
  "en/privacy": {
   "date": "2026-12-23",
   "hash": "ae9359c59b5b072a1820f9c66065f81b"
  },
  "en/qualifications": {
-  "date": "2026-12-22",
-  "hash": "28ce35d51678953afbab5167292b63ee"
+  "date": "2026-12-26",
+  "hash": "ed95da96f784067b0230a0dbc85f0ab3"
  },
  "en/quote": {
-  "date": "2026-12-23",
-  "hash": "2328b0ab828a38648fcaacddbb783b61"
+  "date": "2026-12-26",
+  "hash": "3657745b25073ac40d735c9d46374942"
  },
  "en/rcd-keeps-tripping": {
   "date": "2026-11-11",
@@ -280,8 +288,8 @@
   "hash": "85b23c0f25561e0681a99bcbcb6fd0cb"
  },
  "en/services": {
-  "date": "2026-12-23",
-  "hash": "94577d10c2124dc5aa2117ef907c15b1"
+  "date": "2026-12-26",
+  "hash": "619d03cc797d7fe8f69dd2872b0b5392"
  },
  "en/short-circuit-utrecht": {
   "date": "2026-11-11",
@@ -320,16 +328,16 @@
   "hash": "40fa303ebd057f83e973cef985643f80"
  },
  "frezen-stopcontacten-verleggen": {
-  "date": "2026-12-23",
-  "hash": "f4d74fd9de6008f96f37d66ad6ac3d9f"
+  "date": "2026-12-26",
+  "hash": "539d5515f15038a2591dac1083838c8a"
  },
  "groepenkast": {
-  "date": "2026-12-23",
-  "hash": "7c1276c2edaba0070b3b1b4fef2d8e55"
+  "date": "2026-12-26",
+  "hash": "60431ca7c8fb5cb0fec9bb6d87ae7e16"
  },
  "index": {
-  "date": "2026-12-23",
-  "hash": "7d44ca554e03d1bee6e4eab796d312a3"
+  "date": "2026-12-26",
+  "hash": "2a6f7d1b4b303415e90ee4b593981415"
  },
  "inductiekookplaat-aansluiten": {
   "date": "2026-10-16",
@@ -344,16 +352,16 @@
   "hash": "19d4c4acaaae9442c347c30c962e2ea8"
  },
  "laadpaal-installeren": {
-  "date": "2026-12-23",
-  "hash": "c562482876b072372778628cc375c8ac"
+  "date": "2026-12-25",
+  "hash": "824b5891f0b80311206cb4e6d69f300e"
  },
  "mv-box-vervangen": {
   "date": "2026-10-16",
   "hash": "c33e0e5c335c37c024d870e8eef62682"
  },
  "offerte": {
-  "date": "2026-12-23",
-  "hash": "3355405e4b9c85ce90b2f0f982d01c54"
+  "date": "2026-12-26",
+  "hash": "42d28433951f0216cacd445abddec150"
  },
  "perilex": {
   "date": "2026-12-23",
@@ -388,8 +396,8 @@
   "hash": "f9938734e4c3455652da55771f52bfdf"
  },
  "tarieven": {
-  "date": "2026-10-24",
-  "hash": "4ae4a52a7828e9877dced96c1d5b9411"
+  "date": "2026-12-26",
+  "hash": "087e583e9c29e701c8471e8ace576f04"
  },
  "thuisbatterij-installeren": {
   "date": "2026-12-23",
@@ -404,8 +412,8 @@
   "hash": "3fe1f4ce1860123b03abed25141b92ac"
  },
  "vakmanschap": {
-  "date": "2026-12-23",
-  "hash": "d59f6ef5e9828e20b1374e9a782eeab7"
+  "date": "2026-12-26",
+  "hash": "06e8d8a8aa4317fc787df22a5dd6fbc5"
  },
  "videodeurbel-installeren": {
   "date": "2026-10-16",
