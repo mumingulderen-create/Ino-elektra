@@ -29,7 +29,7 @@
  },
  "diensten": {
   "date": "2026-12-26",
-  "hash": "2287b0ce7f44d81e84e6c29a1fa22a72"
+  "hash": "0a3cd53c3b885a146d32c3f4a17d7654"
  },
  "elektra-vernieuwen": {
   "date": "2026-12-26",
@@ -109,7 +109,7 @@
  },
  "en": {
   "date": "2026-12-26",
-  "hash": "1e66e2cb8d986cdc0cd2cb0d7db9299f"
+  "hash": "e938c3dc1f2cc6b7d0ee577c6a4d0b5b"
  },
  "en/appointment": {
   "date": "2026-12-23",
@@ -200,8 +200,8 @@
   "hash": "4f70876da7908af241a1bfd096bd9a7c"
  },
  "en/ev-charger-installation": {
-  "date": "2026-12-25",
-  "hash": "5604cf7c40e47391563ccd780fff1742"
+  "date": "2026-12-26",
+  "hash": "747be69f2153551a1d0e597d6dd8f7f0"
  },
  "en/extra-circuit": {
   "date": "2026-12-23",
@@ -213,11 +213,11 @@
  },
  "en/fuse-box-replacement": {
   "date": "2026-12-26",
-  "hash": "6246e82952fc530acd31e952784c696d"
+  "hash": "90e6122488633e1331fbd6efb3d7bd1a"
  },
  "en/garden-lighting-outdoor-electrics": {
-  "date": "2026-12-23",
-  "hash": "639c2e31a7d0c9a44078f5c1f6bd2425"
+  "date": "2026-12-26",
+  "hash": "a4012929667711b226a452240e787288"
  },
  "en/home-battery-installation": {
   "date": "2026-12-23",
@@ -280,8 +280,8 @@
   "hash": "441bfed00344ddc747dfa25118c432ef"
  },
  "en/reviews": {
-  "date": "2026-12-23",
-  "hash": "407470cb9a4b0e3dc0e18253698c3d41"
+  "date": "2026-12-26",
+  "hash": "65b881344bf6c4c2621b08ad617565a0"
  },
  "en/service-area": {
   "date": "2026-12-22",
@@ -289,7 +289,7 @@
  },
  "en/services": {
   "date": "2026-12-26",
-  "hash": "619d03cc797d7fe8f69dd2872b0b5392"
+  "hash": "34d126260dc480545e45b6686e31eb25"
  },
  "en/short-circuit-utrecht": {
   "date": "2026-11-11",
@@ -333,11 +333,11 @@
  },
  "groepenkast": {
   "date": "2026-12-26",
-  "hash": "60431ca7c8fb5cb0fec9bb6d87ae7e16"
+  "hash": "4955f9a7809728c04fe400b1413de598"
  },
  "index": {
   "date": "2026-12-26",
-  "hash": "2a6f7d1b4b303415e90ee4b593981415"
+  "hash": "46c52683602e7ac5918b4955c4adab16"
  },
  "inductiekookplaat-aansluiten": {
   "date": "2026-10-16",
@@ -352,8 +352,8 @@
   "hash": "19d4c4acaaae9442c347c30c962e2ea8"
  },
  "laadpaal-installeren": {
-  "date": "2026-12-25",
-  "hash": "824b5891f0b80311206cb4e6d69f300e"
+  "date": "2026-12-26",
+  "hash": "426970d20656ee55b54c94ada0ed9d9d"
  },
  "mv-box-vervangen": {
   "date": "2026-10-16",
@@ -376,8 +376,8 @@
   "hash": "b3c7a03ccfd0e884a9d1ad95db62a7de"
  },
  "reviews": {
-  "date": "2026-12-23",
-  "hash": "92a7ea198af9561b6ada88967857ac30"
+  "date": "2026-12-26",
+  "hash": "4fee228735ae4851601c2cfd97c0c5f4"
  },
  "slim-deurslot-installeren": {
   "date": "2026-10-16",
@@ -404,8 +404,8 @@
   "hash": "92a476d6e4bcdddde6d5e8e43aca0038"
  },
  "tuinverlichting-buitenelektra": {
-  "date": "2026-12-23",
-  "hash": "f6d7704c743aa0ae550699e3a900c4bb"
+  "date": "2026-12-26",
+  "hash": "f60208b95206f52a008141b463a6b293"
  },
  "tv-ophangen": {
   "date": "2026-10-16",

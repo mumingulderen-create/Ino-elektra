@@ -293,7 +293,7 @@ window.addEventListener('error', function (e) {
         }
       } else {
         elTitel.textContent = "Recommended: single-phase Hager or ABB fuse box";
-        elUitleg.textContent = "Ideal for your flat or standard family home, with 2 RCDs and a NEN 1010 completion test.";
+        elUitleg.textContent = "Ideal for your flat or standard family home, with 2 RCDs. Tested in line with NEN 1010.";
       }
 
       // Stedin toelichting tonen of verbergen

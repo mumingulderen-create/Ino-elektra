@@ -293,7 +293,7 @@ window.addEventListener('error', function (e) {
         }
       } else {
         elTitel.textContent = "Aanbevolen: 1-fase Hager of ABB Groepenkast";
-        elUitleg.textContent = "Ideaal voor jouw appartement of standaard eengezinswoning met 2 aardlekschakelaars en NEN 1010 opleveringskeuring.";
+        elUitleg.textContent = "Ideaal voor jouw appartement of standaard eengezinswoning met 2 aardlekschakelaars. Doorgemeten volgens NEN 1010.";
       }
 
       // Stedin toelichting tonen of verbergen

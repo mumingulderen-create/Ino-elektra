@@ -31,9 +31,8 @@ BEDRIJF = {
     "google_review_url": "https://g.page/r/CRgHZOsrpMLTEBM/review",
     "google_score": "5,0",
     "google_aantal": "66",
-    # Leeg = geen link. Profiel: https://www.werkspot.nl/profiel/ino-techniek-en-installatie
-    # Uit sinds 22 dec 2026: daar staat nog "Klusbedrijf Ino" (schilder, loodgieter). Eerst het profiel bijwerken.
-    "werkspot": "",
+    # Leeg = geen link. Link blijft staan, ook al is het profiel daar niet bijgewerkt (besluit eigenaar 26 dec 2026).
+    "werkspot": "https://www.werkspot.nl/profiel/ino-techniek-en-installatie",
     "actief_sinds": "2021",
     # Officiële vakdiploma's en certificeringen van de ondernemer
     "diplomas": [
