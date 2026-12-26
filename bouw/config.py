@@ -24,13 +24,14 @@ BEDRIJF = {
     # Google Bedrijfsprofiel
     "google_maps": "https://maps.google.com/?cid=15258938996024411928",
     "google_maps_short": "https://maps.app.goo.gl/w6tLaCDY26ydscbH8",
-    # Google-score zoals Google hem toont (gecontroleerd 24 sept 2026). Bijwerken als het aantal groeit. Alleen zichtbaar tonen met link naar Google,
+    # Google-score zoals Google hem toont (gecontroleerd 22 dec 2026: 5,0 uit 66). Bijwerken als het aantal groeit. Alleen zichtbaar tonen met link naar Google,
     # NIET als AggregateRating-schema (Google staat zelf-reviews voor LocalBusiness niet toe).
     # Directe "review schrijven"-link uit je Google Bedrijfsprofiel (knop "Vraag om reviews",
     # ziet eruit als https://g.page/r/XXXX/review). Leeg = /review/ stuurt naar je Maps-profiel.
     "google_review_url": "https://g.page/r/CRgHZOsrpMLTEBM/review",
     "google_score": "5,0",
-    "google_aantal": "46",
+    "google_aantal": "66",
+    # Leeg = geen link. Link blijft staan, ook al is het profiel daar niet bijgewerkt (besluit eigenaar 26 dec 2026).
     "werkspot": "https://www.werkspot.nl/profiel/ino-techniek-en-installatie",
     "actief_sinds": "2021",
     # Officiële vakdiploma's en certificeringen van de ondernemer
@@ -52,8 +53,8 @@ BEDRIJF = {
     "postcode": "3563 AS",
     "plaats": "Utrecht",
     "provincie": "Utrecht",
-    "lat": 52.1221,
-    "lng": 5.1054,
+    "lat": 52.1157,
+    "lng": 5.1077,
 }
 
 # Echte Google-reviews (letterlijk overnemen van je Google-profiel, nooit zelf verzinnen).
@@ -95,7 +96,7 @@ TARIEVEN = {
     "kwartier_dag": "22,50",
     "kwartier_avond": "30,00",
     "kwartier_nacht": "36,25",
-    "voorrijkosten_utrecht": 0,
+    "voorrijkosten_utrecht": 0,   # altijd, ook nacht, weekend en feestdagen (bevestigd eigenaar 23 dec 2026)
     "km_tarief": "0,40",      # buiten gemeente Utrecht
     "schouw": 90,             # wordt verrekend bij opdracht
     "groepenkast_1f": 695,        # 1-fase tot 8 groepen, all-in (bevestigd eigenaar)
@@ -169,6 +170,7 @@ NAV = [
         {"label": "Groepenkast vervangen", "label_en": "Fuse box replacement", "href": "/groepenkast/"},
         {"label": "Perilex & kookgroep", "label_en": "Perilex & cooking circuit", "href": "/perilex/"},
         {"label": "Laadpaal installeren", "label_en": "EV charger installation", "href": "/laadpaal-installeren/"},
+        {"label": "Elektra vernieuwen", "label_en": "House rewiring", "href": "/elektra-vernieuwen/"},
         {"label": "Thuisbatterij installeren", "label_en": "Home battery installation", "href": "/thuisbatterij-installeren/"},
         {"label": "Krachtstroom 400V", "label_en": "Three-phase power 400V", "href": "/krachtstroom-aanleggen/"},
         {"label": "Frezen & stopcontacten", "label_en": "Moving sockets & chasing", "href": "/frezen-stopcontacten-verleggen/"},
@@ -192,7 +194,7 @@ NAV = [
 # Welke pagina-sleutel hoort bij welk hoofdmenu-item (voor 'actief' markeren)
 NAV_GROEP = {
     "groepenkast": "diensten", "perilex": "diensten", "laadpaal-installeren": "diensten",
-    "thuisbatterij-installeren": "diensten",
+    "thuisbatterij-installeren": "diensten", "elektra-vernieuwen": "diensten",
     "krachtstroom-aanleggen": "diensten", "frezen-stopcontacten-verleggen": "diensten",
     "extra-groep-aanleggen": "diensten", "tuinverlichting-buitenelektra": "diensten", "diensten": "diensten",
     "buitengesloten-cilinder-vervangen": "diensten", "slim-deurslot-installeren": "diensten", "videodeurbel-installeren": "diensten", "inductiekookplaat-aansluiten": "diensten", "tv-ophangen": "diensten", "mv-box-vervangen": "diensten", "aardpen-slaan": "diensten",

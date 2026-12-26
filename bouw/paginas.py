@@ -430,17 +430,17 @@ def groepenkast_calculator():
 
             <div class="calc-explanation">
               <div class="calc-explain-title" id="calcTitel">{L("Aanbevolen: 3-fase Hager of ABB Groepenkast", "Recommended: three-phase Hager or ABB fuse box")}</div>
-              <p id="calcUitleg">{L("Door de combinatie van apparaten adviseren we een 3-fase groepenkast voor een optimale belastingverdeling conform NEN 1010.", "Based on this combination of appliances we recommend a three-phase fuse box for the best load distribution in line with NEN 1010.")}</p>
+              <p id="calcUitleg">{L("Door de combinatie van apparaten adviseren we een 3-fase groepenkast voor een goede verdeling van de belasting.", "Based on this combination of appliances we recommend a three-phase fuse box to spread the load evenly.")}</p>
             </div>
 
             <div class="calc-stedin-notice" id="calcStedinBox">
               <div class="calc-stedin-title">
-                <strong>{L("Verzwaring via Stedin naar 3-fase", "Upgrade to three-phase via Stedin")}</strong>
+                <strong>{L("Let op: wachtlijst voor een zwaardere aansluiting", "Please note: waiting list for heavier connections")}</strong>
               </div>
-              <p>{L("Je woning heeft nu 1-fase, maar je apparaten vragen om 3-fase (kracht). Vraag de netaansluiting-verzwaring aan bij Stedin via mijnaansluiting.nl.", "Your home has a single-phase connection now, but your appliances need three-phase power. Request the connection upgrade from Stedin via mijnaansluiting.nl.")}</p>
+              <p>{L("Je hebt nu 1-fase. Nieuwe aanvragen voor een zwaardere aansluiting komen in de regio Utrecht sinds 1 juli 2026 op een wachtlijst. Vaak kan het ook op je huidige aansluiting, bijvoorbeeld met een lager vermogen of load balancing. Kijk voor je adres op", "You have a single-phase connection now. Since 1 July 2026, new requests for a heavier connection in the Utrecht region go on a waiting list. Your current connection is often enough, for example with lower power or load balancing. Check your address on")} <a class="mini-link" href="https://www.stedin.net/check-je-stroomaansluiting" target="_blank" rel="noopener">stedin.net</a>.</p>
               <div class="calc-stedin-role">
-                <strong>{L("Hoe INO Techniek dit oplost:", "How INO Techniek handles this:")}</strong>
-                {L("Wij monteren en bedraden je nieuwe groepenkast alvast 100% 3-fase voorbereid (met 4-polige hoofdschakelaar). Zodra de Stedin-monteur langskomt, kan deze de fasen direct aansluiten zonder extra ombouwwerk!", "We install and wire your new fuse box fully prepared for three-phase (with a 4-pole main switch). When the Stedin engineer arrives, they can connect the phases straight away without extra rework.")}
+                <strong>{L("Wat INO kan doen:", "What INO can do:")}</strong>
+                {L("Stuur een foto van je meterkast, dan kijken we wat er op je huidige aansluiting kan. Wil je later naar 3-fase? Dan bereiden we je nieuwe groepenkast daar alvast op voor (met 4-polige hoofdschakelaar).", "Send a photo of your meter cupboard and we will look at what your current connection can handle. Planning to move to three-phase later? We can prepare your new fuse box for it (with a 4-pole main switch).")}
               </div>
             </div>
 
@@ -480,23 +480,29 @@ def groepenkast_calculator():
 
 # Trefwoorden in de klustitel (NL en EN) -> dienstpagina
 KLUS_LINKS = [
-    (("groepenkast", "kast", "fuse box", "consumer unit"), "/groepenkast/"),
+    (("aarding", "aardpen", "earthing", "earth rod"), "/aardpen-slaan/"),
+    (("groepenkast", "kast", "aardlekautoma", "aardlekschakelaars toevoegen", "fuse box", "consumer unit", "rcbo", "adding rcd"), "/groepenkast/"),
+    (("groep valt", "circuit trips"), "/kortsluiting-utrecht/"),
     (("perilex", "kookgroep", "inductie", "koken", "cooking", "induction", "cooker"), "/perilex/"),
     (("laadpaal", "ev charger", "charging"), "/laadpaal-installeren/"),
     (("krachtstroom", "400v", "three-phase"), "/krachtstroom-aanleggen/"),
-    (("stopcontact", "frezen", "verbouwing", "keuken", "socket", "renovation", "kitchen", "chasing"), "/frezen-stopcontacten-verleggen/"),
-    (("tuin", "buiten", "schuur", "garden", "outdoor", "shed"), "/tuinverlichting-buitenelektra/"),
+    (("wasmachine", "washing machine"), "/extra-groep-aanleggen/"),
     (("aardlek", "rcd"), "/aardlekschakelaar-springt-eruit/"),
-    (("groep valt", "uitval", "circuit trips", "tripping"), "/kortsluiting-utrecht/"),
+    (("kortsluiting", "short circuit"), "/kortsluiting-utrecht/"),
+    (("storingsdienst", "spoedhulp", "emergency"), "/spoed-elektricien-utrecht/"),
+    (("tuin", "buiten", "schuur", "garden", "outdoor", "shed"), "/tuinverlichting-buitenelektra/"),
+    (("stopcontact", "frezen", "verbouwing", "keuken", "socket", "renovation", "kitchen", "chasing"), "/frezen-stopcontacten-verleggen/"),
+    (("uitval", "tripping"), "/kortsluiting-utrecht/"),
     (("storing", "doormeten", "bedrading", "fault", "outage", "wiring", "testing"), "/stroomstoring-utrecht/"),
 ]
 
 
-def klus_link(titel):
-    t = titel.lower()
-    for keys, href in KLUS_LINKS:
-        if any(k in t for k in keys):
-            return pad(href)
+def klus_link(titel, omschrijving=""):
+    # Eerst op de titel zoeken, pas daarna op de omschrijving: die noemt vaak ook andere klussen.
+    for t in (titel.lower(), omschrijving.lower()):
+        for keys, href in KLUS_LINKS:
+            if any(k in t for k in keys):
+                return pad(href)
     return pad("/diensten/")
 
 
@@ -509,7 +515,7 @@ def wijk_pagina(w, alle):
     buurten = "".join(f"<span>{escape(b)}</span>" for b in w["buurten"])
     klussen = "".join(
         f'<article class="service-card"><h3>{escape(k)}</h3><p>{escape(fmt(u))}</p>'
-        f'<a href="{klus_link(k + " " + u)}">{L("Meer over deze klus", "More about this job")}</a></article>' for k, u in w["klussen"])
+        f'<a href="{klus_link(k, u)}">{L("Meer over deze klus", "More about this job")}</a></article>' for k, u in w["klussen"])
     aanrij = (f'<span>{L("Bij spoed", "Emergency")}: {fmt(w["aanrijtijd"])}</span>' if w["aanrijtijd"]
               else f'<span>{L("Bij spoed: bel voor de actuele aanrijtijd", "Emergency: call for the current response time")}</span>')
     # Alleen buren (lijst staat ruwweg geografisch): minder gedeelde tekst per pagina, de footer/hub linkt de rest

@@ -36,7 +36,7 @@ WIJKEN_EN = {
         ],
         "lokaal": "In Oudwijk and Abstede street parking is often regulated. We don't charge a call-out fee anywhere in Utrecht East and always work with fixed rates agreed upfront.",
         "faq": [
-            ["Is a three-phase upgrade necessary for a hob in Utrecht East?", "For most modern induction hobs above 7.4 kW, or a combination with an oven and a Quooker, a three-phase connection is strongly recommended to prevent overloading."],
+            ["Is a three-phase upgrade necessary for a hob in Utrecht East?", "For most modern induction hobs above 7.4 kW, or a combination with an oven and a Quooker, three-phase is often more comfortable. Please note: since 1 July 2026, new requests for a heavier connection in the Utrecht region go on a waiting list. The hob can often run on your current connection too, at lower power."],
             ["Can cables be chased in with low dust in an occupied home?", "Yes, we work with professional wall chasers fitted with industrial M-class dust extraction, so your interior stays neat and clean."],
         ],
     },
@@ -129,12 +129,12 @@ WIJKEN_EN = {
         "klussen": [
             ["Kitchen electrics & cooking circuits", "Separate circuits for Quookers, dishwashers, ovens and induction hobs."],
             ["Fuse box replacement", "Installing modern, fire-safe units from ABB or Hager."],
-            ["Adding RCDs", "Meeting the standard: a maximum of 4 circuits per RCD for optimal safety."],
+            ["Adding RCDs", "We keep to a maximum of 4 circuits per RCD, so fewer circuits trip at once."],
             ["Tracing RCD faults", "Testing leakage currents in damp crawl spaces and outdoor cabling."],
         ],
         "lokaal": "Thanks to the location near the Waterlinieweg and the Utrecht Zuid ring road, we reach Hoograven and Lunetten very quickly. No call-out charge.",
         "faq": [
-            ["How many circuits are allowed behind one RCD?", "Under the NEN 1010 standard, a maximum of 4 circuits may be connected behind one RCD, to prevent unnecessary tripping from small leakage currents."],
+            ["How many circuits are allowed behind one RCD?", "We keep to a maximum of 4 circuits behind one RCD. This prevents unnecessary tripping from small leakage currents adding up."],
             ["Can you also help with moving sockets in Lunetten?", "Certainly. We neatly chase in the cables and fit double or single flush sockets at any height you want."],
         ],
     },
@@ -241,7 +241,7 @@ WIJKEN_EN = {
     "zeist": {
         "naam": "Zeist",
         "intro": "Need an electrician in Zeist? INO Elektra helps homeowners and businesses in Zeist, Kerckebosch and Zeist-West. From fuse boxes and three-phase power to garden lighting and an emergency service. A qualified professional, clear rates and reliable service in line with NEN 1010.",
-        "woningen": "Zeist is known for its beautiful wooded villa areas, characterful 1930s buildings and post-war residential neighbourhoods. In many homes with large plots we install extensive outdoor lighting with underground cables and dusk sensors. We also regularly carry out three-phase upgrades for induction cooking, saunas and heat pumps.",
+        "woningen": "Zeist is known for its beautiful wooded villa areas, characterful 1930s buildings and post-war residential neighbourhoods. In many homes with large plots we install extensive outdoor lighting with underground cables and dusk sensors. We also adapt fuse boxes for induction cooking, saunas and heat pumps.",
         "klussen": [
             ["Garden lighting & underground cables", "Installing watertight underground cable networks, spotlights and dusk sensors."],
             ["Three-phase power & heavy-duty connections", "Three-phase installation for saunas, EV chargers and heat pumps."],

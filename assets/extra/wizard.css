@@ -112,6 +112,11 @@
   line-height: 1.5;
 }
 
+/* Mobiel: eerst de wizard, dan de uitleg ernaast */
+@media (max-width: 800px) {
+  #offerte .form-layout > .wizard-box { order: -1; }
+}
+
 /* Service tiles */
 .wizard-tiles {
   display: grid;

@@ -31,18 +31,20 @@
    - https://ino-elektra.nl/thuisbatterij-installeren/
 4. **Laadpaal installeren**: Montage en aansluiting van EV-wallboxen (o.a. Zaptec, Enphase, Tesla, Easee, Wallbox) met Dynamic Load Balancing en kabeltracés.
    - https://ino-elektra.nl/laadpaal-installeren/
-5. **Perilex & Kookgroep**: Aansluiting van inductiekookplaten en fornuizen (2-fase kookgroep of 3-fase krachtstroom).
+5. **Elektra van de hele woning vernieuwen**: Alles opnieuw aanleggen, van meterkast tot stopcontact, bijvoorbeeld na een verhuizing. Gemiddelde woning in ongeveer 1 week, altijd op offerte.
+   - https://ino-elektra.nl/elektra-vernieuwen/
+6. **Perilex & Kookgroep**: Aansluiting van inductiekookplaten en fornuizen (2-fase kookgroep of 3-fase krachtstroom).
    - https://ino-elektra.nl/perilex/
    - https://ino-elektra.nl/inductiekookplaat-aansluiten/
-6. **Krachtstroom aanleggen (400V)**: Voorbereiding en aansluiting voor warmtepompen, sauna's, zware werkplaatsmachines en 11/22 kW laadstations.
+7. **Krachtstroom aanleggen (400V)**: Voorbereiding en aansluiting voor warmtepompen, sauna's, zware werkplaatsmachines en 11/22 kW laadstations.
    - https://ino-elektra.nl/krachtstroom-aanleggen/
-7. **Extra groep aanleggen**: Voor wasmachines, drogers, airco's of keukenapparatuur.
+8. **Extra groep aanleggen**: Voor wasmachines, drogers, airco's of keukenapparatuur.
    - https://ino-elektra.nl/extra-groep-aanleggen/
-8. **Frezen & stopcontacten verleggen**: Stofarm infrezen van sleuven en plaatsen van inbouw- en opbouwschakelmateriaal.
+9. **Frezen & stopcontacten verleggen**: Stofarm infrezen van sleuven en plaatsen van inbouw- en opbouwschakelmateriaal.
    - https://ino-elektra.nl/frezen-stopcontacten-verleggen/
-9. **Tuin- & buitenelektra**: Aanleg van grondkabels (YMvK-as) en spatwaterdichte buitenverlichting.
+10. **Tuin- & buitenelektra**: Aanleg van grondkabels (YMvK-as) en spatwaterdichte buitenverlichting.
    - https://ino-elektra.nl/tuinverlichting-buitenelektra/
-10. **Aanverwante installaties**: Mechanische ventilatie (MV-box) vervangen, videodeurbellen (Ring/Nest/Eufy), slimme deursloten en tv-montage met weggewerkte kabels.
+11. **Aanverwante installaties**: Mechanische ventilatie (MV-box) vervangen, videodeurbellen (Ring/Nest/Eufy), slimme deursloten en tv-montage met weggewerkte kabels.
     - https://ino-elektra.nl/mv-box-vervangen/
     - https://ino-elektra.nl/videodeurbel-installeren/
     - https://ino-elektra.nl/slim-deurslot-installeren/

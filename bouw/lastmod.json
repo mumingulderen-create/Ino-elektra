@@ -12,8 +12,8 @@
   "hash": "629d724d2cd6074731a1c9fada601741"
  },
  "afspraak": {
-  "date": "2026-12-22",
-  "hash": "854a27aec10192d641880cf9085aeeda"
+  "date": "2026-12-23",
+  "hash": "85197af68c43a63613dcd12d8dcc938d"
  },
  "beheer": {
   "date": "2026-10-18",
@@ -28,88 +28,92 @@
   "hash": "befa3ef93de150c7d10275b35abea94e"
  },
  "diensten": {
-  "date": "2026-10-24",
-  "hash": "2bd7a4bae1ec2df11d34a91c46cb5f60"
+  "date": "2026-12-26",
+  "hash": "0a3cd53c3b885a146d32c3f4a17d7654"
+ },
+ "elektra-vernieuwen": {
+  "date": "2026-12-26",
+  "hash": "e156effbfccac516f4b4c23285ded065"
  },
  "elektricien-breukelen": {
   "date": "2026-11-11",
   "hash": "0d73ab215d0c6c17d36707afa9ac9037"
  },
  "elektricien-hoograven": {
-  "date": "2026-11-11",
-  "hash": "26740330bd2090ce63a52c4859f4bdd3"
+  "date": "2026-12-23",
+  "hash": "52db881a083b16ff1a7b592bf8c67103"
  },
  "elektricien-houten": {
-  "date": "2026-11-11",
-  "hash": "74ceb4858f6f8e7c42b7e945989bdf96"
+  "date": "2026-12-23",
+  "hash": "9e132ae6873b6f97152637cf6932317e"
  },
  "elektricien-ijsselstein": {
-  "date": "2026-11-11",
-  "hash": "87d209bdc537b8fcd4bf64c35cc97d1c"
+  "date": "2026-12-23",
+  "hash": "aeab8b20c734d60f20e8b9468311830a"
  },
  "elektricien-kanaleneiland": {
-  "date": "2026-11-11",
-  "hash": "55ddf6c2e8127b62590722a14dbf6156"
+  "date": "2026-12-23",
+  "hash": "ddfa10d10e49299a3efa92a06e900d8d"
  },
  "elektricien-leidsche-rijn": {
-  "date": "2026-11-11",
-  "hash": "20551c13eeab9f6c6bd6bcfc9cf6b197"
+  "date": "2026-12-23",
+  "hash": "f6a739fe0265153b0315536371483493"
  },
  "elektricien-maarssen": {
   "date": "2026-11-11",
   "hash": "6250facbb46e96e94e8ef843b778535a"
  },
  "elektricien-nieuwegein": {
-  "date": "2026-11-11",
-  "hash": "6b9ce81d7c3ae4463a42a29faec11003"
+  "date": "2026-12-23",
+  "hash": "1f86ffb61a0892cb499f442e522bd47e"
  },
  "elektricien-overvecht": {
-  "date": "2026-11-11",
-  "hash": "bbbfbc17a2af830eb17d6c06cb17f473"
+  "date": "2026-12-23",
+  "hash": "f30af7ed54775aac6f35d23608ead2f2"
  },
  "elektricien-transwijk": {
   "date": "2026-11-11",
   "hash": "68dbcd27a726f54a74ab56143f475ff2"
  },
  "elektricien-utrecht-binnenstad": {
-  "date": "2026-11-11",
-  "hash": "70c68779be1af87117192a27501e7a80"
+  "date": "2026-12-23",
+  "hash": "8f0fdaa65f5bda141eef753809374ab0"
  },
  "elektricien-utrecht-noordoost": {
-  "date": "2026-11-11",
-  "hash": "9b468fc65a4588d06bdd835ac3c097f9"
+  "date": "2026-12-23",
+  "hash": "88c1adf73a41ca282ae7d09690db92a0"
  },
  "elektricien-utrecht-oost": {
-  "date": "2026-11-11",
-  "hash": "44c6c5bd4079b1e7726e27189bec4265"
+  "date": "2026-12-23",
+  "hash": "6438cfee89e65830749ad45eb5def9e0"
  },
  "elektricien-utrecht-west": {
-  "date": "2026-11-11",
-  "hash": "aa68bf9b51c635cfaea790b6d76b9189"
+  "date": "2026-12-23",
+  "hash": "de2d23651812ed682a6d17a40fa89f83"
  },
  "elektricien-vianen": {
-  "date": "2026-11-11",
-  "hash": "7b8ddb4dc42880c147282e1dd4091ef0"
+  "date": "2026-12-23",
+  "hash": "a2a575077a3cda1664ef5956b54b8c96"
  },
  "elektricien-vleuten-de-meern": {
   "date": "2026-11-11",
   "hash": "dc25cb7b806c4a065ccac6d56353c8d1"
  },
  "elektricien-zeist": {
-  "date": "2026-11-11",
-  "hash": "6169bd85d7beb5cb323637b69b5bf233"
+  "date": "2026-12-23",
+  "hash": "b4719f7156ef195b620044e2a00e5414"
  },
  "elektricien-zuilen": {
-  "date": "2026-11-11",
-  "hash": "baea7b4025dcabc8325df4dbaec4064e"
+  "date": "2026-12-23",
+  "hash": "469198af307a63d72c1e2a62b34a96d8"
  },
  "en": {
-  "date": "2026-11-11",
-  "hash": "f738357012870b76f8c5e09ee17bd3e4"
+  "date": "2026-12-26",
+  "hash": "e938c3dc1f2cc6b7d0ee577c6a4d0b5b"
  },
  "en/appointment": {
-  "date": "2026-12-22",
-  "hash": "4d3ad0e5d15927fd00ba39bec4d2c61d"
+  "date": "2026-12-23",
+  "hash": "ab2e4091c58e3f9b5e29e8fb6312ac48"
  },
  "en/contact": {
   "date": "2026-12-22",
@@ -124,100 +128,104 @@
   "hash": "3af7d2a3b4409ef2889e7a27f03194c5"
  },
  "en/electrician-hoograven": {
-  "date": "2026-11-11",
-  "hash": "b24a68dacf616af37e52949d6b5a41f9"
+  "date": "2026-12-23",
+  "hash": "20607a1c86ad160b2c09dfb70d92c5bf"
  },
  "en/electrician-houten": {
   "date": "2026-11-11",
   "hash": "8e127662b1596078f1d941b264ec2a16"
  },
  "en/electrician-ijsselstein": {
-  "date": "2026-11-11",
-  "hash": "81fc3342dcdad00f0c0379301fde1b4f"
+  "date": "2026-12-23",
+  "hash": "cb667e084ca274cb768949682e302893"
  },
  "en/electrician-kanaleneiland": {
-  "date": "2026-11-11",
-  "hash": "9d59909143588ccf0be5e24d49f0cd46"
+  "date": "2026-12-23",
+  "hash": "298fac9254db35875f31355dd54ca742"
  },
  "en/electrician-leidsche-rijn": {
-  "date": "2026-11-11",
-  "hash": "e52b759c5972f83eb30190434f1bdfd1"
+  "date": "2026-12-23",
+  "hash": "09080dc57c3e6bd0eddf0451d3ecd953"
  },
  "en/electrician-maarssen": {
   "date": "2026-11-11",
   "hash": "4a5820193edcc1e599423769c8351695"
  },
  "en/electrician-nieuwegein": {
-  "date": "2026-11-11",
-  "hash": "33ed9ff6f3c0841223e65bcb3cefa27b"
+  "date": "2026-12-23",
+  "hash": "80384e32758d00491c409d05636fd8b2"
  },
  "en/electrician-overvecht": {
-  "date": "2026-11-11",
-  "hash": "7a03ab9d31681ac710d34b2b77d6bd91"
+  "date": "2026-12-23",
+  "hash": "a328a37c335785a417c9d728c5ba6ee8"
  },
  "en/electrician-transwijk": {
   "date": "2026-11-11",
   "hash": "ae9b3da5d2c5d396a983f1e091206f9b"
  },
  "en/electrician-utrecht-city-centre": {
-  "date": "2026-11-11",
-  "hash": "9347b35b782e49634113c3b749674cdf"
+  "date": "2026-12-23",
+  "hash": "7b2f218d4d1a9b7f11251b5435716de3"
  },
  "en/electrician-utrecht-east": {
-  "date": "2026-11-11",
-  "hash": "299b6715d806188c5bdae0e12b383867"
+  "date": "2026-12-23",
+  "hash": "5b765fe3613f02889876d3db5f0b2865"
  },
  "en/electrician-utrecht-northeast": {
-  "date": "2026-11-11",
-  "hash": "2f9e479c13743700c23fb52b6c1da2d4"
+  "date": "2026-12-23",
+  "hash": "ee8801248d9922216226afb8d4dea6b1"
  },
  "en/electrician-utrecht-west": {
-  "date": "2026-11-11",
-  "hash": "ba85ba203d87c83926088eebe440ca00"
+  "date": "2026-12-23",
+  "hash": "2a45ca8de6dfa898bf91373317e17c51"
  },
  "en/electrician-vianen": {
-  "date": "2026-11-11",
-  "hash": "83e000f6a6e2621d267842d2e3ba9486"
+  "date": "2026-12-23",
+  "hash": "d29462756591d48b1c7bff61bad5316c"
  },
  "en/electrician-vleuten-de-meern": {
-  "date": "2026-11-11",
-  "hash": "9c12ea9d233bbbec5a97d7119ff95404"
+  "date": "2026-12-23",
+  "hash": "8878d643b81496f208ba41e838d12145"
  },
  "en/electrician-zeist": {
-  "date": "2026-11-11",
-  "hash": "b78966ba3571c133dedaef3916630a0c"
+  "date": "2026-12-23",
+  "hash": "065bdd75c75845c7ccb4fc47a69ba01a"
  },
  "en/electrician-zuilen": {
-  "date": "2026-11-11",
-  "hash": "69e1b67b962cf30a828942abb63bed2d"
+  "date": "2026-12-23",
+  "hash": "d27609a4acec2f75951319ffa2337782"
  },
  "en/emergency-electrician-utrecht": {
-  "date": "2026-12-22",
-  "hash": "f426c89d3c0f3983e9a37112dd7199ef"
+  "date": "2026-12-23",
+  "hash": "4f70876da7908af241a1bfd096bd9a7c"
  },
  "en/ev-charger-installation": {
-  "date": "2026-11-11",
-  "hash": "d83fe8901330b7000288b4427d98b1f3"
+  "date": "2026-12-26",
+  "hash": "747be69f2153551a1d0e597d6dd8f7f0"
  },
  "en/extra-circuit": {
-  "date": "2026-12-22",
-  "hash": "2a552cac1b942602fa9d0d4ae9399a5f"
+  "date": "2026-12-23",
+  "hash": "a4fd89da05b86c8be42a3be5a5c144c9"
  },
  "en/faq": {
   "date": "2026-12-22",
   "hash": "b82288e045b721e6b65ac7992e6d994a"
  },
  "en/fuse-box-replacement": {
-  "date": "2026-12-22",
-  "hash": "bdb988655eb255d4313f94500233077d"
+  "date": "2026-12-26",
+  "hash": "90e6122488633e1331fbd6efb3d7bd1a"
  },
  "en/garden-lighting-outdoor-electrics": {
-  "date": "2026-11-11",
-  "hash": "6880c6aeb72f205e4aa3f467b3029e1d"
+  "date": "2026-12-26",
+  "hash": "a4012929667711b226a452240e787288"
  },
  "en/home-battery-installation": {
-  "date": "2026-11-06",
-  "hash": "3bcba72df3801a0eff61a831732ebce5"
+  "date": "2026-12-23",
+  "hash": "f68f7c8375fb10ac2473f6977997908a"
+ },
+ "en/house-rewiring": {
+  "date": "2026-12-26",
+  "hash": "9e065686d0b837f32952f85bb4a92ca8"
  },
  "en/how-we-work": {
   "date": "2026-12-22",
@@ -232,36 +240,36 @@
   "hash": "e383ce1027b24251d208f362a782074a"
  },
  "en/moving-sockets-wall-chasing": {
-  "date": "2026-11-11",
-  "hash": "769fcae6dc01829f88713bb6cad22b45"
+  "date": "2026-12-26",
+  "hash": "13b4e5f23767ec4092115df7fe74e024"
  },
  "en/neighbourhoods": {
   "date": "2026-11-11",
   "hash": "7b862f79944b3329cce91c0dab948393"
  },
  "en/perilex-cooker-connection": {
-  "date": "2026-12-22",
-  "hash": "81707443430fdd0abcc87fd87bbfeb33"
+  "date": "2026-12-23",
+  "hash": "02baa4c967675d85117fac564c8dc667"
  },
  "en/power-outage-utrecht": {
   "date": "2026-11-11",
   "hash": "ba4fed535ccaa84c79e4e3884e9a8d99"
  },
  "en/prices": {
-  "date": "2026-11-06",
-  "hash": "11f3cd8df9c9a616c99a90a66b36cea1"
+  "date": "2026-12-26",
+  "hash": "402aed87f6176df24a3c118107f8c0e3"
  },
  "en/privacy": {
-  "date": "2026-12-20",
-  "hash": "7e616fb1dda720a3a062fd31cb17d518"
+  "date": "2026-12-23",
+  "hash": "ae9359c59b5b072a1820f9c66065f81b"
  },
  "en/qualifications": {
-  "date": "2026-12-22",
-  "hash": "28ce35d51678953afbab5167292b63ee"
+  "date": "2026-12-26",
+  "hash": "0c7f4ede576a1cb6aba736943b586adf"
  },
  "en/quote": {
-  "date": "2026-11-06",
-  "hash": "3a0db4c23accb759fabe3ff55d83f93d"
+  "date": "2026-12-26",
+  "hash": "3657745b25073ac40d735c9d46374942"
  },
  "en/rcd-keeps-tripping": {
   "date": "2026-11-11",
@@ -272,16 +280,16 @@
   "hash": "441bfed00344ddc747dfa25118c432ef"
  },
  "en/reviews": {
-  "date": "2026-11-06",
-  "hash": "485c9134b3e0cfb824660510354c3b6b"
+  "date": "2026-12-26",
+  "hash": "65b881344bf6c4c2621b08ad617565a0"
  },
  "en/service-area": {
   "date": "2026-12-22",
   "hash": "85b23c0f25561e0681a99bcbcb6fd0cb"
  },
  "en/services": {
-  "date": "2026-11-06",
-  "hash": "f6eb91f9d50e53c73c111f4a3c4c976f"
+  "date": "2026-12-26",
+  "hash": "34d126260dc480545e45b6686e31eb25"
  },
  "en/short-circuit-utrecht": {
   "date": "2026-11-11",
@@ -296,8 +304,8 @@
   "hash": "1218b328e6cbfab2ca86503dec6738c5"
  },
  "en/three-phase-power": {
-  "date": "2026-11-06",
-  "hash": "4da2dbd800d07730a6bd47696baa8172"
+  "date": "2026-12-23",
+  "hash": "63593c3ba286bd72de6e99d32d947c9f"
  },
  "en/tv-wall-mounting": {
   "date": "2026-11-06",
@@ -312,24 +320,24 @@
   "hash": "71a5c5df6a50d284cac975d1237bc8c4"
  },
  "extra-groep-aanleggen": {
-  "date": "2026-12-22",
-  "hash": "683323c6926d6f38347fefa72281e14c"
+  "date": "2026-12-23",
+  "hash": "0fa49e026130c0662b8846e0870c4c5d"
  },
  "faq": {
   "date": "2026-12-22",
   "hash": "40fa303ebd057f83e973cef985643f80"
  },
  "frezen-stopcontacten-verleggen": {
-  "date": "2026-11-11",
-  "hash": "6634810775d3cea66d98995d5ffb9389"
+  "date": "2026-12-26",
+  "hash": "539d5515f15038a2591dac1083838c8a"
  },
  "groepenkast": {
-  "date": "2026-12-22",
-  "hash": "bfa0173d178302662f33be792e32e78c"
+  "date": "2026-12-26",
+  "hash": "4955f9a7809728c04fe400b1413de598"
  },
  "index": {
-  "date": "2026-11-11",
-  "hash": "e0722c725b71388c192996905b50964e"
+  "date": "2026-12-26",
+  "hash": "46c52683602e7ac5918b4955c4adab16"
  },
  "inductiekookplaat-aansluiten": {
   "date": "2026-10-16",
@@ -340,44 +348,44 @@
   "hash": "1f4f0650c13c1d951c7ea0fa7d8fe0cf"
  },
  "krachtstroom-aanleggen": {
-  "date": "2026-09-24",
-  "hash": "1acdd7a34fa80ff6499d054cdcf4244e"
+  "date": "2026-12-23",
+  "hash": "19d4c4acaaae9442c347c30c962e2ea8"
  },
  "laadpaal-installeren": {
-  "date": "2026-12-22",
-  "hash": "86c0bfdb965fa4acebb17cedad494674"
+  "date": "2026-12-26",
+  "hash": "426970d20656ee55b54c94ada0ed9d9d"
  },
  "mv-box-vervangen": {
   "date": "2026-10-16",
   "hash": "c33e0e5c335c37c024d870e8eef62682"
  },
  "offerte": {
-  "date": "2026-10-24",
-  "hash": "09787a407cd35b18ae07649c7d2d5797"
+  "date": "2026-12-26",
+  "hash": "42d28433951f0216cacd445abddec150"
  },
  "perilex": {
-  "date": "2026-12-22",
-  "hash": "ba7a1b2449774311dcaebae1a899a8b8"
+  "date": "2026-12-23",
+  "hash": "7f63701b0a14c33b95e7816c2428e3b7"
  },
  "privacy": {
-  "date": "2026-12-20",
-  "hash": "07d54d9b115e472dfb4c587b2651cd27"
+  "date": "2026-12-23",
+  "hash": "aafedeb44aefd4b6882659d71c715e50"
  },
  "review": {
   "date": "2026-09-24",
   "hash": "b3c7a03ccfd0e884a9d1ad95db62a7de"
  },
  "reviews": {
-  "date": "2026-11-06",
-  "hash": "9b1fa515b99ab0fe2973e8433bffdfeb"
+  "date": "2026-12-26",
+  "hash": "4fee228735ae4851601c2cfd97c0c5f4"
  },
  "slim-deurslot-installeren": {
   "date": "2026-10-16",
   "hash": "16e2477789f13c8b31c906e12df76500"
  },
  "spoed-elektricien-utrecht": {
-  "date": "2026-12-22",
-  "hash": "36dca0bf0314485ccc2c418f4bf3a4ae"
+  "date": "2026-12-23",
+  "hash": "003a8e9cc858f36dce62d6200cb249e3"
  },
  "stopcontact-werkt-niet": {
   "date": "2026-11-11",
@@ -388,24 +396,24 @@
   "hash": "f9938734e4c3455652da55771f52bfdf"
  },
  "tarieven": {
-  "date": "2026-10-24",
-  "hash": "4ae4a52a7828e9877dced96c1d5b9411"
+  "date": "2026-12-26",
+  "hash": "087e583e9c29e701c8471e8ace576f04"
  },
  "thuisbatterij-installeren": {
-  "date": "2026-10-24",
-  "hash": "fac48e21fddc5fcf44c5fee912fb4e4f"
+  "date": "2026-12-23",
+  "hash": "92a476d6e4bcdddde6d5e8e43aca0038"
  },
  "tuinverlichting-buitenelektra": {
-  "date": "2026-11-11",
-  "hash": "d22644f7b8e00208268aedd328ee520f"
+  "date": "2026-12-26",
+  "hash": "f60208b95206f52a008141b463a6b293"
  },
  "tv-ophangen": {
   "date": "2026-10-16",
   "hash": "3fe1f4ce1860123b03abed25141b92ac"
  },
  "vakmanschap": {
-  "date": "2026-12-22",
-  "hash": "b829f166b124abf287d65962bc17e9cb"
+  "date": "2026-12-26",
+  "hash": "3908554ad92673de6c561feebc70bd94"
  },
  "videodeurbel-installeren": {
   "date": "2026-10-16",
