@@ -185,7 +185,7 @@ WIJKEN_EN = {
         "lokaal": "In Wittevrouwen and Tuinwijk parking can be challenging. We take this into account in our planning. No call-out charge anywhere in the Northeast.",
         "faq": [
             ["Can you add extra circuits without replacing the whole meter cupboard?", "If the current fuse box is from a solid premium brand and has enough free module space, we can add separate RCBOs. If the fuse box is outdated, a complete replacement is safer and often better value."],
-            ["Do you give a guarantee on the work?", "Yes, as standard we offer a full {garantie_maanden}-month installation guarantee and a 2-year manufacturer's warranty on all premium-brand materials supplied."],
+            ["Do you give a guarantee on the work?", "Yes. If anything goes wrong with our work or with materials we supplied within {garantie_maanden} months, we fix it free of charge, with no call-out charge. Damage caused by misuse or by other people's work is not covered. You always keep your statutory rights, also after that period. The materials also come with a 2-year manufacturer's warranty."],
         ],
     },
     "nieuwegein": {
@@ -256,7 +256,7 @@ WIJKEN_EN = {
     },
     "ijsselstein": {
         "naam": "IJsselstein",
-        "intro": "Need a reliable electrician in IJsselstein? INO Elektra is ready for you in Zenderpark, Achterveld and the historic town centre. Fuse box replacement, connecting a cooking circuit or urgently fixing a fault. Always a fixed price upfront, premium-brand materials and a {garantie_maanden}-month guarantee.",
+        "intro": "Need a reliable electrician in IJsselstein? INO Elektra is ready for you in Zenderpark, Achterveld and the historic town centre. Fuse box replacement, connecting a cooking circuit or urgently fixing a fault. Always a fixed price upfront, premium-brand materials and {garantie_maanden} months of free repairs.",
         "woningen": "IJsselstein has an attractive historic centre and spacious residential areas such as Achterveld and Zenderpark. Many households are switching to electric cooking or buying an electric car. We take care of safe meter cupboard extensions, running Perilex cables and installing EV chargers.",
         "klussen": [
             ["Fuse box replacement", "Fitting complete single-phase or three-phase units with a 2-year manufacturer's warranty."],

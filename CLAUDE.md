@@ -20,6 +20,7 @@ Dit is het enige regelbestand. Geef het mee aan elke AI die aan de site werkt. U
 - Voorrijkosten in de gemeente Utrecht: altijd € 0, ook 's nachts, in het weekend en op feestdagen (23 dec 2026).
 - Complete elektra-renovatie (/elektra-vernieuwen/, 26 dec 2026): voor mensen die net verhuisd zijn, alles aanleggen van meterkast tot stopcontact, ongeveer 1 week voor een gemiddelde woning, altijd op offerte. Geen vanaf-prijs noemen.
 - Werkervaring bij Stedin, Heijmans en Liander niet noemen als verkooppunt op de site (26 dec 2026). Stedin noemen als netbeheerder mag wel.
+- Garantie (26 dec 2026): schrijf "12 maanden gratis herstel" (werk en geleverd materiaal, zonder voorrijkosten), niet "12 maanden garantie". Bij uitleg altijd erbij: wettelijke rechten blijven gelden.
 - Ruim 85% van de storingen is binnen het eerste uur opgelost.
 - Engels spreken: bevestigd (6 nov 2026). Prijzen op de homepage volgen `config.py` (geen losse bedragen meer); thuisbatterij aansluiten richtprijs `thuisbatterij_min`/`thuisbatterij_max` (€ 350–750); fabrieksgarantie materialen 2 jaar.
 - Vakmanschap (bevestigd 26 sept 2026): MBO Monteur Laagspanningsdistributie (Crebo 25769, Techniek College Rotterdam), STIPEL VP LS-netten (BEI BLS), 2,5 jaar monteur bij Stedin, VP bij Heijmans en Liander, 4 jaar zelfstandig. LinkedIn: `BEDRIJF["linkedin"]`.

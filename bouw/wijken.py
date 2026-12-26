@@ -528,7 +528,7 @@ WIJKEN = [
             ],
             [
                 "Geven jullie garantie op de werkzaamheden?",
-                "Ja, wij bieden standaard {garantie_maanden} maanden volledige installatiegarantie en 2 jaar fabrieksgarantie op alle geleverde A-merk materialen."
+                "Ja. Gaat er binnen {garantie_maanden} maanden iets mis met ons werk of met materiaal dat wij leverden? Dan lossen we het gratis op, ook zonder voorrijkosten. Schade door verkeerd gebruik of door werk van anderen valt hier niet onder. Je wettelijke rechten houd je altijd, ook na die periode. Op de materialen zit daarnaast 2 jaar fabrieksgarantie."
             ]
         ]
     },
@@ -742,7 +742,7 @@ WIJKEN = [
             "Hazeneiland"
         ],
         "aanrijtijd": "{aanrijtijd_regio} min",
-        "intro": "Betrouwbare elektricien in IJsselstein nodig? INO Elektra staat voor je klaar in Zenderpark, Achterveld en de historische binnenstad. Groepenkast vervangen, kookgroep aansluiten of met spoed een storing oplossen. Altijd een vaste prijs vooraf, A-merk materialen en {garantie_maanden} maanden garantie.",
+        "intro": "Betrouwbare elektricien in IJsselstein nodig? INO Elektra staat voor je klaar in Zenderpark, Achterveld en de historische binnenstad. Groepenkast vervangen, kookgroep aansluiten of met spoed een storing oplossen. Altijd een vaste prijs vooraf, A-merk materialen en {garantie_maanden} maanden gratis herstel.",
         "woningen": "IJsselstein heeft een sfeervol historisch centrum en ruime woonwijken zoals Achterveld en Zenderpark. Veel huishoudens stappen over op elektrisch koken of schaffen een elektrische auto aan. Wij zorgen voor veilige meterkastuitbreidingen, het trekken van Perilex-leidingen en de installatie van laadpalen.",
         "klussen": [
             [

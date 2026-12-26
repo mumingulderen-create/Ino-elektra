@@ -456,7 +456,7 @@ def groepenkast_calculator():
             <div class="calc-price-box">
               <span class="calc-price-label">{L("Indicatieve all-in investering", "Indicative all-in price")}</span>
               <div class="calc-price-val" id="calcPrijs">€ {start},- <span>all-in</span></div>
-              <span class="calc-price-sub">{L(f"Inclusief A-merk kast, kamrails, klein montagemateriaal, montage, 21% btw en {T['garantie_maanden']} mnd garantie", f"Including a premium-brand unit, busbars, small installation materials, labour, 21% VAT and a {T['garantie_maanden']}-month guarantee")}</span>
+              <span class="calc-price-sub">{L(f"Inclusief A-merk kast, kamrails, klein montagemateriaal, montage en 21% btw. {T['garantie_maanden']} maanden gratis herstel", f"Including a premium-brand unit, busbars, small installation materials, labour and 21% VAT. {T['garantie_maanden']} months of free repairs")}</span>
             </div>
 
             <div class="calc-actions">
@@ -549,7 +549,7 @@ def wijk_pagina(w, alle):
       <a class="btn btn-whatsapp" href="{wa}" target="_blank" rel="noopener" data-track="whatsapp">{ICON_WA} {L("WhatsApp een foto", "WhatsApp a photo")}</a>
       <a class="btn btn-secondary" href="{pad('/offerte/')}?wijk={w['slug']}">{L("Offerte aanvragen", "Request a quote")}</a>
     </div>
-    <div class="meta-row"><span>{L("24/7 bij storingen", "24/7 for power faults")}</span>{aanrij}<span>{voorrij}</span><span>{T['garantie_maanden']} {L("mnd garantie", "month guarantee")}</span>{L("", "<span>English spoken</span>")}</div>
+    <div class="meta-row"><span>{L("24/7 bij storingen", "24/7 for power faults")}</span>{aanrij}<span>{voorrij}</span><span>{T['garantie_maanden']} {L("maanden gratis herstel", "months of free repairs")}</span>{L("", "<span>English spoken</span>")}</div>
   </div>
 </section>
 
