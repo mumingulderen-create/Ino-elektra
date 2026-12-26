@@ -4,8 +4,8 @@
   "hash": "1dcb90162296bb59aa13245335416a7b"
  },
  "aardlekschakelaar-springt-eruit": {
-  "date": "2026-11-11",
-  "hash": "f9b6aac56db50c1593d116dc81e5bedf"
+  "date": "2026-12-26",
+  "hash": "6f33663c44066f013b46c3d60593442d"
  },
  "aardpen-slaan": {
   "date": "2026-10-22",
@@ -197,7 +197,7 @@
  },
  "en/emergency-electrician-utrecht": {
   "date": "2026-12-26",
-  "hash": "e8c73a8f3c6b7eb767bb778dce5c0ecf"
+  "hash": "14ed023c1e3c591eb5642a0f2022f9c7"
  },
  "en/ev-charger-installation": {
   "date": "2026-12-26",
@@ -213,7 +213,7 @@
  },
  "en/fuse-box-replacement": {
   "date": "2026-12-26",
-  "hash": "ca7b3953dc19d63b0322dc8de827f3fc"
+  "hash": "b20b2db46f6e2fc41d4883a28fe2c1da"
  },
  "en/garden-lighting-outdoor-electrics": {
   "date": "2026-12-26",
@@ -241,19 +241,19 @@
  },
  "en/moving-sockets-wall-chasing": {
   "date": "2026-12-26",
-  "hash": "13b4e5f23767ec4092115df7fe74e024"
+  "hash": "0a712bb5a596e5e9fb8d7b8008e7fd18"
  },
  "en/neighbourhoods": {
   "date": "2026-11-11",
   "hash": "7b862f79944b3329cce91c0dab948393"
  },
  "en/perilex-cooker-connection": {
-  "date": "2026-12-23",
-  "hash": "02baa4c967675d85117fac564c8dc667"
+  "date": "2026-12-26",
+  "hash": "9192b228c811d72a354e23f0f0b19a82"
  },
  "en/power-outage-utrecht": {
-  "date": "2026-11-11",
-  "hash": "ba4fed535ccaa84c79e4e3884e9a8d99"
+  "date": "2026-12-26",
+  "hash": "2eaf6497e804521f46a977a822c5484a"
  },
  "en/prices": {
   "date": "2026-12-26",
@@ -272,8 +272,8 @@
   "hash": "3657745b25073ac40d735c9d46374942"
  },
  "en/rcd-keeps-tripping": {
-  "date": "2026-11-11",
-  "hash": "557e5e1e80a54aef13fc4353ca2823cb"
+  "date": "2026-12-26",
+  "hash": "43551e28cd883fe2e5d13d92dfb4083d"
  },
  "en/review": {
   "date": "2026-11-06",
@@ -292,16 +292,16 @@
   "hash": "7d8265a130cd0bfee81b6306b9c82d36"
  },
  "en/short-circuit-utrecht": {
-  "date": "2026-11-11",
-  "hash": "f8d6034b3d94c8d3c0b56b27cc562617"
+  "date": "2026-12-26",
+  "hash": "11cdfd3acbfafe8c423982dedaf4083e"
  },
  "en/smart-lock-installation": {
   "date": "2026-12-26",
   "hash": "e09c57c3f1021ab97dca91597969e930"
  },
  "en/socket-not-working": {
-  "date": "2026-11-11",
-  "hash": "1218b328e6cbfab2ca86503dec6738c5"
+  "date": "2026-12-26",
+  "hash": "bfa7370ac1a05865cb3d04da4c270c60"
  },
  "en/three-phase-power": {
   "date": "2026-12-23",
@@ -329,23 +329,23 @@
  },
  "frezen-stopcontacten-verleggen": {
   "date": "2026-12-26",
-  "hash": "539d5515f15038a2591dac1083838c8a"
+  "hash": "893cda7511fe5f1abcd0927f44d48e63"
  },
  "groepenkast": {
   "date": "2026-12-26",
-  "hash": "17c26818dafbce1cf5b42658c09ac4ef"
+  "hash": "53414b02909402fbbb29f78902c3f3b9"
  },
  "index": {
   "date": "2026-12-26",
-  "hash": "453f422c2b9b78168d99a1b136d59a5b"
+  "hash": "6ed190d77b2ec33a0361c07f1148df4f"
  },
  "inductiekookplaat-aansluiten": {
   "date": "2026-12-26",
   "hash": "394fef300674f3e42243b7d8c9460ecb"
  },
  "kortsluiting-utrecht": {
-  "date": "2026-11-11",
-  "hash": "1f4f0650c13c1d951c7ea0fa7d8fe0cf"
+  "date": "2026-12-26",
+  "hash": "e5cf585d05d35ed388f624d22cf5fa31"
  },
  "krachtstroom-aanleggen": {
   "date": "2026-12-23",
@@ -364,8 +364,8 @@
   "hash": "42d28433951f0216cacd445abddec150"
  },
  "perilex": {
-  "date": "2026-12-23",
-  "hash": "7f63701b0a14c33b95e7816c2428e3b7"
+  "date": "2026-12-26",
+  "hash": "ffbb0f1a1db88a5cc06cba98efad1857"
  },
  "privacy": {
   "date": "2026-12-23",
@@ -385,15 +385,15 @@
  },
  "spoed-elektricien-utrecht": {
   "date": "2026-12-26",
-  "hash": "3262ba9f7a367a1c1c036ce20aeccda4"
+  "hash": "27a5c3e2f31719f69ad21145aa556e06"
  },
  "stopcontact-werkt-niet": {
-  "date": "2026-11-11",
-  "hash": "8ddd193b6ba0a85a943e5ea5de1103f8"
+  "date": "2026-12-26",
+  "hash": "d0397c1e22e1b8485d2efb945a350e3b"
  },
  "stroomstoring-utrecht": {
-  "date": "2026-11-11",
-  "hash": "f9938734e4c3455652da55771f52bfdf"
+  "date": "2026-12-26",
+  "hash": "00db3987c5f74dec7e0eebb660792536"
  },
  "tarieven": {
   "date": "2026-12-26",
