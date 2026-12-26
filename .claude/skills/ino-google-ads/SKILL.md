@@ -45,7 +45,7 @@ Mag (waarden altijd uit `config.py`):
 - 24/7 bereikbaar, vaste prijs vooraf, prijzen uit `TARIEVEN` ("vanaf" waar de site "vanaf" zegt), geen voorrijkosten binnen de gemeente Utrecht.
 - Aanrijtijd **5–30 min binnen de gemeente Utrecht** en **15–40 min daarbuiten** (niet voor Amersfoort en Veenendaal).
 - Ruim 85% van de storingen binnen het eerste uur opgelost: alleen met final URL `/spoed-elektricien-utrecht/` of `/en/emergency-electrician-utrecht/` (staat alleen op de spoedpagina).
-- NEN 3140-gecertificeerd, werkt volgens NEN 1010, Erkend leerbedrijf SBB, garantie op het werk (`garantie_maanden`, nu 12 maanden), 2 jaar fabrieksgarantie op materialen.
+- NEN 3140-gecertificeerd, werkt volgens NEN 1010, Erkend leerbedrijf SBB, 12 maanden gratis herstel (`garantie_maanden`; niet "12 maanden garantie" schrijven), 2 jaar fabrieksgarantie op materialen.
 - Google-score en aantal uit `google_score`/`google_aantal`.
 - English spoken: alleen in Engelse campagnes (de Nederlandse pagina's noemen het niet).
 
