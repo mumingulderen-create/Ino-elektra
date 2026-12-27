@@ -101,6 +101,31 @@
 
       <div class="addon-block">
         <div class="addon-list">
+          <h3>Perilex cost by situation</h3>
+          <table class="power-table">
+            <thead><tr><th>Your situation</th><th>Cost incl. VAT</th></tr></thead>
+            <tbody>
+              <tr><td>There is already a working Perilex socket</td><td>€ {{perilex_aansluiten}}</td></tr>
+              <tr><td>There is no Perilex in the kitchen yet</td><td>from € {{perilex_kookgroep}}</td></tr>
+              <tr><td>The fuse box needs replacing too (three-phase, up to 8 circuits)</td><td>€ {{groepenkast_3f}}, plus € {{optie_kookgroep}} for the cooking circuit in that fuse box</td></tr>
+              <tr><td>We come and take a look first</td><td>€ {{schouw}}, deducted if you go ahead</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="addon-includes">
+          <h3 style="margin-top:0">What does the price depend on?</h3>
+          <ul class="include-items compact">
+            <li>✓ The distance from your meter cupboard to the kitchen</li>
+            <li>✓ Whether there is already an empty conduit to the kitchen</li>
+            <li>✓ Whether there is still room in your fuse box</li>
+            <li>✓ Whether your hob needs two-phase or three-phase</li>
+          </ul>
+          <p>Send a photo of your meter cupboard, the rating plate and the place for the hob. You will know the price before we start. {{voorrij_zin}}</p>
+        </div>
+      </div>
+
+      <div class="addon-block">
+        <div class="addon-list">
           <h3>Which connection do you need?</h3>
           <table class="power-table">
             <thead><tr><th>Hob power rating</th><th>Connection needed</th></tr></thead>
@@ -159,6 +184,10 @@
       <div class="faq">
         <button class="faq-q">What does a Perilex connection cost?<span>+</span></button>
         <div class="faq-a">€ {{perilex_aansluiten}} all-in with an existing, suitable circuit. If a new cooking circuit needs to be installed from the meter cupboard to a Perilex socket, it costs from € {{perilex_kookgroep}}. Both including VAT, materials and a guarantee on the work.</div>
+        <button class="faq-q">What does it cost to have a Perilex socket installed?<span>+</span></button>
+        <div class="faq-a">If there is no Perilex in your kitchen yet, we install a cooking circuit from € {{perilex_kookgroep}}. The price depends on the distance to your meter cupboard, whether there is already an empty conduit and whether there is room in your fuse box. With a few photos you know the price upfront.</div>
+        <button class="faq-q">Is there a call-out charge on top?<span>+</span></button>
+        <div class="faq-a">Not within the municipality of Utrecht. Outside it, for example in IJsselstein or Nieuwegein, we charge € {{km_tarief}} per km. You always hear that amount upfront.</div>
         <button class="faq-q">What is the difference between two-phase and three-phase?<span>+</span></button>
         <div class="faq-a">With two-phase we spread the power over two phases, which is enough for most induction hobs. With three-phase the load is spread over three phases, which is needed for heavy hobs or cookers.</div>
         <button class="faq-q">Do I need a Perilex for my induction hob?<span>+</span></button>
@@ -176,7 +205,7 @@
   <section class="section soft">
     <div class="container">
       <h2>New kitchen? Combine the work</h2>
-      <p>A new kitchen often involves more than just the hob. The dishwasher, oven and fridge should be on their own circuits, and sockets sometimes need to move. If you do everything in one go, the wall only needs to be opened once. Only swapping the hob? See <a class="mini-link" href="/en/induction-hob-installation/">induction hob installation</a>. Does your ventilation unit need replacing too? See <a class="mini-link" href="/en/ventilation-unit-replacement/">ventilation unit replacement</a>. Read more about <a class="mini-link" href="/en/moving-sockets-wall-chasing/">moving sockets</a> and <a class="mini-link" href="/en/extra-circuit/">adding an extra circuit</a>, or see all prices on our <a class="mini-link" href="/en/prices/">prices page</a>. We connect Perilex sockets throughout <a class="mini-link" href="/en/service-area/">Utrecht and the surrounding area</a>.</p>
+      <p>A new kitchen often involves more than just the hob. The dishwasher, oven and fridge should be on their own circuits, and sockets sometimes need to move. If you do everything in one go, the wall only needs to be opened once. Only swapping the hob? See <a class="mini-link" href="/en/induction-hob-installation/">induction hob installation</a>. Does your ventilation unit need replacing too? See <a class="mini-link" href="/en/ventilation-unit-replacement/">ventilation unit replacement</a>. Read more about <a class="mini-link" href="/en/moving-sockets-wall-chasing/">moving sockets</a> and <a class="mini-link" href="/en/extra-circuit/">adding an extra circuit</a>, or see all prices on our <a class="mini-link" href="/en/prices/">prices page</a>. We connect Perilex sockets throughout <a class="mini-link" href="/en/service-area/">Utrecht and the surrounding area</a>, including <a class="mini-link" href="/en/electrician-ijsselstein/">IJsselstein</a>, <a class="mini-link" href="/en/electrician-nieuwegein/">Nieuwegein</a>, <a class="mini-link" href="/en/electrician-houten/">Houten</a> and <a class="mini-link" href="/en/electrician-zeist/">Zeist</a>.</p>
     </div>
   </section>
 
