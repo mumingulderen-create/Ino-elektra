@@ -742,35 +742,51 @@ WIJKEN = [
             "Hazeneiland"
         ],
         "aanrijtijd": "{aanrijtijd_regio} min",
-        "intro": "Betrouwbare elektricien in IJsselstein nodig? INO Elektra staat voor je klaar in Zenderpark, Achterveld en de historische binnenstad. Groepenkast vervangen, kookgroep aansluiten of met spoed een storing oplossen. Altijd een vaste prijs vooraf, A-merk materialen en {garantie_maanden} maanden gratis herstel.",
-        "woningen": "IJsselstein heeft een sfeervol historisch centrum en ruime woonwijken zoals Achterveld en Zenderpark. Veel huishoudens stappen over op elektrisch koken of schaffen een elektrische auto aan. Wij zorgen voor veilige meterkastuitbreidingen, het trekken van Perilex-leidingen en de installatie van laadpalen.",
+        "intro": "Elektricien nodig in IJsselstein? INO Elektra komt vanuit Utrecht naar IJsselveld, Achterveld, Zenderpark en de binnenstad. Voor een perilex-aansluiting, een nieuwe groepenkast, een extra groep of een storing. Je krijgt vooraf een vaste prijs en {garantie_maanden} maanden gratis herstel.",
+        "woningen": "In IJsselstein zegt het bouwjaar veel over je meterkast. IJsselveld is vooral gebouwd in de jaren 60 en 70. Zit daar nog een oude groepenkast in, dan is die niet gemaakt voor inductie, een droger en een laadpaal samen. In Achterveld, uit de jaren 80 en 90, is een extra groep of kookgroep vaak genoeg als je een nieuwe keuken krijgt. Zenderpark is gebouwd vanaf 1995. Daar kijken we eerst of er nog plek is in de kast voor een kookgroep of laadpaal. In de oude binnenstad verschilt het per pand, dus daar meten we eerst de bedrading door.",
         "klussen": [
             [
-                "Groepenkast vervangen",
-                "Montage van complete 1-fase of 3-fase kasten met 2 jaar fabrieksgarantie."
+                "Perilex aansluiten voor inductie",
+                "Zit er al een werkend perilex stopcontact? Dan sluiten we je kookplaat aan voor € {perilex_aansluiten}. Een nieuwe kookgroep kan vanaf € {perilex_kookgroep}."
             ],
             [
-                "Perilex kookgroep monteren",
-                "Netjes weggewerkt leidingwerk naar de kookplaat."
+                "Groepenkast vervangen",
+                "Een nieuwe kast tot 8 groepen: 1-fase € {groepenkast_1f} of 3-fase € {groepenkast_3f}, all-in. Op het materiaal zit 2 jaar fabrieksgarantie."
+            ],
+            [
+                "Extra groep voor wasmachine of droger",
+                "Een extra groep in je bestaande kast kan vanaf € {extra_groep}. Moet er ook een leiding komen, dan hoor je de prijs vooraf."
             ],
             [
                 "Laadpaal voor thuis",
-                "Veilige montage met dynamic load balancing op de oprit."
+                "We controleren eerst je meterkast. Daarna plaatsen we de laadpaal met load balancing."
+            ],
+            [
+                "Stopcontacten verplaatsen",
+                "Handig bij een nieuwe keuken of verbouwing, voordat de wanden dichtgaan."
             ],
             [
                 "Storingsdienst 24/7",
-                "Snel herstel bij uitval van de spanning."
+                "Geen stroom of een aardlek die blijft uitvallen? Bel ons, ook 's nachts en in het weekend."
             ]
         ],
-        "lokaal": "Via de A2 en de N210 zijn we bij spoed binnen {aanrijtijd_regio} minuten in IJsselstein. Transparant kilometertarief van € {km_tarief}/km buiten Utrecht.",
+        "lokaal": "Via de A2 en de N210 zijn we bij spoed binnen {aanrijtijd_regio} minuten in IJsselstein. Voorrijden kost € {km_tarief} per km.",
         "faq": [
             [
-                "Kan ik via WhatsApp een offerte krijgen voor IJsselstein?",
-                "Zeker! Stuur een foto van je meterkast via WhatsApp naar {tel} en je ontvangt snel een vaste all-in prijs."
+                "Wat kost een elektricien in IJsselstein?",
+                "Overdag betaal je € {uur_dag} voor het eerste uur, inclusief btw. Voor veel klussen geldt een vaste prijs, zoals € {perilex_aansluiten} voor een perilex-aansluiting. Daar komt € {km_tarief} per km voorrijden bij. Het bedrag hoor je altijd vooraf."
             ],
             [
-                "Zijn jullie ook 's avonds beschikbaar voor spoedklussen?",
-                "Ja, onze storingsmonteur is 24/7 oproepbaar voor acute calamiteiten."
+                "Kan mijn oude groepenkast in IJsselveld een inductiekookplaat aan?",
+                "Soms wel, maar dat moeten we eerst bekijken. Het hangt af van de ruimte in de kast, de beveiliging en het vermogen van je kookplaat. Stuur een foto van je meterkast en van het typeplaatje, dan zeggen we wat er nodig is."
+            ],
+            [
+                "Hoe snel zijn jullie in IJsselstein bij een storing?",
+                "Bij spoed zijn we binnen {aanrijtijd_regio} minuten in IJsselstein. We zijn dag en nacht bereikbaar op {tel}."
+            ],
+            [
+                "Kan ik via WhatsApp een prijs krijgen?",
+                "Ja. Stuur een foto van je meterkast en vertel kort wat je wilt laten doen naar {tel}. Kunnen we het op de foto goed zien, dan krijg je een vaste prijs."
             ]
         ]
     },
