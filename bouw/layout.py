@@ -362,6 +362,12 @@ def footer(wijken, storingen, variant="standaard", js="/script.js"):
     ]
     diensten_html = "".join(f'<a href="{pad(u)}">{L(n, e)}</a>' for u, n, e in diensten)
     cookie = (f' · <a href="#cookies" data-cookie-instellingen>{L("Cookie-instellingen", "Cookie settings")}</a>' if (GA4_MEASUREMENT_ID or GOOGLE_ADS_ID) else '')
+    # Eigen sites van hetzelfde bedrijf (zie CLAUDE.md); een lege URL in config = geen link
+    ook_ino = "".join(f'<a href="{B[k]}" target="_blank" rel="noopener">{tekst}</a>' for k, tekst in [
+        ("ino_it", L("INO IT: wifi, netwerk &amp; camera's", "INO IT: Wi-Fi, networks &amp; cameras")),
+        ("ino_lamp", L("INO Lamp: webshop voor verlichting", "INO Lamp: lighting webshop"))] if B.get(k))
+    if ook_ino:
+        ook_ino = f'<div style="margin-top:18px"><h2 class="footer-h">{L("Ook van INO", "Also from INO")}</h2>{ook_ino}</div>'
     return f"""<footer class="site-footer">
   <div class="container footer-grid">
     <div>
@@ -375,6 +381,7 @@ def footer(wijken, storingen, variant="standaard", js="/script.js"):
           <img src="/img/sbb-erkend-leerbedrijf.svg" alt="{L("SBB Erkend Leerbedrijf - Wij leiden vakmensen op", "SBB Erkend Leerbedrijf (accredited training company) - we train future electricians")}" width="140" height="70" loading="lazy" style="display:block;border-radius:6px;">
         </a>
       </div>
+      {ook_ino}
     </div>
     <div><h2 class="footer-h">{L("Diensten", "Services")}</h2>{diensten_html}</div>
     <div><h2 class="footer-h">{L("Storing?", "Power fault?")}</h2><a href="{pad("/spoed-elektricien-utrecht/")}">{L("Spoed elektricien 24/7", "Emergency electrician 24/7")}</a>{storing_links}<a href="{pad("/tarieven/")}">{L("Tarieven", "Prices")}</a><a href="{pad("/faq/")}">{L("Veelgestelde vragen", "FAQ")}</a></div>

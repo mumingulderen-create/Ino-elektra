@@ -21,6 +21,7 @@ BEDRIJF = {
     "linkedin": "https://www.linkedin.com/in/mumin-gulderen",
     # Zusterbedrijf INO IT (zelfde KvK, bevestigd 15 dec 2026). Alleen op /contact/ en /en/contact/.
     "ino_it": "https://ino-it.nl/",
+    "ino_lamp": "https://ino-lamp.nl/",
     # Google Bedrijfsprofiel
     "google_maps": "https://maps.google.com/?cid=15258938996024411928",
     "google_maps_short": "https://maps.app.goo.gl/w6tLaCDY26ydscbH8",

@@ -29,7 +29,9 @@ Dit is het enige regelbestand. Geef het mee aan elke AI die aan de site werkt. U
 - Google: 5,0 uit 46 reviews (23 okt 2026), `google_score`/`google_aantal`. KvK 86669346.
 - Werkgebied: Utrecht met alle wijken, Maarssen, Nieuwegein, Vianen, Breukelen, Houten, Zeist, IJsselstein, De Bilt, Woerden, Amersfoort, Veenendaal. Niets daarbuiten zonder akkoord.
 - Klussen verdelen (2 dec 2026): elke aanvraag gaat ook naar een besloten Telegram-groep met INO en hooguit vijf betrouwbare vakmensen, met alle gegevens direct in de groep. Wie als eerste oppakt, heeft de klus; heropenen kan alleen wie de klus heeft of de eigenaar (maker van de groep). Zo weinig mogelijk tekst in de groep. Zie "Telegram-klussenbord" hieronder.
-- INO IT (https://ino-it.nl/, bevestigd 15 dec 2026) is onderdeel van hetzelfde bedrijf (KvK 86669346): wifi, netwerk, camera's, mail en AI. URL in `BEDRIJF["ino_it"]`. Link alleen als kaart op /contact/ en /en/contact/, niet in header of footer. Geen prijzen of claims van ino-it.nl overnemen.
+- INO IT (https://ino-it.nl/, bevestigd 15 dec 2026) is onderdeel van hetzelfde bedrijf (KvK 86669346): wifi, netwerk, camera's, mail en AI. URL in `BEDRIJF["ino_it"]`.
+- INO Lamp (https://ino-lamp.nl/, 27 dec 2026) is ook onderdeel van hetzelfde bedrijf (KvK 86669346): webshop voor verlichting. URL in `BEDRIJF["ino_lamp"]`; leeg maken = alle links naar ino-lamp.nl verdwijnen bij de volgende build.
+- Links naar ino-it.nl en ino-lamp.nl (keuze eigenaar, 27 dec 2026; vervangt "alleen op /contact/"): in de footer van elke pagina (blokje "Ook van INO", NL en EN), als kaart op /contact/ en /en/contact/, en in de tekst waar het past (netwerk of wifi → ino-it.nl, lampen kopen → ino-lamp.nl). Niet in de header. Gewone links zonder nofollow, met `target="_blank" rel="noopener"`. Geen prijzen of claims van deze sites overnemen.
 - Voltfix Elektrotechniek (Amsterdam, eigenaar Hassan) is een bevriende elektricien. Link alleen op /werkgebied/ (#collega-netwerk) en /contact/, nooit in header of footer. Geen claims over hun diensten.
 
 ## Nooit doen
@@ -38,7 +40,7 @@ Dit is het enige regelbestand. Geef het mee aan elke AI die aan de site werkt. U
 - Microdata (`itemprop`). Structured data komt alleen uit `bouw/layout.py` (JSON-LD; FAQ-schema automatisch uit `.faq-q`/`.faq-a`).
 - Uitleg hoe klanten zelf aan de groepenkast of leidingen werken (de bestaande veilige eerste stappen op storingspagina's niet uitbreiden).
 - Wijkpagina's maken door alleen de plaatsnaam te wisselen (doorway pages). Elke wijk: eigen woningtypes, buurten, klussen en FAQ; `"praktijk"` alleen met echte klussen.
-- Sitewide links naar andere bedrijven.
+- Sitewide links naar andere bedrijven (ino-it.nl en ino-lamp.nl zijn hetzelfde bedrijf en mogen wel).
 - Google Analytics of de Google Ads-tag laden vóór akkoord in de cookiemelding (`bouw/layout.py` + `assets/extra/cookies.js`). Ook niet: een 'ja' uit de oude melding (één schakelaar, tekst "geen advertenties") als toestemming voor Google Ads behandelen.
 - Secrets (API-keys, wachtwoorden) in de repo, HTML of JavaScript.
 - Een beheer-/CRM-/inlogpagina op de publieke site zetten. Een login in client-side JavaScript is schijnbeveiliging (met één console-regel te omzeilen) en klantgegevens in localStorage zijn niet AVG-veilig. CRM hoort in een afgeschermd hulpmiddel (Brevo CRM, Moneybird). /beheer/ is om die reden uit v2 verwijderd (24 okt 2026); niet opnieuw toevoegen.

@@ -24,16 +24,16 @@
   "hash": "59c729fac4d02ee21b9cd2bb9b7236b6"
  },
  "contact": {
-  "date": "2026-12-22",
-  "hash": "befa3ef93de150c7d10275b35abea94e"
+  "date": "2026-12-27",
+  "hash": "5420d1671bbb956a82b535ae89d0a9ff"
  },
  "diensten": {
   "date": "2026-12-27",
-  "hash": "a52b92cbc52ae251bc7090b25402d14a"
+  "hash": "6b85b4c2248e7db3228fbfb836c3cbd5"
  },
  "elektra-vernieuwen": {
-  "date": "2026-12-26",
-  "hash": "6b9815ec3be4b91f0d3c17e6821739d7"
+  "date": "2026-12-27",
+  "hash": "051c7de21cadb7703d138185a2b65a98"
  },
  "elektricien-breukelen": {
   "date": "2026-12-27",
@@ -109,15 +109,15 @@
  },
  "en": {
   "date": "2026-12-27",
-  "hash": "b7e0c0bb5ea95060e7ee4e48702cee30"
+  "hash": "f1c119fa5c5ff284ab017ded1ecd0bf5"
  },
  "en/appointment": {
   "date": "2026-12-23",
   "hash": "ab2e4091c58e3f9b5e29e8fb6312ac48"
  },
  "en/contact": {
-  "date": "2026-12-22",
-  "hash": "1e7ca7df562a61e1a2cee872febde39d"
+  "date": "2026-12-27",
+  "hash": "b38de93a13776fafdcccefb2ca0aed14"
  },
  "en/earth-rod-installation": {
   "date": "2026-11-06",
@@ -200,32 +200,32 @@
   "hash": "51487def9fa56d4ab775e6b52bb8e3e9"
  },
  "en/ev-charger-installation": {
-  "date": "2026-12-26",
-  "hash": "4ce5e0ad1ee308751c4dcbda2ffdadf1"
+  "date": "2026-12-27",
+  "hash": "07fdcff53713870a04aca2305cc49c8e"
  },
  "en/extra-circuit": {
   "date": "2026-12-27",
-  "hash": "e78f6e7abaca0d94cd9d7606ff3d2922"
+  "hash": "ad4ed152d97de95323c7563c25240140"
  },
  "en/faq": {
   "date": "2026-12-27",
   "hash": "a06438c87c6763b4a502ead48e6803b8"
  },
  "en/fuse-box-replacement": {
-  "date": "2026-12-26",
-  "hash": "b20b2db46f6e2fc41d4883a28fe2c1da"
+  "date": "2026-12-27",
+  "hash": "97681a12f383feb8c4868aaf0f507299"
  },
  "en/garden-lighting-outdoor-electrics": {
-  "date": "2026-12-26",
-  "hash": "a4012929667711b226a452240e787288"
+  "date": "2026-12-27",
+  "hash": "6be6a5a2b8bae98d52e4d09a5ed0d2ae"
  },
  "en/home-battery-installation": {
   "date": "2026-12-26",
   "hash": "cf787a049f73d3566c0702a7b2c94904"
  },
  "en/house-rewiring": {
-  "date": "2026-12-26",
-  "hash": "4e13a9ddf9ad195bd66df7e09a657242"
+  "date": "2026-12-27",
+  "hash": "393ff6a403c55f2752b9a441406cbd92"
  },
  "en/how-we-work": {
   "date": "2026-12-26",
@@ -289,7 +289,7 @@
  },
  "en/services": {
   "date": "2026-12-27",
-  "hash": "1ccbf43d914bc1cf87604cb6512d5622"
+  "hash": "024f19487adbf3d5733cc28db14761a5"
  },
  "en/short-circuit-utrecht": {
   "date": "2026-12-26",
@@ -316,12 +316,12 @@
   "hash": "d9e4630eb06e016e1422ad7c847fc70f"
  },
  "en/video-doorbell-installation": {
-  "date": "2026-12-26",
-  "hash": "eafdb949490257201827e052ea294aa9"
+  "date": "2026-12-27",
+  "hash": "a230a9f4df998b321f7114403a7d0905"
  },
  "extra-groep-aanleggen": {
   "date": "2026-12-27",
-  "hash": "61a26df209cfab5541240ed62578a44d"
+  "hash": "8a3862cc77d972131f5e03e9f99d9f87"
  },
  "faq": {
   "date": "2026-12-27",
@@ -332,12 +332,12 @@
   "hash": "893cda7511fe5f1abcd0927f44d48e63"
  },
  "groepenkast": {
-  "date": "2026-12-26",
-  "hash": "53414b02909402fbbb29f78902c3f3b9"
+  "date": "2026-12-27",
+  "hash": "e48638bf7432c09e39c5dbd4cb3c4a39"
  },
  "index": {
   "date": "2026-12-27",
-  "hash": "8fb83fd3875fb0e43547906c337e8a24"
+  "hash": "113f23e2aa4fe4d259283d988d9dda7e"
  },
  "inductiekookplaat-aansluiten": {
   "date": "2026-12-27",
@@ -352,8 +352,8 @@
   "hash": "19d4c4acaaae9442c347c30c962e2ea8"
  },
  "laadpaal-installeren": {
-  "date": "2026-12-26",
-  "hash": "f131b818accb53705b739aabf7a1e7bf"
+  "date": "2026-12-27",
+  "hash": "abcf03cabf543c848bb3709e6f858c10"
  },
  "mv-box-vervangen": {
   "date": "2026-12-26",
@@ -404,8 +404,8 @@
   "hash": "faa1bb0e20640abcbf12c6767c862f98"
  },
  "tuinverlichting-buitenelektra": {
-  "date": "2026-12-26",
-  "hash": "f60208b95206f52a008141b463a6b293"
+  "date": "2026-12-27",
+  "hash": "1268525ae342fe2d416722882c623fb4"
  },
  "tv-ophangen": {
   "date": "2026-12-26",
@@ -416,8 +416,8 @@
   "hash": "3908554ad92673de6c561feebc70bd94"
  },
  "videodeurbel-installeren": {
-  "date": "2026-12-26",
-  "hash": "111cd76cb49282d5e7176f8ae3af731c"
+  "date": "2026-12-27",
+  "hash": "d4fe20a8bc6614d8cfe22268f60bcdd4"
  },
  "werkgebied": {
   "date": "2026-12-22",

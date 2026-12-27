@@ -43,6 +43,7 @@ PLACEHOLDERS = {
     "instagram": B["instagram"],
     "linkedin": B["linkedin"],
     "ino_it": B["ino_it"],
+    "ino_lamp": B["ino_lamp"],
     "google_maps": B["google_maps"],
     "google_review_url": B["google_review_url"] or B["google_maps"],
     "google_score": B["google_score"],
