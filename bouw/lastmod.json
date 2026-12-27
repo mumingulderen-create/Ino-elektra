@@ -28,8 +28,8 @@
   "hash": "befa3ef93de150c7d10275b35abea94e"
  },
  "diensten": {
-  "date": "2026-12-26",
-  "hash": "258448ce88b1e0e143ff1c6d71401a6a"
+  "date": "2026-12-27",
+  "hash": "9e9861e5eb82d0793a63d22fec0e6b07"
  },
  "elektra-vernieuwen": {
   "date": "2026-12-26",
@@ -49,7 +49,7 @@
  },
  "elektricien-ijsselstein": {
   "date": "2026-12-27",
-  "hash": "4ad6364d058ecbfa39520a00aebdf1ed"
+  "hash": "85077077a56b60725f61e5c7c01ef692"
  },
  "elektricien-kanaleneiland": {
   "date": "2026-12-26",
@@ -137,7 +137,7 @@
  },
  "en/electrician-ijsselstein": {
   "date": "2026-12-27",
-  "hash": "be74ee24f8d6bfe5ebd3fb1104bfcab7"
+  "hash": "3991f81448ae0010d5a38e4db8e3495a"
  },
  "en/electrician-kanaleneiland": {
   "date": "2026-12-26",
@@ -204,12 +204,12 @@
   "hash": "4ce5e0ad1ee308751c4dcbda2ffdadf1"
  },
  "en/extra-circuit": {
-  "date": "2026-12-23",
-  "hash": "a4fd89da05b86c8be42a3be5a5c144c9"
+  "date": "2026-12-27",
+  "hash": "e78f6e7abaca0d94cd9d7606ff3d2922"
  },
  "en/faq": {
-  "date": "2026-12-26",
-  "hash": "77d274598d02d284951fc5184ccf376a"
+  "date": "2026-12-27",
+  "hash": "b4284889c2754e59c5b822d49719db5a"
  },
  "en/fuse-box-replacement": {
   "date": "2026-12-26",
@@ -249,15 +249,15 @@
  },
  "en/perilex-cooker-connection": {
   "date": "2026-12-27",
-  "hash": "1600a049f44762a1743ae740ef9cd8aa"
+  "hash": "90729f5d008ec30c88ae295c3901d8df"
  },
  "en/power-outage-utrecht": {
   "date": "2026-12-26",
   "hash": "2eaf6497e804521f46a977a822c5484a"
  },
  "en/prices": {
-  "date": "2026-12-26",
-  "hash": "a3a0220854934f2040619a002e478aca"
+  "date": "2026-12-27",
+  "hash": "8be925e5fbd18974a4ea05a21cd6c34f"
  },
  "en/privacy": {
   "date": "2026-12-23",
@@ -288,8 +288,8 @@
   "hash": "85b23c0f25561e0681a99bcbcb6fd0cb"
  },
  "en/services": {
-  "date": "2026-12-26",
-  "hash": "7d8265a130cd0bfee81b6306b9c82d36"
+  "date": "2026-12-27",
+  "hash": "650f18da4c4c0bb1b8e2b9c18caa94b9"
  },
  "en/short-circuit-utrecht": {
   "date": "2026-12-26",
@@ -320,12 +320,12 @@
   "hash": "eafdb949490257201827e052ea294aa9"
  },
  "extra-groep-aanleggen": {
-  "date": "2026-12-23",
-  "hash": "0fa49e026130c0662b8846e0870c4c5d"
+  "date": "2026-12-27",
+  "hash": "61a26df209cfab5541240ed62578a44d"
  },
  "faq": {
-  "date": "2026-12-26",
-  "hash": "acf556e2009e85b0f9db7a7d8fefc8ce"
+  "date": "2026-12-27",
+  "hash": "1db1f8704038dee213e209b3ce199fc5"
  },
  "frezen-stopcontacten-verleggen": {
   "date": "2026-12-26",
@@ -365,7 +365,7 @@
  },
  "perilex": {
   "date": "2026-12-27",
-  "hash": "8f2e64df4dc430d15d9cd4f9f5f07327"
+  "hash": "e132a7968202cfbbee6f9b0b54ad677d"
  },
  "privacy": {
   "date": "2026-12-23",
@@ -396,8 +396,8 @@
   "hash": "00db3987c5f74dec7e0eebb660792536"
  },
  "tarieven": {
-  "date": "2026-12-26",
-  "hash": "08a1942babfa8c41bb732011f19ba637"
+  "date": "2026-12-27",
+  "hash": "cec63df34a643be7b79e631e4fd163da"
  },
  "thuisbatterij-installeren": {
   "date": "2026-12-26",
