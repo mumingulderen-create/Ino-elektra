@@ -253,6 +253,14 @@ def header(nav_key, wijken, variant="standaard", wissel=None):
             items.append(
                 f'<div class="nav-dd nav-dd-werkgebied"><a href="{href}" class="nav-dd-toggle{cls_active}"{active}>{lab(it)} '
                 f'<span class="caret" aria-hidden="true">▾</span></a><div class="nav-dd-menu">{menu_html}</div></div>')
+        elif it["key"] == "diensten" and sub:
+            # Zelfde opbouw als Werkgebied: overzicht vast bovenaan, de rest scrollt
+            overzicht = (f'<a href="{pad(sub[0]["href"])}" class="nav-dd-all"><span>{lab(sub[0])}</span> →</a>'
+                         f'<div class="nav-dd-divider"></div>')
+            links = "".join(f'<a href="{pad(x["href"])}" class="nav-dd-wijk-link">{lab(x)}</a>' for x in sub[1:])
+            items.append(
+                f'<div class="nav-dd nav-dd-diensten"><a href="{href}" class="nav-dd-toggle{cls_active}"{active}>{lab(it)} '
+                f'<span class="caret" aria-hidden="true">▾</span></a><div class="nav-dd-menu">{overzicht}<div class="nav-dd-scroll">{links}</div></div></div>')
         elif sub:
             links = "".join(f'<a href="{pad(x["href"])}">{lab(x)}</a>' for x in sub)
             items.append(

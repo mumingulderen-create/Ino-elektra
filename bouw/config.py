@@ -102,7 +102,7 @@ TARIEVEN = {
     "groepenkast_1f": 695,        # 1-fase tot 8 groepen, all-in (bevestigd eigenaar)
     "groepenkast_3f": 815,        # 3-fase tot 8 groepen, all-in (bevestigd eigenaar)
     "extra_groep": 60,
-    "perilex_aansluiten": 120,
+    "perilex_aansluiten": 125,
     "perilex_kookgroep": 150,
     "stopcontact_verleggen": 120,
     "frezen_per_meter": 10,

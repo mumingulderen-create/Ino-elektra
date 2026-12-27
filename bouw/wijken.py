@@ -747,7 +747,7 @@ WIJKEN = [
         "klussen": [
             [
                 "Perilex aansluiten voor inductie",
-                "Zit er al een werkend perilex stopcontact? Dan sluiten we je kookplaat aan voor € {perilex_aansluiten}. Een nieuwe kookgroep kan vanaf € {perilex_kookgroep}."
+                "Zit er al een werkend perilex stopcontact? Dan sluiten we je kookplaat aan voor € {perilex_aansluiten}. Een nieuw perilex stopcontact vanuit de meterkast begint bij € {perilex_kookgroep}. De eindprijs krijg je na de schouw."
             ],
             [
                 "Groepenkast vervangen",

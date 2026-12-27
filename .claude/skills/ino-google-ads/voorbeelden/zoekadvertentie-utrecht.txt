@@ -13,7 +13,7 @@ Elektricien in Utrecht 24/7
 Ter plaatse in 5–30 minuten
 Vaste prijs vooraf
 Groepenkast vanaf € 695
-Perilex-stekker voor € 120
+Perilex-stekker voor € 125
 Geen voorrijkosten in Utrecht
 NEN 3140-gecertificeerd
 Sinds 2021 actief in Utrecht
@@ -35,7 +35,7 @@ utrecht
 
 [sitelinks]
 Groepenkast vervangen | /groepenkast/ | 1-fase all-in vanaf € 695 | 3-fase all-in vanaf € 815
-Perilex en kookgroep | /perilex/ | Perilex-stekker plaatsen € 120 | Nieuwe kookgroep vanaf € 150
+Perilex en kookgroep | /perilex/ | Perilex-stekker plaatsen € 125 | Nieuwe kookgroep vanaf € 150
 Spoed elektricien | /spoed-elektricien-utrecht/ | Storing in huis of meterkast | Bel of app ons direct
 Laadpaal installeren | /laadpaal-installeren/ | Met een eigen groep | Load balancing waar nodig
 Tarieven | /tarieven/ | Dag-, avond- en nachttarief | Rekenhulp voor storingskosten
@@ -56,7 +56,7 @@ Buurten: Overvecht, Kanaleneiland, Leidsche Rijn, Zuilen, Hoograven, Binnenstad
 [prijzen]
 Groepenkast 1-fase | Inclusief montage en btw | 695 | /groepenkast/
 Groepenkast 3-fase | Tot 8 groepen, all-in | 815 | /groepenkast/
-Perilex aansluiten | Stekker en aansluiting | 120 | /perilex/
+Perilex aansluiten | Stekker en aansluiting | 125 | /perilex/
 Nieuwe kookgroep | Klaar voor inductie | 150 | /perilex/
 Extra groep | In je bestaande kast | 60 | /extra-groep-aanleggen/
 Uurtarief overdag | Ma–vr 08:00–18:00 | 90 | /tarieven/
