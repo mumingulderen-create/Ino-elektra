@@ -13,7 +13,7 @@ Dit is het enige regelbestand. Geef het mee aan elke AI die aan de site werkt. U
 
 ## Bevestigd door de eigenaar
 - Prijzen van de live site kloppen. Groepenkast all-in: 1-fase € 695, 3-fase € 815 (de calculator rekent met dezelfde bedragen).
-- Perilex-stekker aansluiten € 125 incl. btw en garantie (`perilex_aansluiten`), nieuw perilex stopcontact aanleggen vanaf de meterkast **vanaf** € 150 (`perilex_kookgroep`): startprijs, de eindprijs volgt na de schouw (afstand, boorwerk, ruimte in de kast; bevestigd 27 dec 2026). Nooit € 150 als vaste of all-in prijs noemen. Er bestaat geen € 275.
+- Perilex-stekker aansluiten € 125 incl. btw en garantie, exclusief kabel: die heeft de klant zelf, dus niet "all-in" noemen (`perilex_aansluiten`; eigenaar, 27 dec 2026), nieuw perilex stopcontact aanleggen vanaf de meterkast **vanaf** € 150 (`perilex_kookgroep`): startprijs, de eindprijs volgt na de schouw (afstand, boorwerk, ruimte in de kast; bevestigd 27 dec 2026). Nooit € 150 als vaste of all-in prijs noemen. Er bestaat geen € 275.
 - Zaterdag, zondag, feestdagen en 22:00–08:00: nachttarief.
 - Aanrijtijd vanuit Overvecht: gemeente Utrecht 5–30 min, daarbuiten 15–40 min (`AANRIJTIJD`). Geen andere tijden noemen.
 - **Niet** NEN 1010-gecertificeerd, wel werken **volgens** NEN 1010. **Wel** NEN 3140-gecertificeerd.
