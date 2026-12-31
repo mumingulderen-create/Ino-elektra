@@ -76,12 +76,13 @@
       var sel = getSelectedServices();
       var count = sel.length;
       if (serviceInput) serviceInput.value = sel.join(", ");
+      tiles.forEach(function (t) { t.setAttribute("aria-pressed", t.classList.contains("selected") ? "true" : "false"); });
 
       if (countBadge) {
         if (count === 0) {
           countBadge.textContent = "Kies minimaal 1 klus";
-          countBadge.style.color = "#b91c1c";
-          countBadge.style.background = "#fee2e2";
+          countBadge.style.color = "var(--muted)";
+          countBadge.style.background = "var(--soft)";
         } else if (count === 1) {
           countBadge.textContent = "1 klus geselecteerd";
           countBadge.style.color = "var(--green-dark)";
@@ -131,6 +132,20 @@
         updateSelectionUI();
       });
     });
+
+    // Keuze uit de link overnemen: ?dienst=laadpaal, of de uitkomst van de calculator (?groepen=9&fase=3-fase&prijs=945).
+    // Nummers = volgorde van de tegels op /offerte/ en /en/quote/.
+    var DIENST_TEGEL = { groepenkast: 0, "extra-groep": 1, perilex: 2, laadpaal: 3, frezen: 4, krachtstroom: 5, storing: 6, renovatie: 7, overig: 8 };
+    var q = new URLSearchParams(location.search);
+    var dienst = q.get("dienst") || "", groepen = q.get("groepen") || "", fase = q.get("fase") || "", prijs = q.get("prijs") || "";
+    var uitCalculator = /^\d{1,2}$/.test(groepen) && /^\d{2,5}$/.test(prijs);
+    if (uitCalculator && !dienst) dienst = "groepenkast";
+    Object.keys(DIENST_TEGEL).forEach(function (naam) {
+      if (dienst.indexOf(naam) === 0 && tiles[DIENST_TEGEL[naam]]) tiles[DIENST_TEGEL[naam]].classList.add("selected");
+    });
+    if (uitCalculator && messageBox && !messageBox.value) {
+      messageBox.value = "Berekening via de site: " + (fase === "3-fase" ? "3-fase" : "1-fase") + ", " + groepen + " groepen, indicatie € " + prijs + ".\n\n";
+    }
     updateSelectionUI();
 
     // Pill selection (termijn in Step 2)

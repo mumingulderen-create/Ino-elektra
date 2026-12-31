@@ -18,6 +18,7 @@ VARS = ":root{color-scheme:dark;--ink:#e8ede9;--muted:#a3ada6;--soft:#131a15;--l
 # Regels die de automaat niet goed kan raden. Staan achteraan en winnen dus.
 HANDMATIG = """
 body{background:%s}
+.mobile-btn-whatsapp,.m-btn-whatsapp,.btn-spoed-whatsapp{color:#0b2e17!important}
 .nav-cta{color:#111827}
 .floating-wa-text strong{color:#0b2e17}
 .floating-wa-text small{color:rgba(11,46,23,.85)}

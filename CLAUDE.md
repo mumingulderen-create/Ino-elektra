@@ -22,15 +22,21 @@ Hier staan de regels en bevestigde feiten. Geef dit bestand en `docs/` mee aan e
 ## Bevestigd door de eigenaar
 - Prijzen van de live site kloppen; ook de homepage volgt `config.py` (geen losse bedragen).
 - Groepenkast all-in: 1-fase € 695, 3-fase € 815 (de calculator rekent met dezelfde bedragen).
-- Perilex-stekker aansluiten € 120 (`perilex_aansluiten`), nieuwe kookgroep € 150 (`perilex_kookgroep`). Er bestaat geen € 275.
+- Perilex-stekker aansluiten € 125 incl. btw en garantie, exclusief kabel: die heeft de klant zelf, dus niet "all-in" noemen (`perilex_aansluiten`; eigenaar, 27 dec 2026), nieuw perilex stopcontact aanleggen vanaf de meterkast **vanaf** € 150 (`perilex_kookgroep`): startprijs, de eindprijs volgt na de schouw (afstand, boorwerk, ruimte in de kast; bevestigd 27 dec 2026). Nooit € 150 als vaste of all-in prijs noemen. Er bestaat geen € 275.
 - Thuisbatterij aansluiten: richtprijs € 350–750 (`thuisbatterij_min`/`thuisbatterij_max`). Fabrieksgarantie materialen: 2 jaar.
 - Zaterdag, zondag, feestdagen en 22:00–08:00: nachttarief.
 - Aanrijtijd vanuit Overvecht (`AANRIJTIJD`): gemeente Utrecht 5–30 min, daarbuiten 15–40 min. Geen andere tijden noemen. Voor Amersfoort en Veenendaal geen aanrijtijd noemen tot de eigenaar die bevestigt.
 - **Niet** NEN 1010-gecertificeerd, wel werken **volgens** NEN 1010. **Wel** NEN 3140-gecertificeerd.
+- Voorrijkosten in de gemeente Utrecht: altijd € 0, ook 's nachts, in het weekend en op feestdagen (23 dec 2026).
+- Complete elektra-renovatie (/elektra-vernieuwen/, 26 dec 2026): voor mensen die net verhuisd zijn, alles aanleggen van meterkast tot stopcontact, ongeveer 1 week voor een gemiddelde woning, altijd op offerte. Geen vanaf-prijs noemen.
+- Werkervaring bij Stedin, Heijmans en Liander niet noemen als verkooppunt op de site (26 dec 2026). Stedin noemen als netbeheerder mag wel.
+- Garantie (26 dec 2026): schrijf "12 maanden gratis herstel" (werk en geleverd materiaal, zonder voorrijkosten), niet "12 maanden garantie". Bij uitleg altijd erbij: wettelijke rechten blijven gelden.
+- Betalen (26 dec 2026): betaalverzoek (Tikkie/iDEAL), bankoverschrijving of contant. Pinnen kan niet.
+- Perilex (26 dec 2026): geen meetrapport beloven. Wel: alles getest en werkend achtergelaten.
 - Ruim 85% van de storingen is binnen het eerste uur opgelost.
 - Engels spreken: bevestigd (6 nov 2026).
 - Vakmanschap (26 sept 2026): MBO Monteur Laagspanningsdistributie (Crebo 25769, Techniek College Rotterdam), STIPEL VP LS-netten (BEI BLS), 2,5 jaar monteur bij Stedin, VP bij Heijmans en Liander, 4 jaar zelfstandig. LinkedIn: `BEDRIJF["linkedin"]`.
-- Google: 5,0 uit 66 reviews (22 dec 2026), `google_score`/`google_aantal`. KvK 86669346.
+- Google: 5,0 uit 71 reviews (31 dec 2026), `google_score`/`google_aantal`. De site toont het live aantal. KvK 86669346.
 - Werkgebied: Utrecht met alle wijken, Maarssen, Nieuwegein, Vianen, Breukelen, Houten, Zeist, IJsselstein, De Bilt, Woerden, Amersfoort, Veenendaal. Niets daarbuiten zonder akkoord.
 - Klussen verdelen (2 dec 2026): elke aanvraag gaat ook, met alle gegevens, naar een besloten Telegram-groep met INO en hooguit vijf betrouwbare vakmensen. Wie als eerste oppakt, heeft de klus; heropenen kan alleen wie de klus heeft of de eigenaar (maker van de groep). Zo weinig mogelijk tekst in de groep. Regels: `worker/README.md`, "Telegram-klussenbord".
 - INO IT (https://ino-it.nl/, 15 dec 2026) is onderdeel van hetzelfde bedrijf (KvK 86669346): wifi, netwerk, camera's, mail en AI. URL in `BEDRIJF["ino_it"]`. Link alleen als kaart op /contact/ en /en/contact/, niet in header of footer. Geen prijzen of claims van ino-it.nl overnemen.

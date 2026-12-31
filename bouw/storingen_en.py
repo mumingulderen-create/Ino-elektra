@@ -12,8 +12,8 @@ iets open te schroeven of aan leidingen te werken; geen extra doe-het-zelfstappe
 STORINGEN_EN = {
     "stroomstoring-utrecht": {
         "kort": "No power at home",
-        "title": "Power outage Utrecht? No power at home | 24/7 | INO",
-        "description": "Power outage in Utrecht today? Check in 1 minute whether it is your meter cupboard or the grid. Fault in your home: 24/7 electrician, fixed price upfront.",
+        "title": "Power outage Utrecht? Electrician at your door 24/7 | INO",
+        "description": "Power outage in Utrecht today? Check in 1 minute whether it is your meter cupboard or the grid. Fault in your home: 24/7 electrician, clear rates upfront.",
         "h1": "No power at home? Find out within a minute where the problem is",
         "intro": "Suddenly everything is dark. Before you call anyone: two quick checks tell you whether the problem is in your own home or in the street's power grid. That saves time and avoids unnecessary costs.",
         "stappen_titel": "Do these checks, in this order",
@@ -41,7 +41,7 @@ STORINGEN_EN = {
     "aardlekschakelaar-springt-eruit": {
         "kort": "RCD keeps tripping",
         "title": "RCD keeps tripping? Cause & help | INO Utrecht",
-        "description": "Does your RCD keep tripping? This is how to find the appliance causing the fault. Can't find it? 24/7 electrician in Utrecht, fixed price upfront.",
+        "description": "Does your RCD keep tripping? This is how to find the appliance causing the fault. Can't find it? 24/7 electrician in Utrecht, clear rates upfront.",
         "h1": "RCD keeps tripping: how to find the cause",
         "intro": "An RCD (residual current device, in Dutch: aardlekschakelaar) switches off as soon as current 'leaks' away, for example through a faulty appliance or moisture. That is exactly its job: it protects you against an electric shock. The trick is to find where the leak is. You can often do that yourself in a few minutes.",
         "stappen_titel": "How to find the appliance",
@@ -72,7 +72,7 @@ STORINGEN_EN = {
     "kortsluiting-utrecht": {
         "kort": "Short circuit / circuit trips",
         "title": "Short circuit or circuit tripping? Electrician Utrecht | INO",
-        "description": "Does a circuit keep tripping or did you hear a bang? How to tell overloading from a short circuit. 24/7 electrician in Utrecht, fixed price upfront.",
+        "description": "Does a circuit keep tripping or did you hear a bang? How to tell overloading from a short circuit. 24/7 electrician in Utrecht, clear rates upfront.",
         "h1": "Short circuit or a circuit that keeps tripping? How to tell the difference",
         "intro": "A circuit that trips can mean two things: overloading (too many appliances at once) or a short circuit (a real fault in an appliance or cable). You can tell the difference by when and how it trips.",
         "stappen_titel": "What to do now",
@@ -93,13 +93,13 @@ STORINGEN_EN = {
         "faq": [
             ["What is the difference between an RCD and a circuit breaker?", "A circuit breaker (MCB) protects against overloading and short circuits. An RCD protects against leaking current, such as in an electric shock. In modern fuse boxes they are often combined in one RCBO."],
             ["Can I have an extra circuit installed to prevent overloading?", "Yes. Adding an extra circuit costs from € {extra_groep}, depending on your fuse box. Send a photo of your meter cupboard and you will get a fixed price."],
-            ["Do you also come out at night for a short circuit?", "Yes, we are available 24/7. At night, on Sundays and on public holidays the rate is € {uur_nacht} for the first hour, including VAT and diagnosis."],
+            ["Do you also come out at night for a short circuit?", "Yes, we are available 24/7. At night, on Saturdays, Sundays and public holidays the rate is € {uur_nacht} for the first hour, including VAT and diagnosis."],
         ],
     },
     "stopcontact-werkt-niet": {
         "kort": "Socket not working or getting hot",
         "title": "Socket not working or getting hot? | INO Utrecht",
-        "description": "Socket not working, getting hot, discoloured or sparking? Check these points and know when it is dangerous. Electrician in Utrecht, fixed price upfront.",
+        "description": "Socket not working, getting hot, discoloured or sparking? Check these points and know when it is dangerous. Electrician in Utrecht, clear rates upfront.",
         "h1": "Socket not working, getting hot or sparking? What you need to know",
         "intro": "A socket that doesn't work is often easy to explain. A socket that gets hot, crackles, sparks or discolours is a different story: that is a warning you should take seriously.",
         "stappen_titel": "Socket not working? Check this first",

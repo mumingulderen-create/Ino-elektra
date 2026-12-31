@@ -45,7 +45,7 @@ Mag (waarden altijd uit `config.py`):
 - 24/7 bereikbaar, vaste prijs vooraf, prijzen uit `TARIEVEN` ("vanaf" waar de site "vanaf" zegt), geen voorrijkosten binnen de gemeente Utrecht.
 - Aanrijtijd **5–30 min binnen de gemeente Utrecht** en **15–40 min daarbuiten** (niet voor Amersfoort en Veenendaal).
 - Ruim 85% van de storingen binnen het eerste uur opgelost: alleen met final URL `/spoed-elektricien-utrecht/` of `/en/emergency-electrician-utrecht/` (staat alleen op de spoedpagina).
-- NEN 3140-gecertificeerd, werkt volgens NEN 1010, Erkend leerbedrijf SBB, garantie op het werk (`garantie_maanden`, nu 12 maanden), 2 jaar fabrieksgarantie op materialen.
+- NEN 3140-gecertificeerd, werkt volgens NEN 1010, Erkend leerbedrijf SBB, 12 maanden gratis herstel (`garantie_maanden`; niet "12 maanden garantie" schrijven), 2 jaar fabrieksgarantie op materialen.
 - Google-score en aantal uit `google_score`/`google_aantal`.
 - English spoken: alleen in Engelse campagnes (de Nederlandse pagina's noemen het niet).
 
@@ -59,7 +59,7 @@ Zelf typen mag niet. De twee echte routes:
 2. **Winkelbeoordelingen** (store ratings): Google noemt als bron Google Klantenreviews en reviewpartners (o.a. KiyOh, Klantenvertellen, Feedback Company, Trustpilot), meestal **100+ reviews in 24 maanden** en gemiddeld minimaal 3,5. Reviews op het Bedrijfsprofiel worden daar niet als bron genoemd. Met 46 reviews nu niet haalbaar.
 
 ## Meer uit de website halen
-- **Eén advertentiegroep = één landingspagina** (advertentierelevantie en landingspagina-ervaring tellen in de kwaliteitsscore). Groepenkast → `/groepenkast/`, perilex/kookgroep → `/perilex/`, storing/spoed → `/spoed-elektricien-utrecht/` (of de storingspagina die bij het zoekwoord past), laadpaal → `/laadpaal-installeren/`, thuisbatterij → `/thuisbatterij-installeren/`, krachtstroom → `/krachtstroom-aanleggen/`, extra groep → `/extra-groep-aanleggen/`, wijk/plaats → `/elektricien-<wijk>/`. Zet het zoekwoord helemaal in één kop.
+- **Eén advertentiegroep = één landingspagina** (advertentierelevantie en landingspagina-ervaring tellen in de kwaliteitsscore). Groepenkast → `/groepenkast/`, perilex/kookgroep → `/perilex/`, storing/spoed → `/spoed-elektricien-utrecht/` (of de storingspagina die bij het zoekwoord past), laadpaal → `/laadpaal-installeren/`, hele woning vernieuwen → `/elektra-vernieuwen/`, thuisbatterij → `/thuisbatterij-installeren/`, krachtstroom → `/krachtstroom-aanleggen/`, extra groep → `/extra-groep-aanleggen/`, wijk/plaats → `/elektricien-<wijk>/`. Zet het zoekwoord helemaal in één kop.
 - **Twee RSA's per advertentiegroep**, elk met "Goed" of "Uitstekend" en elk een eigen final URL (advies van Google). Weinig vastzetten (pinnen); moet het, pin dan 2 of 3 varianten op dezelfde plek.
 - **Sitelinks**: 6 tot 8 naar eigen pagina's, met beide regels (voorbeelden in `voorbeelden/`). De ankers op de homepage (`CLAUDE.md`, "Nog open", Google Ads) blijven bestaan, maar Google zegt nergens dat een anker als aparte bestemming telt; de eigen pagina is relevanter.
 - **Prijsextensie** (Nederlands wordt ondersteund): type Services, kwalificatie "Vanaf" waar dat op de site staat, URL naar de pagina waar het bedrag staat. Geen bedrag of promotietekst in kop of beschrijving.

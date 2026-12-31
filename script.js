@@ -109,7 +109,7 @@ window.addEventListener('error', function (e) {
           return hulp.token(form);
         }, function (err) { throw { bericht: err.message, veld: "photos" }; })
         .then(function (t) {
-          if (!t) throw { bericht: "De beveiligingscontrole is nog niet klaar. Wacht even en probeer het opnieuw." };
+          if (!t) throw { bericht: "De beveiligingscontrole is nog niet klaar. Wacht even en probeer het opnieuw, of bel of app ons op <a href=\"tel:+31628763775\">06 28 76 37 75</a>." };
           data.set("cf-turnstile-response", t);
           data.set("formulier", form.getAttribute("data-formulier"));
           return fetch("https://api.ino-elektra.nl/api/form", { method: "POST", body: data, mode: "cors", credentials: "omit", headers: { Accept: "application/json" } });
@@ -285,15 +285,15 @@ window.addEventListener('error', function (e) {
       if (advise3Fase) {
         elTitel.textContent = "Aanbevolen: 3-fase Hager of ABB Groepenkast";
         if (hasLaadpaal || hasWarmtepomp) {
-          elUitleg.textContent = "Door zware verbruikers (zoals je laadpaal of warmtepomp) is een 3-fase aansluiting noodzakelijk om veilig en op vol vermogen te draaien.";
+          elUitleg.textContent = "Je kiest zware verbruikers. Met 3-fase kunnen die op vol vermogen draaien. Op 1-fase kan het vaak ook, met een lager vermogen of load balancing.";
         } else if (hasInductie) {
           elUitleg.textContent = "Met koken op inductie en meerdere keukenapparaten biedt 3-fase een optimale verdeling over de fasen zonder dat de hoofdzekering overbelast raakt.";
         } else {
-          elUitleg.textContent = "Bij meer dan 8 groepen adviseren we conform NEN 1010 een 3-fase verdeelkast voor een evenwichtige stroomverdeling over de woning.";
+          elUitleg.textContent = "Bij meer dan 8 groepen adviseren we een 3-fase verdeelkast voor een evenwichtige stroomverdeling over de woning.";
         }
       } else {
         elTitel.textContent = "Aanbevolen: 1-fase Hager of ABB Groepenkast";
-        elUitleg.textContent = "Ideaal voor jouw appartement of standaard eengezinswoning met 2 aardlekschakelaars en NEN 1010 opleveringskeuring.";
+        elUitleg.textContent = "Ideaal voor jouw appartement of standaard eengezinswoning met 2 aardlekschakelaars. Doorgemeten volgens NEN 1010.";
       }
 
       // Stedin toelichting tonen of verbergen
@@ -324,7 +324,7 @@ window.addEventListener('error', function (e) {
         var msg = "Hallo INO, via de online calculator kom ik uit op een " +
                   (advise3Fase ? "3-fase" : "1-fase") + " groepenkast met " + groepen +
                   " groepen (berekende all-in indicatie € " + totaalPrijs + "). " +
-                  (advise3Fase && currentAansluiting !== "3fase" ? "Ik wil graag advies over Stedin verzwaring en het voorbereiden van de kast. " : "") +
+                  (advise3Fase && currentAansluiting !== "3fase" ? "Ik wil graag weten wat er kan op mijn huidige 1-fase aansluiting. " : "") +
                   "Hierbij stuur ik een foto van mijn huidige meterkast mee voor een bindende offerte.";
         elWa.href = "https://wa.me/31628763775?text=" + encodeURIComponent(msg);
       }
@@ -360,7 +360,8 @@ window.addEventListener('error', function (e) {
     var a = e.target.closest && e.target.closest("a");
     if (!a) return;
     var href = a.getAttribute("href") || "";
-    var isTel = href.indexOf("tel:") === 0 || a.getAttribute("data-track") === "bellen";
+    // Alleen ons eigen nummer telt: "Bel Stedin" is geen contact met INO
+    var isTel = href.indexOf("tel:+31628763775") === 0 || a.getAttribute("data-track") === "bellen";
     var isWa = href.indexOf("wa.me") !== -1 || a.getAttribute("data-track") === "whatsapp";
     if (!isTel && !isWa) return;
     var nu = Date.now();
@@ -387,7 +388,7 @@ window.addEventListener('error', function (e) {
       msg = "Hallo INO, ik wil graag advies of een offerte voor het aansluiten van een thuisbatterij. Hierbij stuur ik een foto van mijn meterkast mee.";
     } else if (p.indexOf("krachtstroom") !== -1) {
       msg = "Hallo INO, ik heb krachtstroom (3-fase) nodig in mijn woning of bedrijfspand. Graag ontvang ik advies en een richtprijs.";
-    } else if (p.indexOf("spoed") !== -1 || p.indexOf("storing") !== -1 || p.indexOf("kortsluiting") !== -1 || p.indexOf("aardlek") !== -1) {
+    } else if (p.indexOf("spoed") !== -1 || p.indexOf("storing") !== -1 || p.indexOf("kortsluiting") !== -1 || p.indexOf("aardlek") !== -1 || p.indexOf("werkt-niet") !== -1) {
       msg = "Hallo INO, ik heb met spoed een elektricien nodig in Utrecht in verband met een storing. Hierbij een foto van de meterkast.";
     } else if (p.indexOf("frezen") !== -1 || p.indexOf("stopcontact") !== -1) {
       msg = "Hallo INO, ik wil graag stopcontacten laten verplaatsen/infrezen. Kan ik foto's sturen voor een richtprijs?";

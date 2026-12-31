@@ -117,7 +117,7 @@
 .nav-dd-menu a:hover{background:var(--soft)}
 
 /* Werkgebied Dropdown Menu (Kort, compact & soepel scrollbaar) */
-.nav-dd-werkgebied .nav-dd-menu{width:290px;padding:12px;border-radius:16px;box-shadow:0 18px 48px rgba(16,23,18,.16)}
+.nav-dd-werkgebied .nav-dd-menu,.nav-dd-diensten .nav-dd-menu{width:290px;padding:12px;border-radius:16px;box-shadow:0 18px 48px rgba(16,23,18,.16)}
 .nav-dd-top{display:flex;flex-direction:column;gap:6px}
 .nav-dd-featured{background:var(--soft);border:1px solid var(--line);padding:10px 12px!important;border-radius:10px!important;display:flex;flex-direction:column;gap:2px}
 .nav-dd-featured strong{color:var(--green-dark);font-size:14px}
@@ -141,8 +141,9 @@
   .nav-dd-toggle .caret{display:none}
   .nav-dd-menu{display:flex;position:static;border:0;box-shadow:none;padding:6px 0 2px 14px;min-width:0}
   .nav-dd-menu a{padding:6px 0}
-  .nav-dd-werkgebied .nav-dd-menu{width:100%;box-shadow:none;padding:6px 0 6px 10px}
+  .nav-dd-werkgebied .nav-dd-menu,.nav-dd-diensten .nav-dd-menu{width:100%;box-shadow:none;padding:6px 0 6px 10px}
   .nav-dd-scroll{max-height:240px}
+  .nav-dd-diensten .nav-dd-scroll{max-height:none}
 }
 
 /* ===== Paginakop (alle subpagina's) ===== */
@@ -273,7 +274,7 @@
     .spoed-cta-box{display:flex;flex-direction:column;gap:12px;max-width:520px;margin:24px 0}
     .btn-spoed-primary{display:flex;align-items:center;justify-content:center;gap:12px;background:var(--green);color:#10220d;padding:18px 24px;border-radius:14px;font-weight:800;font-size:20px;text-align:center;box-shadow:0 12px 28px rgba(39,138,29,.25);transition:transform .15s, background .15s;min-height:60px}
     .btn-spoed-primary:hover{background:#58c63b;transform:translateY(-2px)}
-    .btn-spoed-whatsapp{display:flex;align-items:center;justify-content:center;gap:12px;background:#25d366;color:#ffffff;padding:16px 22px;border-radius:14px;font-weight:800;font-size:16px;text-align:center;box-shadow:0 8px 20px rgba(37,211,102,.25);transition:transform .15s, background .15s;min-height:54px}
+    .btn-spoed-whatsapp{display:flex;align-items:center;justify-content:center;gap:12px;background:#25d366;color:#0b2e17;padding:16px 22px;border-radius:14px;font-weight:800;font-size:16px;text-align:center;box-shadow:0 8px 20px rgba(37,211,102,.25);transition:transform .15s, background .15s;min-height:54px}
     .btn-spoed-whatsapp:hover{background:#20ba5a;transform:translateY(-2px)}
     .btn-spoed-whatsapp svg, .btn-spoed-primary svg{flex-shrink:0}
 
@@ -761,6 +762,7 @@ a.alert-banner:hover{border-color:#e0334f}
 .eyebrow {
   color: #1e6b18 !important; /* Voldoet aan contrast 4.5:1+ op lichte achtergrond */
 }
+.contact-cta .eyebrow { color: #e7ffe0 !important; } /* leesbaar op het groene blok */
 .badge-ino {
   background: #eef7ee;
   color: #165612 !important;

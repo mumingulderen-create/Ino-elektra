@@ -25,9 +25,9 @@ Budgetten en de grens van 390 px staan in `CLAUDE.md`.
 - Nieuw formulierveld: ook toevoegen aan de witte lijst in `worker/src/validatie.js` en zo nodig aan de kaart in `worker/src/telegram.js`.
 
 ## Live Google-reviews
-- `GET /api/reviews` in de Worker (`worker/src/reviews.js`) werkt (gecontroleerd 22 dec 2026). De site vult daarmee score en aantal in; de vaste waarden in `config.py` zijn de terugval.
+- `GET /api/reviews` in de Worker (`worker/src/reviews.js`) werkt (gecontroleerd 31 dec 2026). De site vult daarmee score en aantal in via `data-g="score"`/`data-g="aantal"`; de vaste waarden in `config.py` zijn de terugval. Noem je ergens het aantal, zet dan die `data-g` erbij, anders loopt het niet mee.
 - Place ID staat in `worker/wrangler.toml`. INO is een servicegebied-bedrijf en alleen vindbaar met `includePureServiceAreaBusinesses`. Secret `GOOGLE_PLACES_API_KEY` alleen in Cloudflare.
-- `BEDRIJF["werkspot"]`: pull request 9 maakt dit leeg, daarmee gaat de Werkspot-link uit. Reden: het profiel op Werkspot klopt nog niet. Weer invullen zodra de eigenaar het profiel heeft bijgewerkt.
+- `BEDRIJF["werkspot"]`: de Werkspot-link blijft staan, ook al is het profiel daar niet bijgewerkt (besluit eigenaar 26 dec 2026).
 
 ## Telegram-klussenbord: regels voor de code (2 dec 2026)
 Werking, afspraken met de eigenaar en instellen: `worker/README.md`. Bij wijzigingen in `worker/src/telegram.js`, `worker/src/tg.js` of `worker/src/klussenbord.js` geldt:

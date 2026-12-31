@@ -48,7 +48,7 @@ def business_node(wijken):
             areas.append({"@type": "City", "name": w["naam"]})
         else:
             areas.append({"@type": "Place", "name": f"{w['naam']}, Utrecht"})
-    for extra in ["Houten", "Zeist", "IJsselstein", "De Bilt", "Woerden"]:
+    for extra in ["De Bilt", "Woerden", "Amersfoort", "Veenendaal"]:   # plaatsen zonder eigen pagina
         areas.append({"@type": "City", "name": extra})
     adres = {"@type": "PostalAddress", "addressLocality": B["plaats"],
              "addressRegion": B["provincie"], "addressCountry": "NL"}
@@ -58,7 +58,7 @@ def business_node(wijken):
         adres["postalCode"] = B["postcode"]
     same = [u for u in [B["instagram"], B.get("linkedin"), B["google_maps"], B["werkspot"]] if u]
     node = {
-        "@type": ["Electrician", "EmergencyService"],
+        "@type": "Electrician",
         "@id": f"{SITE_URL}/#business",
         "name": B["naam"],
         "alternateName": B["alternatieve_naam"],
@@ -91,13 +91,11 @@ def business_node(wijken):
             {"@type": "EducationalOccupationalCredential", "credentialCategory": "certification", "name": "VCA VOL (Veiligheid voor Operationeel Leidinggevenden)"},
             {"@type": "EducationalOccupationalCredential", "credentialCategory": "certification", "name": "SBB Erkend Leerbedrijf (Relatienummer: 100850431)"},
         ],
-        "award": L("SBB Erkend Leerbedrijf – Wij leiden vakmensen op", "SBB Accredited Training Company – we train future electricians"),
         "knowsLanguage": ["nl", "en"],
         "sameAs": same,
     }
     if B["kvk"]:
         node["identifier"] = {"@type": "PropertyValue", "propertyID": "KvK", "value": B["kvk"]}
-        node["taxID"] = B["kvk"]
     if B["btw"]:
         node["vatID"] = B["btw"]
     return node
@@ -255,6 +253,14 @@ def header(nav_key, wijken, variant="standaard", wissel=None):
             items.append(
                 f'<div class="nav-dd nav-dd-werkgebied"><a href="{href}" class="nav-dd-toggle{cls_active}"{active}>{lab(it)} '
                 f'<span class="caret" aria-hidden="true">▾</span></a><div class="nav-dd-menu">{menu_html}</div></div>')
+        elif it["key"] == "diensten" and sub:
+            # Zelfde opbouw als Werkgebied: overzicht vast bovenaan, de rest scrollt
+            overzicht = (f'<a href="{pad(sub[0]["href"])}" class="nav-dd-all"><span>{lab(sub[0])}</span> →</a>'
+                         f'<div class="nav-dd-divider"></div>')
+            links = "".join(f'<a href="{pad(x["href"])}" class="nav-dd-wijk-link">{lab(x)}</a>' for x in sub[1:])
+            items.append(
+                f'<div class="nav-dd nav-dd-diensten"><a href="{href}" class="nav-dd-toggle{cls_active}"{active}>{lab(it)} '
+                f'<span class="caret" aria-hidden="true">▾</span></a><div class="nav-dd-menu">{overzicht}<div class="nav-dd-scroll">{links}</div></div></div>')
         elif sub:
             links = "".join(f'<a href="{pad(x["href"])}">{lab(x)}</a>' for x in sub)
             items.append(
@@ -346,6 +352,7 @@ def footer(wijken, storingen, variant="standaard", js="/script.js"):
         ("/groepenkast/", "Groepenkast vervangen", "Fuse box replacement"),
         ("/perilex/", "Perilex &amp; kookgroep", "Perilex &amp; cooking circuit"),
         ("/laadpaal-installeren/", "Laadpaal installeren", "EV charger installation"),
+        ("/elektra-vernieuwen/", "Elektra vernieuwen", "House rewiring"),
         ("/krachtstroom-aanleggen/", "Krachtstroom 400V", "Three-phase power 400V"),
         ("/extra-groep-aanleggen/", "Extra groep aanleggen", "Extra circuit"),
         ("/frezen-stopcontacten-verleggen/", "Frezen &amp; stopcontacten", "Moving sockets &amp; chasing"),

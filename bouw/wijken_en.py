@@ -36,7 +36,7 @@ WIJKEN_EN = {
         ],
         "lokaal": "In Oudwijk and Abstede street parking is often regulated. We don't charge a call-out fee anywhere in Utrecht East and always work with fixed rates agreed upfront.",
         "faq": [
-            ["Is a three-phase upgrade necessary for a hob in Utrecht East?", "For most modern induction hobs above 7.4 kW, or a combination with an oven and a Quooker, a three-phase connection is strongly recommended to prevent overloading."],
+            ["Is a three-phase upgrade necessary for a hob in Utrecht East?", "For most modern induction hobs above 7.4 kW, or a combination with an oven and a Quooker, three-phase is often more comfortable. Please note: since 1 July 2026, new requests for a heavier connection in the Utrecht region go on a waiting list. The hob can often run on your current connection too, at lower power."],
             ["Can cables be chased in with low dust in an occupied home?", "Yes, we work with professional wall chasers fitted with industrial M-class dust extraction, so your interior stays neat and clean."],
         ],
     },
@@ -129,12 +129,12 @@ WIJKEN_EN = {
         "klussen": [
             ["Kitchen electrics & cooking circuits", "Separate circuits for Quookers, dishwashers, ovens and induction hobs."],
             ["Fuse box replacement", "Installing modern, fire-safe units from ABB or Hager."],
-            ["Adding RCDs", "Meeting the standard: a maximum of 4 circuits per RCD for optimal safety."],
+            ["Adding RCDs", "We keep to a maximum of 4 circuits per RCD, so fewer circuits trip at once."],
             ["Tracing RCD faults", "Testing leakage currents in damp crawl spaces and outdoor cabling."],
         ],
         "lokaal": "Thanks to the location near the Waterlinieweg and the Utrecht Zuid ring road, we reach Hoograven and Lunetten very quickly. No call-out charge.",
         "faq": [
-            ["How many circuits are allowed behind one RCD?", "Under the NEN 1010 standard, a maximum of 4 circuits may be connected behind one RCD, to prevent unnecessary tripping from small leakage currents."],
+            ["How many circuits are allowed behind one RCD?", "We keep to a maximum of 4 circuits behind one RCD. This prevents unnecessary tripping from small leakage currents adding up."],
             ["Can you also help with moving sockets in Lunetten?", "Certainly. We neatly chase in the cables and fit double or single flush sockets at any height you want."],
         ],
     },
@@ -185,7 +185,7 @@ WIJKEN_EN = {
         "lokaal": "In Wittevrouwen and Tuinwijk parking can be challenging. We take this into account in our planning. No call-out charge anywhere in the Northeast.",
         "faq": [
             ["Can you add extra circuits without replacing the whole meter cupboard?", "If the current fuse box is from a solid premium brand and has enough free module space, we can add separate RCBOs. If the fuse box is outdated, a complete replacement is safer and often better value."],
-            ["Do you give a guarantee on the work?", "Yes, as standard we offer a full {garantie_maanden}-month installation guarantee and a 2-year manufacturer's warranty on all premium-brand materials supplied."],
+            ["Do you give a guarantee on the work?", "Yes. If anything goes wrong with our work or with materials we supplied within {garantie_maanden} months, we fix it free of charge, with no call-out charge. Damage caused by misuse or by other people's work is not covered. You always keep your statutory rights, also after that period. The materials also come with a 2-year manufacturer's warranty."],
         ],
     },
     "nieuwegein": {
@@ -241,7 +241,7 @@ WIJKEN_EN = {
     "zeist": {
         "naam": "Zeist",
         "intro": "Need an electrician in Zeist? INO Elektra helps homeowners and businesses in Zeist, Kerckebosch and Zeist-West. From fuse boxes and three-phase power to garden lighting and an emergency service. A qualified professional, clear rates and reliable service in line with NEN 1010.",
-        "woningen": "Zeist is known for its beautiful wooded villa areas, characterful 1930s buildings and post-war residential neighbourhoods. In many homes with large plots we install extensive outdoor lighting with underground cables and dusk sensors. We also regularly carry out three-phase upgrades for induction cooking, saunas and heat pumps.",
+        "woningen": "Zeist is known for its beautiful wooded villa areas, characterful 1930s buildings and post-war residential neighbourhoods. In many homes with large plots we install extensive outdoor lighting with underground cables and dusk sensors. We also adapt fuse boxes for induction cooking, saunas and heat pumps.",
         "klussen": [
             ["Garden lighting & underground cables", "Installing watertight underground cable networks, spotlights and dusk sensors."],
             ["Three-phase power & heavy-duty connections", "Three-phase installation for saunas, EV chargers and heat pumps."],
@@ -256,18 +256,22 @@ WIJKEN_EN = {
     },
     "ijsselstein": {
         "naam": "IJsselstein",
-        "intro": "Need a reliable electrician in IJsselstein? INO Elektra is ready for you in Zenderpark, Achterveld and the historic town centre. Fuse box replacement, connecting a cooking circuit or urgently fixing a fault. Always a fixed price upfront, premium-brand materials and a {garantie_maanden}-month guarantee.",
-        "woningen": "IJsselstein has an attractive historic centre and spacious residential areas such as Achterveld and Zenderpark. Many households are switching to electric cooking or buying an electric car. We take care of safe meter cupboard extensions, running Perilex cables and installing EV chargers.",
+        "intro": "Need an electrician in IJsselstein? INO Elektra comes from Utrecht to IJsselveld, Achterveld, Zenderpark and the town centre. For a Perilex connection, a new fuse box, an extra circuit or a power fault. You get a fixed price upfront and {garantie_maanden} months of free repairs.",
+        "woningen": "In IJsselstein, the year your home was built says a lot about your meter cupboard. IJsselveld was mostly built in the 1960s and 1970s. If an old fuse box is still in place there, it was not made for induction, a dryer and an EV charger together. In Achterveld, from the 1980s and 1990s, an extra circuit or cooking circuit is often enough when you get a new kitchen. Zenderpark was built from 1995 onwards. There we first check whether there is still room in the fuse box for a cooking circuit or EV charger. In the old town centre every building is different, so we test the wiring first.",
         "klussen": [
-            ["Fuse box replacement", "Fitting complete single-phase or three-phase units with a 2-year manufacturer's warranty."],
-            ["Fitting a Perilex cooking circuit", "Neatly hidden cabling to the hob."],
-            ["EV charger at home", "Safe installation with dynamic load balancing on the driveway."],
-            ["24/7 emergency service", "Fast repair when the power goes off."],
+            ["Perilex connection for induction", "Is there already a working Perilex socket? Then we connect your hob for € {perilex_aansluiten}. A new Perilex socket from the meter cupboard starts at € {perilex_kookgroep}. You get the final price after a site visit."],
+            ["Fuse box replacement", "A new fuse box with up to 8 circuits: single-phase € {groepenkast_1f} or three-phase € {groepenkast_3f}, all-in. Materials come with a 2-year manufacturer's warranty."],
+            ["Extra circuit for a washing machine or dryer", "An extra circuit in your existing fuse box is possible from € {extra_groep}. If a cable is needed too, you hear the price upfront."],
+            ["EV charger at home", "We check your meter cupboard first. Then we install the charger with load balancing."],
+            ["Moving sockets", "Useful for a new kitchen or renovation, before the walls are closed up."],
+            ["24/7 emergency service", "No power or an RCD that keeps tripping? Call us, also at night and at weekends."],
         ],
-        "lokaal": "Via the A2 and the N210 we are in IJsselstein within {aanrijtijd_regio} minutes in an emergency. A transparent mileage rate of € {km_tarief}/km outside Utrecht.",
+        "lokaal": "Via the A2 and the N210 we are in IJsselstein within {aanrijtijd_regio} minutes in an emergency. Travel costs € {km_tarief} per km.",
         "faq": [
-            ["Can I get a quote via WhatsApp for IJsselstein?", "Certainly! Send a photo of your meter cupboard via WhatsApp to {tel} and you will quickly receive a fixed all-in price."],
-            ["Are you also available in the evening for urgent jobs?", "Yes, our emergency electrician is on call 24/7 for urgent incidents."],
+            ["What does an electrician cost in IJsselstein?", "During the day you pay € {uur_dag} for the first hour, including VAT. Many jobs have a fixed price, such as € {perilex_aansluiten} for a Perilex connection. Travel of € {km_tarief} per km is added to that. You always hear the amount upfront."],
+            ["Can my old fuse box in IJsselveld handle an induction hob?", "Sometimes, but we need to check first. It depends on the room in the fuse box, the protection and the power rating of your hob. Send a photo of your meter cupboard and of the rating plate, and we will tell you what is needed."],
+            ["How quickly can you be in IJsselstein for a power fault?", "In an emergency we are in IJsselstein within {aanrijtijd_regio} minutes. You can reach us day and night on {tel}."],
+            ["Can I get a price via WhatsApp?", "Yes. Send a photo of your meter cupboard to {tel} and briefly tell us what you need. If the photo shows enough, you get a fixed price."],
         ],
     },
     "vianen": {

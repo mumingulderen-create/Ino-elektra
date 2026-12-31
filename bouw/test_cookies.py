@@ -213,7 +213,7 @@ def draai(root):
                 check(events(page).count("conversion_event_contact") == 2, f"WhatsApp telt niet als conversie: {events(page)}")
                 check("_gcl_au" in cookies(ctx) and "_ga" not in cookies(ctx), f"alleen ads: cookies {cookies(ctx)}")
                 # offerte-wizard via WhatsApp (twee keer klikken = één conversie) en daarna het formulier versturen
-                page.goto(SITE + "/offerte/", wait_until="load")
+                page.goto(SITE + "/offerte/?dienst=renovatie", wait_until="load")  # zonder gekozen klus gaat stap 1 niet verder
                 check(not zichtbaar(page), "melding komt terug terwijl er een keuze is")
                 page.click("#wizardStep1Next")
                 page.fill('#quoteForm textarea[name="message"]', "Groepenkast vervangen")

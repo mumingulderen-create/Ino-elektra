@@ -35,6 +35,7 @@
         <label>Voorkeurstijd<select name="tijd" required><option value="">Kies een tijd</option><option>08:00 – 10:00</option><option>10:00 – 12:00</option><option>12:00 – 14:00</option><option>14:00 – 16:00</option><option>16:00 – 18:00</option></select></label>
         <label class="span-2">Waar gaat het om? (optioneel)<textarea name="message" rows="3" maxlength="2000" placeholder="Bijv. schouw voor een nieuwe groepenkast"></textarea></label>
         <div class="form-turnstile span-2"></div>
+        <p class="form-note span-2">We gebruiken je gegevens alleen voor deze aanvraag. Lees onze <a class="mini-link" href="/privacy/">privacyverklaring</a>.</p>
         <button class="btn btn-primary" type="submit">Voorkeur aanvragen</button>
         <div id="formResult" class="form-result" role="status" aria-live="polite" hidden></div>
         <noscript><p class="form-note">Dit formulier werkt alleen met JavaScript. Bel of app ons op {{tel}}.</p></noscript>
@@ -72,18 +73,18 @@
         <span class="eyebrow">ZO GAAT HET</span>
         <h2>Wat gebeurt er tijdens een schouw?</h2>
       </div>
-      <div class="steps">
-        <div class="step">
+      <div class="steps steps-light">
+        <div class="step step-light">
           <b>01</b>
           <h3>We bevestigen de afspraak</h3>
           <p>Je kiest een voorkeursdag en tijdvak. Wij bellen of appen je om het definitieve tijdstip af te spreken.</p>
         </div>
-        <div class="step">
+        <div class="step step-light">
           <b>02</b>
           <h3>We bekijken de situatie</h3>
           <p>We kijken naar je meterkast, de bekabeling en de plek van de klus. Zo zien we wat er nodig is en wat er kan, bijvoorbeeld of er ruimte is voor extra groepen.</p>
         </div>
-        <div class="step">
+        <div class="step step-light">
           <b>03</b>
           <h3>Je krijgt een vaste prijs</h3>
           <p>Na de schouw krijg je een duidelijke prijs vooraf, inclusief btw. Ga je akkoord, dan trekken we de € {{schouw}} van de schouw af van het totaalbedrag.</p>
