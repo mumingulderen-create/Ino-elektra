@@ -2,7 +2,7 @@
 
 Statische website van INO Techniek en Installatie. Geen frameworks. Gehost via GitHub Pages (`CNAME` = ino-elektra.nl). Formulieren gaan naar een eigen Cloudflare Worker (`worker/`).
 
-Regels en bevestigde feiten voor AI-assistenten: `CLAUDE.md`.
+Regels en bevestigde feiten voor AI-assistenten: `CLAUDE.md`, met details in `docs/`.
 
 ## Wat pas je waar aan?
 
@@ -54,6 +54,7 @@ bouw/           instellingen (config.py), data (wijken, storingen) en sjablonen
 content/        pagina's (bron); content/en/ = Engelse versies
 assets/         bron-CSS/JS, foto's, fonts, QR-bestanden
 worker/         formulier-backend (Cloudflare Worker)
+docs/           details bij CLAUDE.md: techniek, Engels, cookies en Google Ads, open punten
 _config.yml     zorgt dat alleen de gegenereerde site online komt
 alles overige   gegenereerd, niet met de hand aanpassen
 ```
