@@ -24,13 +24,13 @@ BEDRIJF = {
     # Google Bedrijfsprofiel
     "google_maps": "https://maps.google.com/?cid=15258938996024411928",
     "google_maps_short": "https://maps.app.goo.gl/w6tLaCDY26ydscbH8",
-    # Google-score zoals Google hem toont (gecontroleerd 22 dec 2026: 5,0 uit 66). Bijwerken als het aantal groeit. Alleen zichtbaar tonen met link naar Google,
+    # Google-score zoals Google hem toont (gecontroleerd 31 dec 2026: 5,0 uit 71). Bijwerken als het aantal groeit. Alleen zichtbaar tonen met link naar Google,
     # NIET als AggregateRating-schema (Google staat zelf-reviews voor LocalBusiness niet toe).
     # Directe "review schrijven"-link uit je Google Bedrijfsprofiel (knop "Vraag om reviews",
     # ziet eruit als https://g.page/r/XXXX/review). Leeg = /review/ stuurt naar je Maps-profiel.
     "google_review_url": "https://g.page/r/CRgHZOsrpMLTEBM/review",
     "google_score": "5,0",
-    "google_aantal": "66",
+    "google_aantal": "71",
     # Leeg = geen link. Link blijft staan, ook al is het profiel daar niet bijgewerkt (besluit eigenaar 26 dec 2026).
     "werkspot": "https://www.werkspot.nl/profiel/ino-techniek-en-installatie",
     "actief_sinds": "2021",
